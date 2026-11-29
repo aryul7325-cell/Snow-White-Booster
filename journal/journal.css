@@ -114,10 +114,10 @@ html.js .pane.on{display:block}
 .cta .btn:hover{background:rgba(255,255,255,.1)}
 .cta .btn--gold:hover{background:#EFC061}
 .cta .mss{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.cta .mss a{width:42px;height:42px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.cta .mss a{width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.18)}
 .cta .mss a:hover{transform:translateY(-2px)}
-.cta .mss img,.cta .mss svg{width:22px;height:22px;display:block}
-.cta .mss svg{color:#222}
+.cta .mss img{width:26px;height:26px;display:block;border-radius:6px}
+.cta .mss svg{width:26px;height:26px;display:block;color:#222}
 
 /* related */
 .related{margin:44px 0 0;border-top:1px solid var(--line);padding-top:22px}
