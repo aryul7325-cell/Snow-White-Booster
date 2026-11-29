@@ -4,7 +4,7 @@
 :root{
   --wine:#8C1D2F;--wine-d:#6F1524;--gold:#B08D54;--gold-l:#D9B36A;
   --ink:#1D2022;--muted:#6E6A63;--cream:#FBF8F3;--paper:#fff;--line:#E8E1D4;
-  --serif:'Playfair Display','Noto Serif KR',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif;
+  --serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif;
   --wrap:760px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
