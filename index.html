@@ -181,7 +181,8 @@ section.treat .pillars{margin-top:26px}
 .hero .facts{margin-top:0}
 @media (max-width:899px){.hero__body>.eyebrow.kd{margin:14px 0 14px}}
 /* 2026-11-29: single gold "1:1 CHAT" button + 4-channel popover (WhatsApp / KakaoTalk / Messenger / Zalo) */
-.chat{position:fixed;right:20px;bottom:20px;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:var(--sans)}
+.chat{position:fixed;right:20px;bottom:20px;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:var(--sans);pointer-events:none}
+.chat__fab,.chat__ic{pointer-events:auto}
 .chat__fab{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 20px 0 16px;border-radius:999px;background:#A6844A;color:#fff;box-shadow:0 10px 26px rgba(166,132,74,.36);font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .22s,box-shadow .22s,transform .22s}
 .chat__fab:hover{background:#8E6C33;box-shadow:0 12px 30px rgba(142,108,51,.4)}
 .chat__fab:active{transform:scale(.98)}
@@ -199,21 +200,24 @@ section.treat .pillars{margin-top:26px}
 .chat__fab .chat__x{display:none}
 .chat.on .chat__fab .chat__bubble{display:none}
 .chat.on .chat__fab .chat__x{display:block}
-.chat__panel{width:min(290px,calc(100vw - 40px));padding:15px 14px 13px;background:#FAF7F1;border:1px solid #E2D8C6;box-shadow:0 20px 46px rgba(43,38,34,.2);visibility:hidden;opacity:0;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease,visibility .2s}
-.chat.on .chat__panel{visibility:visible;opacity:1;transform:none}
-.chat__title{font:500 9px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#A6844A;margin:0 0 11px}
-.chat__opt{display:flex;align-items:center;gap:11px;width:100%;padding:9px 10px;background:#fff;border:1px solid #EAE1D1;color:#2B2622;text-align:left;text-decoration:none;font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
-.chat__opt+.chat__opt{margin-top:7px}
-.chat__opt:hover,.chat__opt:focus-visible{border-color:#A6844A;background:#FFFCF6;outline:none}
-.chat__ic{display:flex;flex:none;width:32px;height:32px;border-radius:50%;background:#F3EEE4;color:#2B2622;align-items:center;justify-content:center;font:700 8.5px/1 var(--sans);letter-spacing:.03em}
-.chat__ic svg{width:16px;height:16px}
-.chat__tx b{display:block;font:500 13.5px/1.25 var(--sans);letter-spacing:.01em}
-.chat__tx small{display:block;margin-top:2px;font:400 10.5px/1.3 var(--sans);color:#7B7568;letter-spacing:.02em}
-.chat__copy{display:block;width:100%;margin-top:8px;padding:8px 4px 2px;border-top:1px solid #EAE1D1;font:500 10px/1.3 var(--sans);letter-spacing:.06em;color:#8E6C33;text-align:center;cursor:pointer;background:none}
-.chat__copy:hover{color:#6F5326}
-.chat__toast{align-self:flex-end;padding:8px 13px;background:#2B2622;color:#FAF7F1;font:500 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;visibility:hidden;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s,visibility .2s;pointer-events:none}
-.chat__toast.on{visibility:visible;opacity:1;transform:none}
-@media (max-width:380px){.chat{right:14px;bottom:14px}.chat__fab{height:44px;padding:0 17px 0 14px;font-size:10px}.chat__panel{width:calc(100vw - 28px);padding:13px 12px 11px}}
+.chat__stack{display:flex;flex-direction:column;align-items:flex-end;gap:11px;pointer-events:none;visibility:hidden;opacity:0;transform:translateY(10px);transition:opacity .22s ease,transform .26s cubic-bezier(.22,.61,.36,1),visibility .26s}
+.chat.on .chat__stack{visibility:visible;opacity:1;transform:none}
+.chat__ic{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;flex:none;color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(43,38,34,.22),0 1px 3px rgba(43,38,34,.14);opacity:0;transform:translateY(8px) scale(.9);transition:opacity .2s ease,transform .24s cubic-bezier(.22,.61,.36,1),box-shadow .2s}
+.chat.on .chat__ic{opacity:1;transform:none}
+.chat.on .chat__ic:nth-child(1){transition-delay:.12s}
+.chat.on .chat__ic:nth-child(2){transition-delay:.08s}
+.chat.on .chat__ic:nth-child(3){transition-delay:.04s}
+.chat.on .chat__ic:nth-child(4){transition-delay:0s}
+.chat__ic:hover{box-shadow:0 9px 22px rgba(43,38,34,.26),0 2px 4px rgba(43,38,34,.16);transform:translateY(-1px) scale(1.05)}
+.chat__ic:active{transform:scale(.96)}
+.chat__ic:focus-visible{outline:2px solid #2B2622;outline-offset:3px}
+.chat__ic svg{width:26px;height:26px;display:block}
+.chat__ic--wa{background:#25D366;color:#fff}
+.chat__ic--kk{background:#FEE500;color:#3C1E1E}
+.chat__ic--ms{background:#0084FF;color:#fff}
+.chat__ic--zl{background:#0068FF;color:#fff}
+.chat__ic--zl b{font:800 13px/1 var(--sans);letter-spacing:-.03em;text-transform:none}
+@media (max-width:380px){.chat{right:14px;bottom:14px}.chat__fab{height:44px;padding:0 17px 0 14px;font-size:10px}.chat__ic{width:46px;height:46px}}
 @media (prefers-reduced-motion:reduce){.chat,.chat *{transition:none!important}}
 @media (max-width:380px){.chat__bdg{width:19px;height:19px}.chat__bdg+.chat__bdg{margin-left:-2px}.chat__bdg svg{width:13px;height:13px}.chat__bdg--zl b{font-size:6px}}
 </style>
@@ -301,29 +305,20 @@ section.treat .pillars{margin-top:26px}
 
 <footer>Provided for reference only; it does not replace an in-person examination with a licensed physician. Results vary with individual anatomy and skin condition.<br>© 2026 Dr. Shin · Korean Aesthetic Doctor</footer>
 
-<!-- 1:1 chat: one gold button, 4 channels inside the popover -->
+<!-- 1:1 chat: gold pill closed; tapping it floats the 4 round messenger icons above it (no card) -->
 <div class="chat" id="chat">
-  <div class="chat__panel" id="chatPanel" role="group" aria-label="Contact Dr. Shin directly">
-    <p class="chat__title">1:1 Consultation</p>
-    <a class="chat__opt" href="https://wa.me/c/84965796621" target="_blank" rel="noopener noreferrer">
-      <span class="chat__ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.83 9.83 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.47 2 12.04 2Zm0 17.98h-.01a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.1.81.83-3.03-.2-.31a8.14 8.14 0 0 1-1.25-4.29c0-4.52 3.68-8.19 8.2-8.19 2.19 0 4.25.86 5.8 2.4a8.14 8.14 0 0 1 2.4 5.8c0 4.52-3.68 8.13-8.2 8.13Z" fill="currentColor"/><path d="M17.02 13.98c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.6-1.5-1.87-.16-.27-.02-.42.12-.56.14-.13.31-.34.47-.52.16-.18.2-.31.31-.52.09-.18.05-.34-.02-.47-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.47.07-.7.34-.25.27-.93.9-.93 2.2 0 1.3.95 2.56 1.08 2.74.14.18 1.86 2.95 4.5 4.02.63.27 1.14.43 1.52.55.65.2 1.24.18 1.71.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.17.16-1.29-.07-.12-.25-.19-.52-.32Z" fill="currentColor"/></svg></span>
-      <span class="chat__tx"><b>WhatsApp</b><small>Chat now · +84 96 579 6621</small></span>
+  <div class="chat__stack" id="chatPanel" role="group" aria-label="Contact Dr. Shin directly">
+    <a class="chat__ic chat__ic--wa" href="https://wa.me/c/84965796621" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.83 9.83 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.47 2 12.04 2Zm0 17.98h-.01a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.1.81.83-3.03-.2-.31a8.14 8.14 0 0 1-1.25-4.29c0-4.52 3.68-8.19 8.2-8.19 2.19 0 4.25.86 5.8 2.4a8.14 8.14 0 0 1 2.4 5.8c0 4.52-3.68 8.13-8.2 8.13Z" fill="currentColor"/><path d="M17.02 13.98c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.6-1.5-1.87-.16-.27-.02-.42.12-.56.14-.13.31-.34.47-.52.16-.18.2-.31.31-.52.09-.18.05-.34-.02-.47-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.47.07-.7.34-.25.27-.93.9-.93 2.2 0 1.3.95 2.56 1.08 2.74.14.18 1.86 2.95 4.5 4.02.63.27 1.14.43 1.52.55.65.2 1.24.18 1.71.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.17.16-1.29-.07-.12-.25-.19-.52-.32Z" fill="currentColor"/></svg>
     </a>
-    <a class="chat__opt" href="https://open.kakao.com/o/sgouw7Yi" target="_blank" rel="noopener noreferrer">
-      <span class="chat__ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2c-4.72 0-8.5 3-8.5 6.72 0 2.4 1.6 4.5 4.02 5.71-.17.63-.63 2.32-.72 2.68-.11.44.17.43.35.31.15-.1 2.35-1.58 3.3-2.22.5.07 1.02.11 1.55.11 4.72 0 8.5-3 8.5-6.72S16.72 3.2 12 3.2Z" fill="currentColor"/></svg></span>
-      <span class="chat__tx"><b>KakaoTalk</b><small>Open chat · ID ayul7325</small></span>
+    <a class="chat__ic chat__ic--kk" href="https://open.kakao.com/o/sgouw7Yi" target="_blank" rel="noopener noreferrer" aria-label="KakaoTalk">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2c-4.72 0-8.5 3-8.5 6.72 0 2.4 1.6 4.5 4.02 5.71-.17.63-.63 2.32-.72 2.68-.11.44.17.43.35.31.15-.1 2.35-1.58 3.3-2.22.5.07 1.02.11 1.55.11 4.72 0 8.5-3 8.5-6.72S16.72 3.2 12 3.2Z" fill="currentColor"/></svg>
     </a>
-    <a class="chat__opt" href="https://m.me/61593982644731" target="_blank" rel="noopener noreferrer">
-      <span class="chat__ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.43 3.14 7.17.16.15.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.98-.87c.17-.08.36-.09.53-.04.91.25 1.88.38 2.91.38 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm6 7.46-2.94 4.66a1.5 1.5 0 0 1-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.94-4.66a1.5 1.5 0 0 1 2.17-.4l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63z" fill="currentColor" fill-rule="evenodd"/></svg></span>
-      <span class="chat__tx"><b>Messenger</b><small>Message us on Facebook</small></span>
+    <a class="chat__ic chat__ic--ms" href="https://m.me/61593982644731" target="_blank" rel="noopener noreferrer" aria-label="Messenger">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.43 3.14 7.17.16.15.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.98-.87c.17-.08.36-.09.53-.04.91.25 1.88.38 2.91.38 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm6 7.46-2.94 4.66a1.5 1.5 0 0 1-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.94-4.66a1.5 1.5 0 0 1 2.17-.4l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63z" fill="currentColor" fill-rule="evenodd"/></svg>
     </a>
-    <a class="chat__opt" href="https://zalo.me/0983158188" target="_blank" rel="noopener noreferrer">
-      <span class="chat__ic" aria-hidden="true">Zalo</span>
-      <span class="chat__tx"><b>Zalo</b><small>Chat · 0983 15 8188</small></span>
-    </a>
-    <button class="chat__copy" type="button" id="kakaoCopy">Copy KakaoTalk ID · ayul7325</button>
+    <a class="chat__ic chat__ic--zl" href="https://zalo.me/0983158188" target="_blank" rel="noopener noreferrer" aria-label="Zalo"><b>Zalo</b></a>
   </div>
-  <span class="chat__toast" id="chatToast" role="status" aria-live="polite">Copied!</span>
   <button class="chat__fab" type="button" id="chatFab" aria-expanded="false" aria-controls="chatPanel" aria-label="1:1 chat — WhatsApp, KakaoTalk, Messenger, Zalo">
     <span class="chat__badges" aria-hidden="true"><span class="chat__bdg chat__bdg--wa"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg></span><span class="chat__bdg chat__bdg--kk"><svg viewBox="0 0 24 24"><path d="M12 3.2c-4.72 0-8.5 3-8.5 6.72 0 2.4 1.6 4.5 4.02 5.71-.17.63-.63 2.32-.72 2.68-.11.44.17.43.35.31.15-.1 2.35-1.58 3.3-2.22.5.07 1.02.11 1.55.11 4.72 0 8.5-3 8.5-6.72S16.72 3.2 12 3.2Z" fill="currentColor"/></svg></span><span class="chat__bdg chat__bdg--ms"><svg viewBox="0 0 24 24"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.43 3.14 7.17.16.15.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.98-.87c.17-.08.36-.09.53-.04.91.25 1.88.38 2.91.38 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm6 7.46-2.94 4.66a1.5 1.5 0 0 1-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.94-4.66a1.5 1.5 0 0 1 2.17-.4l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="chat__bdg chat__bdg--zl"><b>Zalo</b></span></span>
     <span>1:1 Chat</span>
@@ -410,26 +405,15 @@ function fitKD(){const k=document.getElementById('kdText'),w=document.getElement
 fitKD();window.addEventListener('resize',fitKD);window.addEventListener('load',fitKD);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitKD);
 
-// 2026-11-29: one gold 1:1 chat button, 4 channels (WhatsApp / KakaoTalk / Messenger / Zalo) in the popover
+// 2026-11-29: gold 1:1 chat pill; tapping it floats the 4 round messenger icons above it (no card, outside-click / Esc closes)
 (function(){
-  var chat=document.getElementById('chat'),fab=document.getElementById('chatFab'),panel=document.getElementById('chatPanel'),
-      toast=document.getElementById('chatToast'),copy=document.getElementById('kakaoCopy');
+  var chat=document.getElementById('chat'),fab=document.getElementById('chatFab'),stack=document.getElementById('chatPanel');
   if(!chat||!fab)return;
-  var KAKAO_ID='ayul7325',toastT;
   function open(on){chat.classList.toggle('on',on);fab.setAttribute('aria-expanded',on?'true':'false');}
-  function say(msg){if(!toast)return;toast.textContent=msg;toast.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('on')},2000);}
   fab.addEventListener('click',function(e){e.stopPropagation();open(!chat.classList.contains('on'));});
   document.addEventListener('click',function(e){if(chat.classList.contains('on')&&!chat.contains(e.target))open(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&chat.classList.contains('on')){open(false);fab.focus();}});
-  if(panel)panel.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a.chat__opt'))setTimeout(function(){open(false)},150);});
-  if(copy)copy.addEventListener('click',function(e){e.stopPropagation();
-    var fallback=function(){try{var ta=document.createElement('textarea');ta.value=KAKAO_ID;ta.setAttribute('readonly','');
-      ta.style.cssText='position:fixed;top:0;left:-9999px;opacity:0';document.body.appendChild(ta);ta.select();
-      ta.setSelectionRange(0,KAKAO_ID.length);document.execCommand('copy');ta.remove();return true;}catch(err){return false;}};
-    var good=function(){say('KakaoTalk ID copied');},bad=function(){say('KakaoTalk ID: '+KAKAO_ID);};
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(KAKAO_ID).then(good,function(){fallback()?good():bad();});}
-    else{fallback()?good():bad();}
-  });
+  if(stack)stack.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a.chat__ic'))setTimeout(function(){open(false)},150);});
 })();
 </script>
 </body>
