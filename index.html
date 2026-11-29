@@ -188,15 +188,6 @@ section.treat .pillars{margin-top:26px}
 .chat__fab:active{transform:scale(.98)}
 .chat__fab:focus-visible{outline:2px solid #2B2622;outline-offset:3px}
 .chat__fab svg{width:18px;height:18px;flex:none}
-.chat__badges{display:inline-flex;align-items:center;flex:none}
-.chat__bdg{display:flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;flex:none;box-shadow:0 0 0 1.5px #fff,0 1px 2px rgba(43,38,34,.3)}
-.chat__bdg+.chat__bdg{margin-left:-2.5px}
-.chat__bdg svg{width:14px;height:14px;display:block}
-.chat__bdg--wa{background:#25D366;color:#fff}
-.chat__bdg--kk{background:#FEE500;color:#3C1E1E}
-.chat__bdg--ms{background:#0084FF;color:#fff}
-.chat__bdg--zl{background:#0068FF;color:#fff}
-.chat__bdg--zl b{font:800 6.4px/1 var(--sans);letter-spacing:-.02em;text-transform:none}
 .chat__fab .chat__x{display:none}
 .chat.on .chat__fab .chat__bubble{display:none}
 .chat.on .chat__fab .chat__x{display:block}
@@ -219,7 +210,6 @@ section.treat .pillars{margin-top:26px}
 .chat__ic--zl b{font:800 13px/1 var(--sans);letter-spacing:-.03em;text-transform:none}
 @media (max-width:380px){.chat{right:14px;bottom:14px}.chat__fab{height:44px;padding:0 17px 0 14px;font-size:10px}.chat__ic{width:46px;height:46px}}
 @media (prefers-reduced-motion:reduce){.chat,.chat *{transition:none!important}}
-@media (max-width:380px){.chat__bdg{width:19px;height:19px}.chat__bdg+.chat__bdg{margin-left:-2px}.chat__bdg svg{width:13px;height:13px}.chat__bdg--zl b{font-size:6px}}
 </style>
 <style>.cities__grid{grid-template-columns:1fr 1fr}.cities__grid a.city{padding:0 0 16px;overflow:hidden}.cities__grid a.city small{padding:0 8px;font-size:9px}.cities__grid a.city img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin:0 0 12px;transition:transform .6s}.cities__grid a.city:hover img{transform:scale(1.04)}</style></head>
 <body id="top">
@@ -320,7 +310,7 @@ section.treat .pillars{margin-top:26px}
     <a class="chat__ic chat__ic--zl" href="https://zalo.me/0983158188" target="_blank" rel="noopener noreferrer" aria-label="Zalo"><b>Zalo</b></a>
   </div>
   <button class="chat__fab" type="button" id="chatFab" aria-expanded="false" aria-controls="chatPanel" aria-label="1:1 chat — WhatsApp, KakaoTalk, Messenger, Zalo">
-    <span class="chat__badges" aria-hidden="true"><span class="chat__bdg chat__bdg--wa"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg></span><span class="chat__bdg chat__bdg--kk"><svg viewBox="0 0 24 24"><path d="M12 3.2c-4.72 0-8.5 3-8.5 6.72 0 2.4 1.6 4.5 4.02 5.71-.17.63-.63 2.32-.72 2.68-.11.44.17.43.35.31.15-.1 2.35-1.58 3.3-2.22.5.07 1.02.11 1.55.11 4.72 0 8.5-3 8.5-6.72S16.72 3.2 12 3.2Z" fill="currentColor"/></svg></span><span class="chat__bdg chat__bdg--ms"><svg viewBox="0 0 24 24"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.43 3.14 7.17.16.15.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.98-.87c.17-.08.36-.09.53-.04.91.25 1.88.38 2.91.38 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm6 7.46-2.94 4.66a1.5 1.5 0 0 1-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.94-4.66a1.5 1.5 0 0 1 2.17-.4l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="chat__bdg chat__bdg--zl"><b>Zalo</b></span></span>
+    <svg class="chat__bubble" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.4c-4.6 0-8.3 2.9-8.3 6.5 0 2.2 1.4 4.1 3.6 5.4l-.7 2.6c-.1.4.2.5.4.4.2-.1 2.4-1.5 3.3-2.1.5.1 1.1.1 1.7.1 4.6 0 8.3-2.9 8.3-6.5S16.6 3.4 12 3.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
     <span>1:1 Chat</span>
     <svg class="chat__x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
   </button>
