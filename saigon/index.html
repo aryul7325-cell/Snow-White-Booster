@@ -103,14 +103,14 @@ form{display:grid;gap:28px}
 .day:disabled{color:#C7C2B8;cursor:default}
 .day.today{border-color:#CFCAC0}
 .day.sel{background:var(--gold-d);color:#fff;border-color:var(--gold-d);font-weight:600}
-/* off-clinic days (2026-12-10~15 Korea Derma, 12-17~20 Hanoi): tinted, labelled, not selectable */
-.day.off{flex-direction:column;gap:1px;padding:2px 1px;background:#F7EFE9;border-color:#E5D5C7;color:#A08D80;cursor:not-allowed;overflow:hidden}
+/* off-clinic days (2026-12-10~14 Korea Derma, 12-17~20 Hanoi): neutral grey, labelled, not selectable */
+.day.off{flex-direction:column;gap:1px;padding:2px 1px;background:#F0F0F0;border-color:#E0E0E0;color:#9E9E9E;cursor:not-allowed;overflow:hidden}
 .day.off .n{font:400 14px/1 var(--sans)}
-.day.off .t{display:block;max-width:100%;font:700 6.4px/1.06 var(--sans);letter-spacing:.01em;color:var(--wine);overflow-wrap:anywhere}
+.day.off .t{display:block;max-width:100%;font:700 6.4px/1.06 var(--sans);letter-spacing:.01em;color:#8E8E8E;overflow-wrap:anywhere}
 @media (min-width:520px){.day.off .t{font-size:7.8px}}
 .cal__legend{margin-top:11px;border-top:1px solid #EAE4DA;padding-top:9px;display:grid;gap:4px;font:400 11.5px/1.4 var(--sans);color:#706B63}
 .cal__legend>span{display:block;position:relative;padding-left:15px;overflow-wrap:anywhere}
-.cal__legend i{position:absolute;left:0;top:4px;width:9px;height:9px;background:#F7EFE9;border:1px solid #E5D5C7}
+.cal__legend i{position:absolute;left:0;top:4px;width:9px;height:9px;background:#F0F0F0;border:1px solid #E0E0E0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{position:relative}
 .chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
