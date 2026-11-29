@@ -62,7 +62,7 @@ html.js .pane.on{display:block}
 .rule{height:1px;background:var(--line);margin:26px 0 0}
 .byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 0 0;font:400 11.5px/1.5 var(--sans);letter-spacing:.06em;color:var(--muted)}
 .byline b{font-weight:600;letter-spacing:.02em;color:var(--ink)}
-.byline .dot{width:3px;height:3px;border-radius:50%;background:var(--gold);display:inline-block}
+.byline .dot{width:3px;height:3px;border-radius:50%;background:var(--gold);display:inline-block;flex:none}
 
 .article-body{padding:30px 0 0}
 .article-body p{margin:0 0 20px}
@@ -161,5 +161,4 @@ html.js .pane.on{display:block}
 .hub-note{margin:0 0 34px;background:#fff;border:1px solid var(--line);padding:22px 24px;font-size:14.5px;line-height:1.7;color:#3a3d3f}
 .hub-note b{color:var(--ink)}
 
-/* mobile byline: the separator dots read as stray marks when the line wraps */
-@media (max-width:480px){.byline .dot{display:none}.byline{gap:4px 10px}}
+@media (max-width:480px){.byline{gap:5px 10px;font-size:11px}}
