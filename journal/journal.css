@@ -4,7 +4,7 @@
 :root{
   --wine:#8C1D2F;--wine-d:#6F1524;--gold:#B08D54;--gold-l:#D9B36A;
   --ink:#1D2022;--muted:#6E6A63;--cream:#FBF8F3;--paper:#fff;--line:#E8E1D4;
-  --serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif;
+  --serif:'Playfair Display','Noto Serif KR',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif;
   --wrap:760px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -46,6 +46,8 @@ em{font-style:italic}
 }
 
 /* ---------- language panes ---------- */
+[lang="ko"]{word-break:keep-all}
+[lang="ko"] h1,[lang="ko"] h2,[lang="ko"] h3,[lang="ko"] .stand,[lang="ko"] .pull{line-height:1.28}
 .pane{display:block}
 html.js .pane{display:none}
 html.js .pane.on{display:block}
@@ -158,3 +160,6 @@ html.js .pane.on{display:block}
 .card .meta .go{color:var(--wine);letter-spacing:.16em}
 .hub-note{margin:0 0 34px;background:#fff;border:1px solid var(--line);padding:22px 24px;font-size:14.5px;line-height:1.7;color:#3a3d3f}
 .hub-note b{color:var(--ink)}
+
+/* mobile byline: the separator dots read as stray marks when the line wraps */
+@media (max-width:480px){.byline .dot{display:none}.byline{gap:4px 10px}}
