@@ -27,7 +27,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="journal.css?v=6">
+<link rel="stylesheet" href="journal.css?v=7">
+<script>/* pick the language before first paint so the three panes never flash together */
+(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kdrv_journal_lang")||localStorage.getItem("kdrv_lang")||navigator.language||"en";q=String(q).toLowerCase();var l=q.indexOf("vi")===0?"vi":q.indexOf("ko")===0?"ko":"en";document.documentElement.setAttribute("data-lang",l);document.documentElement.classList.remove("nojs");document.documentElement.classList.add("js");}catch(e){}})();
+</script>
+
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Blog","@id":"https://kdoctorvietnam.com/journal/#blog","url":"https://kdoctorvietnam.com/journal/","name":"Dr. Shin Journal","description":"Clinical notes from Dr. Shin Kyoung-mi, a Korean aesthetic physician practising in Ho Chi Minh City since 2013.","inLanguage":["ko","en","vi"],"publisher":{"@id":"https://kdoctorvietnam.com/#clinic"},"author":{"@id":"https://kdoctorvietnam.com/#physician"},"blogPost":[

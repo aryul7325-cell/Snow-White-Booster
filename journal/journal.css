@@ -50,7 +50,10 @@ em{font-style:italic}
 [lang="ko"] h1,[lang="ko"] h2,[lang="ko"] h3,[lang="ko"] .stand,[lang="ko"] .pull{line-height:1.28}
 .pane{display:block}
 html.js .pane{display:none}
-html.js .pane.on{display:block}
+html.js .pane.on,
+html.js[data-lang="ko"] [data-pane="ko"],
+html.js[data-lang="en"] [data-pane="en"],
+html.js[data-lang="vi"] [data-pane="vi"]{display:block}
 
 /* ---------- article ---------- */
 .jmain{max-width:var(--wrap);margin:0 auto;padding:0 22px 70px}
