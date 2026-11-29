@@ -153,21 +153,29 @@ footer{padding:22px 22px calc(env(safe-area-inset-bottom,0px) + 30px);text-align
 /* 2026-11-29: single gold "1:1 CHAT" button + 4-channel popover (WhatsApp / KakaoTalk / Messenger / Zalo) */
 .chat{position:fixed;right:20px;bottom:20px;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:var(--sans);pointer-events:none}
 .chat__fab,.chat__ic{pointer-events:auto}
-.chat__fab{position:relative;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 20px 0 16px;border-radius:22px 22px 2px 22px;background:#A6844A;color:#fff;box-shadow:0 10px 26px rgba(166,132,74,.34);font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .22s,box-shadow .22s,transform .22s}
+.chat__fab{position:relative;display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:22px 22px 2px 22px;background:#A6844A;color:#fff;box-shadow:0 10px 26px rgba(166,132,74,.34);font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .22s,box-shadow .22s,transform .22s}
 .chat__fab:hover{background:#8E6C33;box-shadow:0 12px 30px rgba(142,108,51,.4)}
 .chat__fab:active{transform:scale(.98)}
 .chat__fab:focus-visible{outline:2px solid #2B2622;outline-offset:3px}
 .chat__fab svg{width:18px;height:18px;flex:none}
 .chat__fab::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none}
-.chat__fab::before{content:"";position:absolute;right:1px;bottom:-7px;width:12px;height:7px;background:inherit;clip-path:polygon(0 0,100% 0,100% 100%);transition:background .22s;pointer-events:none}
-@keyframes chatNudge{0%,22%,52%,100%{translate:0 0}32%{translate:0 -3.5px}42%{translate:0 0}}
-@keyframes chatHalo{0%{box-shadow:0 0 0 0 rgba(166,132,74,.46)}30%{box-shadow:0 0 0 7px rgba(166,132,74,.16)}62%,100%{box-shadow:0 0 0 14px rgba(166,132,74,0)}}
-.chat:not(.on) .chat__fab{animation:chatNudge 3.6s cubic-bezier(.36,0,.24,1) infinite}
-.chat:not(.on) .chat__fab::after{animation:chatHalo 3.6s ease-out infinite}
-.chat.on .chat__fab,.chat.on .chat__fab::after{animation:none;translate:0 0}
-.chat__fab .chat__x{display:none}
-.chat.on .chat__fab .chat__bubble{display:none}
-.chat.on .chat__fab .chat__x{display:block}
+.chat__fab::before{content:"";position:absolute;right:1px;bottom:-7px;width:12px;height:7px;background:inherit;clip-path:polygon(0 0,100% 0,100% 100%);transition:background .22s;pointer-events:none;z-index:1}
+/* 2026-11-29c: livelier closed-state attention — 2.2s cycle, three-beat bounce with a 1->1.05 scale pulse and a crisp gold halo ring; everything stops while the popover is open */
+@keyframes chatBounce{0%,100%{translate:0 0;scale:1}12%{translate:0 -7px;scale:1.05}24%{translate:0 0;scale:1}34%{translate:0 -3.5px;scale:1.025}46%{translate:0 0;scale:1}60%{translate:0 -1.2px;scale:1.008}72%,100%{translate:0 0;scale:1}}
+@keyframes chatHalo{0%{box-shadow:0 0 0 0 rgba(166,132,74,.38)}12%{box-shadow:0 0 0 5px rgba(166,132,74,.2)}40%{box-shadow:0 0 0 11px rgba(166,132,74,.08)}65%,100%{box-shadow:0 0 0 16px rgba(166,132,74,0)}}
+@keyframes chatRing{0%{opacity:.9;scale:1}38%{opacity:.5;scale:1.12}72%{opacity:.16;scale:1.2}92%,100%{opacity:0;scale:1.24}}
+.chat:not(.on) .chat__fab{animation:chatBounce 2.2s cubic-bezier(.3,0,.25,1) infinite}
+.chat:not(.on) .chat__fab::after{animation:chatHalo 2.2s cubic-bezier(.2,.55,.3,1) infinite}
+.chat:not(.on) .chat__ring{animation:chatRing 2.2s cubic-bezier(.2,.55,.3,1) infinite}
+.chat:not(.on) .chat__fab:hover,.chat:not(.on) .chat__fab:focus-visible{animation-play-state:paused}
+.chat.on .chat__fab,.chat.on .chat__fab::after{animation:none;translate:0 0;scale:1}
+.chat.on .chat__ring{animation:none;opacity:0;scale:1}
+/* label only when closed; the close mark fades in over the same spot, so the pill never changes size */
+.chat__label{display:block;transition:opacity .16s ease}
+.chat__ring{position:absolute;inset:0;border-radius:inherit;border:1.5px solid rgba(166,132,74,.7);opacity:0;pointer-events:none}
+.chat__x{position:absolute;left:50%;top:50%;translate:-50% -50%;opacity:0;pointer-events:none;transition:opacity .16s ease}
+.chat.on .chat__fab .chat__label{opacity:0}
+.chat.on .chat__fab .chat__x{opacity:1}
 .chat__stack{display:flex;flex-direction:column;align-items:flex-end;gap:11px;pointer-events:none;visibility:hidden;opacity:0;transform:translateY(10px);transition:opacity .22s ease,transform .26s cubic-bezier(.22,.61,.36,1),visibility .26s}
 .chat.on .chat__stack{visibility:visible;opacity:1;transform:none}
 .chat__ic{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;flex:none;color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(43,38,34,.22),0 1px 3px rgba(43,38,34,.14);opacity:0;transform:translateY(8px) scale(.9);transition:opacity .2s ease,transform .24s cubic-bezier(.22,.61,.36,1),box-shadow .2s}
@@ -186,8 +194,8 @@ footer{padding:22px 22px calc(env(safe-area-inset-bottom,0px) + 30px);text-align
 .chat__ic--ms{background:#fff}
 .chat__ic--ms svg{width:30px;height:30px}
 .chat__ic--zl{background:#0068FF;overflow:hidden}
-@media (max-width:380px){.chat{right:14px;bottom:14px}.chat__fab{height:44px;padding:0 17px 0 14px;font-size:10px;border-radius:20px 20px 2px 20px}.chat__ic{width:46px;height:46px}}
-@media (prefers-reduced-motion:reduce){.chat,.chat *{transition:none!important}.chat__fab,.chat__fab::after{animation:none!important}}
+@media (max-width:380px){.chat{right:14px;bottom:14px}.chat__fab{height:44px;padding:0 19px;font-size:10px;border-radius:20px 20px 2px 20px}.chat__ic{width:46px;height:46px}}
+@media (prefers-reduced-motion:reduce){.chat,.chat *{transition:none!important}.chat__fab,.chat__fab::after,.chat__ring{animation:none!important}.chat__ring{opacity:0}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -316,8 +324,8 @@ footer{padding:22px 22px calc(env(safe-area-inset-bottom,0px) + 30px);text-align
     <a class="chat__ic chat__ic--kk" href="https://open.kakao.com/o/sgouw7Yi" target="_blank" rel="noopener noreferrer" aria-label="KakaoTalk"><svg viewBox="0 0 24 24" fill="#3A1D1D" aria-hidden="true"><path d="M12 3.2c-4.72 0-8.5 3-8.5 6.72 0 2.4 1.6 4.5 4.02 5.71-.17.63-.63 2.32-.72 2.68-.11.44.17.43.35.31.15-.1 2.35-1.58 3.3-2.22.5.07 1.02.11 1.55.11 4.72 0 8.5-3 8.5-6.72S16.72 3.2 12 3.2z"/></svg></a>
   </div>
   <button class="chat__fab" type="button" id="chatFab" aria-expanded="false" aria-controls="chatPanel" aria-label="1:1 chat — WhatsApp, KakaoTalk, Messenger, Zalo">
-    <svg class="chat__bubble" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.4c-4.6 0-8.3 2.9-8.3 6.5 0 2.2 1.4 4.1 3.6 5.4l-.7 2.6c-.1.4.2.5.4.4.2-.1 2.4-1.5 3.3-2.1.5.1 1.1.1 1.7.1 4.6 0 8.3-2.9 8.3-6.5S16.6 3.4 12 3.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-    <span>1:1 Chat</span>
+    <span class="chat__label">1:1 Chat</span>
+    <span class="chat__ring" aria-hidden="true"></span>
     <svg class="chat__x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
   </button>
 </div>
