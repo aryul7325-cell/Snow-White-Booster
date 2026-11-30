@@ -292,7 +292,7 @@ html[data-lang="ja"] .visit dd,html[data-lang^="zh"] .visit dd{word-break:keep-a
   <p class="k" data-i18n="band.k">Private 1:1 Consultation</p>
   <p class="d" id="dateLine"></p>
   <p class="h" data-i18n="band.h">By appointment only. Pick a day, and tell us where to reply.</p>
-  <p class="off"><i aria-hidden="true"></i><span data-i18n="off.notice">Note: Clinic closed on Sat, 5 Dec 2026</span></p>
+  <p class="off" id="offNotice"><i aria-hidden="true"></i><span data-i18n="off.notice">Note: Clinic closed on Sat, 5 Dec 2026</span></p>
 </div>
 
 <section class="book">
@@ -304,7 +304,7 @@ html[data-lang="ja"] .visit dd,html[data-lang^="zh"] .visit dd{word-break:keep-a
           <div class="cal__nav"><button type="button" id="prev" aria-label="Previous month" data-i18n-aria="aria.prev">‹</button><strong id="mLabel"></strong><button type="button" id="next" aria-label="Next month" data-i18n-aria="aria.next">›</button></div>
           <div class="grid" id="grid"></div>
           <div class="cal__legend">
-            <span><i aria-hidden="true"></i><span data-i18n="block.l0">Sat 5 Dec · Clinic closed — not open for booking</span></span>
+            <span data-off-legend><i aria-hidden="true"></i><span data-i18n="block.l0">Sat 5 Dec · Clinic closed — not open for booking</span></span>
             <span><i aria-hidden="true"></i><span data-i18n="block.l1">10–14 Dec · Korea Derma (Seoul) — not open for booking</span></span>
             <span><i aria-hidden="true"></i><span data-i18n="block.l2">17–20 Dec · Hanoi clinic — not open for booking</span></span>
           </div>
@@ -564,6 +564,10 @@ setTimeout(()=>rv.forEach(show),2500);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&chat.classList.contains('on')){open(false);fab.focus();}});
   if(stack)stack.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a.chat__ic'))setTimeout(function(){open(false)},150);});
 })();
+// 2026-11-30: the 5 Dec clinic-off notice removes itself once that day is over
+(function(){var end=new Date(2026,11,5,23,59,59);if(new Date()<=end)return;
+  var n=document.getElementById('offNotice');if(n)n.parentNode.removeChild(n);
+  var l=document.querySelector('[data-off-legend]');if(l)l.parentNode.removeChild(l);})();
 </script>
 </body>
 </html>
