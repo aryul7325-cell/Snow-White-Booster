@@ -153,6 +153,23 @@ form{display:grid;gap:28px}
 .about p{font-size:15px;line-height:1.6;color:#33363A}
 .about p+p{margin-top:12px}
 .about a.more{color:var(--wine);font-weight:600}
+/* FAQ — 6 questions, same accordion component as the home page (added 2026-12-06) */
+.faq{background:#fff;padding:32px 0 40px}
+.faq h2{font:400 clamp(24px,6vw,32px)/1.15 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+.faq__list{margin-top:22px;border-top:1px solid var(--line)}
+.faq__i{border-bottom:1px solid var(--line);padding:0}
+.faq__i summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:17px 0;font:400 17px/1.35 var(--serif);color:var(--ink)}
+.faq__i summary::-webkit-details-marker{display:none}
+.faq__i summary::marker{content:""}
+.faq__i summary span{flex:1;min-width:0;overflow-wrap:break-word}
+.faq__pm{position:relative;flex:none;width:13px;height:13px;transform:translateY(3px)}
+.faq__pm:before,.faq__pm:after{content:"";position:absolute;left:50%;top:50%;background:var(--gold-d);transition:transform .25s,opacity .25s}
+.faq__pm:before{width:13px;height:1px;transform:translate(-50%,-50%)}
+.faq__pm:after{width:1px;height:13px;transform:translate(-50%,-50%)}
+.faq__i[open] .faq__pm:after{opacity:0;transform:translate(-50%,-50%) scaleY(0)}
+.faq__i p{padding:0 24px 20px 0;color:var(--muted);font-size:14.5px;line-height:1.66}
+html[data-lang="ja"] .faq__i summary span,html[data-lang^="zh"] .faq__i summary span{word-break:keep-all;overflow-wrap:break-word}
+@media (max-width:360px){.faq__i summary{font-size:16px;gap:12px}.faq__i p{font-size:14px;line-height:1.6}}
 footer{padding:22px 22px calc(env(safe-area-inset-bottom,0px) + 30px);text-align:center;font-size:11px;line-height:1.6;color:var(--muted);max-width:720px;margin:0 auto}
 
 /* reveal — content stays visible unless JS is running, plus a safety timer */
@@ -244,7 +261,8 @@ html[data-lang="ja"] .visit dd,html[data-lang^="zh"] .visit dd{word-break:keep-a
 {"@context":"https://schema.org","@graph":[
 {"@type":"Physician","@id":"https://kdoctorvietnam.com/#physician","name":"Dr. Shin Kyoung Mi","alternateName":["닥터신","신경미","Shin Kyoung Mi"],"url":"https://kdoctorvietnam.com/","image":"https://kdoctorvietnam.com/og/snow-white-booster.jpg","jobTitle":"Aesthetic physician","description":"Korean aesthetic physician with 23 years in aesthetic medicine, practising in Ho Chi Minh City since 2014. Holder of Vietnam Ministry of Health practice certificate 0020382/BYT-CCHN and Korean physician licence No. 63896.","medicalSpecialty":["Dermatology"],"worksFor":[{"@id":"https://kdoctorvietnam.com/#clinic-saigon"},{"@id":"https://kdoctorvietnam.com/#clinic-hanoi"}],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"license","name":"Vietnam Ministry of Health practice certificate (CCHN)","identifier":"0020382/BYT-CCHN","recognizedBy":{"@type":"Organization","name":"Bộ Y tế Việt Nam (Vietnam Ministry of Health)"}},{"@type":"EducationalOccupationalCredential","credentialCategory":"license","name":"Korean physician licence (MOHW)","identifier":"63896","recognizedBy":{"@type":"Organization","name":"Ministry of Health and Welfare, Republic of Korea"}}],"knowsAbout":["Dermal filler","Radiesse calcium hydroxylapatite collagen biostimulation","Filler revision with hyaluronidase","Tear trough and under-eye treatment","Facial anatomy and aesthetic face design"],"areaServed":["Ho Chi Minh City","Hanoi","Vietnam"]},
 {"@type":"MedicalClinic","@id":"https://kdoctorvietnam.com/#clinic-saigon","name":"Liosa Beauty Medi","url":"https://kdoctorvietnam.com/saigon/","image":"https://kdoctorvietnam.com/og/snow-white-booster.jpg","description":"Private aesthetic clinic in District 1, Ho Chi Minh City, where Dr. Shin Kyoung Mi consults in person.","address":{"@type":"PostalAddress","streetAddress":"9 Phùng Khắc Khoan, Đa Kao","addressLocality":"Quận 1, Ho Chi Minh City","addressCountry":"VN"},"telephone":"+84 96 579 6621","medicalSpecialty":["Dermatology"],"availableService":[{"@type":"MedicalTherapy","name":"Dermal filler"},{"@type":"MedicalTherapy","name":"Radiesse CaHA collagen booster (Snow White Booster)"},{"@type":"MedicalTherapy","name":"Filler revision and hyaluronidase dissolution"},{"@type":"MedicalTherapy","name":"Tear trough and under-eye treatment"}],"sameAs":["https://www.facebook.com/KdoctorVietnam","https://www.instagram.com/dr.shin_kr_vn/","https://m.me/61593982644731","https://zalo.me/0983158188","https://wa.me/84965796621","https://line.me/ti/p/PS-B7qxFwS"],"areaServed":"Ho Chi Minh City"},
-{"@type":"MedicalClinic","@id":"https://kdoctorvietnam.com/#clinic-hanoi","name":"Thanh Hang Beauty Medi","url":"https://www.beautymedi.vn/","address":{"@type":"PostalAddress","streetAddress":"36 Tuệ Tĩnh, Hai Bà Trưng","addressLocality":"Hà Nội","addressCountry":"VN"},"areaServed":"Hanoi"}
+{"@type":"MedicalClinic","@id":"https://kdoctorvietnam.com/#clinic-hanoi","name":"Thanh Hang Beauty Medi","url":"https://www.beautymedi.vn/","address":{"@type":"PostalAddress","streetAddress":"36 Tuệ Tĩnh, Hai Bà Trưng","addressLocality":"Hà Nội","addressCountry":"VN"},"areaServed":"Hanoi"},
+{"@type":"FAQPage","@id":"https://kdoctorvietnam.com/saigon/#faq","url":"https://kdoctorvietnam.com/saigon/","mainEntity":[{"@type":"Question","name":"Are all products genuine and opened in front of me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every filler, botox, and skin booster (including Radiesse) is 100% authentic and sealed. Dr. Shin checks the box, expiration date, and QR verification seal together with you before opening it on the spot."}},{"@type":"Question","name":"Can I consult directly in English or Korean?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dr. Shin conducts 1:1 consultations directly in Korean and English, with Vietnamese and Chinese interpretation support available at the clinic so there is zero communication gap."}},{"@type":"Question","name":"What are Dr. Shin's medical credentials?","acceptedAnswer":{"@type":"Answer","text":"Dr. Shin Kyoung Mi holds both a Korean physician license and a Vietnam Ministry of Health Dermatology practice license (0020382/BYT-CCHN). With 23 years of aesthetic experience, including over 13 years practicing full-time in Ho Chi Minh City, she is never a flying doctor."}},{"@type":"Question","name":"Do you recommend a lot of volume or push extra treatments?","acceptedAnswer":{"@type":"Answer","text":"No. As a Face Designer, Dr. Shin focuses on natural facial harmony rather than high-volume templates. If a procedure is not needed yet, she honestly advises you to wait."}},{"@type":"Question","name":"How are prices and bookings handled?","acceptedAnswer":{"@type":"Answer","text":"Treatment plans and transparent pricing are explained clearly before any procedure, never forced. Consultations are 1:1 by appointment via kdoctorvietnam.com or WhatsApp (+84 965 796 621)."}},{"@type":"Question","name":"Where is the clinic located and what are the hours?","acceptedAnswer":{"@type":"Answer","text":"9 Phung Khac Khoan, District 1, Ho Chi Minh City (at Liosa Beauty Medi). Open Monday to Saturday, 10:00 AM to 6:00 PM (closed Sundays, advance booking required)."}}]}
 ]}
 </script>
 <style>.foot__social{display:flex;justify-content:center;gap:12px;margin:0 0 16px;flex-wrap:wrap}.foot__sc{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;font:500 11px/1 var(--sans);letter-spacing:.08em;color:var(--ink);text-decoration:none;background:transparent}.foot__sc--fb svg{color:#0866FF}.foot__sc--ig svg{color:#C13584}.foot__sc:active{opacity:.7}</style>
@@ -362,6 +380,39 @@ html[data-lang="ja"] .visit dd,html[data-lang^="zh"] .visit dd{word-break:keep-a
   </div>
 </section>
 
+<div class="sec-h"><div class="wrap"><span data-i18n="faq.head">FAQ</span></div></div>
+<section class="faq rv" id="faq">
+  <div class="wrap">
+    <h2 data-i18n="faq.h2">Questions,<br><em>answered.</em></h2>
+    <div class="faq__list">
+      <details class="faq__i">
+        <summary><span data-i18n="faq.q1">Are all products genuine and opened in front of me?</span><i class="faq__pm" aria-hidden="true"></i></summary>
+        <p data-i18n="faq.a1">Yes. Every filler, botox, and skin booster (including Radiesse) is 100% authentic and sealed. Dr. Shin checks the box, expiration date, and QR verification seal together with you before opening it on the spot.</p>
+      </details>
+      <details class="faq__i">
+        <summary><span data-i18n="faq.q2">Can I consult directly in English or Korean?</span><i class="faq__pm" aria-hidden="true"></i></summary>
+        <p data-i18n="faq.a2">Yes. Dr. Shin conducts 1:1 consultations directly in Korean and English, with Vietnamese and Chinese interpretation support available at the clinic so there is zero communication gap.</p>
+      </details>
+      <details class="faq__i">
+        <summary><span data-i18n="faq.q3">What are Dr. Shin’s medical credentials?</span><i class="faq__pm" aria-hidden="true"></i></summary>
+        <p data-i18n="faq.a3">Dr. Shin Kyoung Mi holds both a Korean physician license and a Vietnam Ministry of Health Dermatology practice license (0020382/BYT-CCHN). With 23 years of aesthetic experience—including over 13 years practicing full-time in Ho Chi Minh City—she is never a “flying doctor.”</p>
+      </details>
+      <details class="faq__i">
+        <summary><span data-i18n="faq.q4">Do you recommend a lot of volume or push extra treatments?</span><i class="faq__pm" aria-hidden="true"></i></summary>
+        <p data-i18n="faq.a4">No. As a “Face Designer,” Dr. Shin focuses on natural facial harmony rather than high-volume templates. If a procedure is not needed yet, she honestly advises you to wait.</p>
+      </details>
+      <details class="faq__i">
+        <summary><span data-i18n="faq.q5">How are prices and bookings handled?</span><i class="faq__pm" aria-hidden="true"></i></summary>
+        <p data-i18n="faq.a5">Treatment plans and transparent pricing are explained clearly before any procedure—never forced. Consultations are 1:1 by appointment via kdoctorvietnam.com or WhatsApp (+84 965 796 621).</p>
+      </details>
+      <details class="faq__i">
+        <summary><span data-i18n="faq.q6">Where is the clinic located and what are the hours?</span><i class="faq__pm" aria-hidden="true"></i></summary>
+        <p data-i18n="faq.a6">9 Phùng Khắc Khoan, District 1, Ho Chi Minh City (at Liosa Beauty Medi). Open Monday to Saturday, 10:00 AM – 6:00 PM (closed Sundays, advance booking required).</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <div class="sec-h"><div class="wrap"><span data-i18n="about.head">About Dr. Shin</span></div></div>
 <section class="about rv">
   <div class="wrap">
@@ -397,6 +448,101 @@ html[data-lang="ja"] .visit dd,html[data-lang^="zh"] .visit dd{word-break:keep-a
 
 <script>
 window.I18N = {"en":{"about.journal":"Read the Dr. Shin Journal →","meta.title":"K-Beauty in Saigon · Dr. Shin · Liosa Beauty Medi, District 1","meta.desc":"Dr. Shin · Korean Aesthetic Doctor in Vietnam. Private 1:1 consultation at Liosa Beauty Medi, Số 9 Phùng Khắc Khoan, District 1, Ho Chi Minh City. Practicing in Vietnam since 2014 · licensed in Vietnam (CCHN) and Korea (MOHW).","nav.home":"Home","logo.sub":"Korean Aesthetic Doctor","strip.saigon":"Saigon","strip.district":"District 1","strip.clinicT":"Clinic","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"Consultation","strip.consultD":"Private 1:1","strip.book":"Book","hero.tab":"Book now","hero.h1":"K-Beauty in Saigon","hero.p":"Meet a Korean aesthetic doctor in District 1","band.k":"Private 1:1 Consultation","band.h":"By appointment only. Pick a day, and tell us where to reply.","form.l1":"1 · Preferred date","form.l2":"2 · Preferred time","form.l3":"3 · Reply via","form.l4":"4 · Your contact","form.name":"Name","form.ph_contact":"Choose a messenger first","form.ph_name":"Your name","form.submit":"Request Appointment","done.lbl":"Request received","done.h3":"Thank you.","done.p":"We will check Dr. Shin’s availability and reply via your chosen messenger.","visit.head":"Visit · Saigon","visit.clinicT":"Clinic","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"Area","visit.areaD":"Đa Kao, District 1","visit.addrT":"Address","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, District 1, Ho Chi Minh City","visit.maps":"Open in Google Maps","about.head":"About Dr. Shin","about.f1b":"Since 2014","about.f1s":"in Vietnam","about.f2s":"Vietnam licence","about.f3s":"Korea licence","about.p1":"A Korean doctor practicing in Vietnam. Collagen biostimulation, placed at the precise depth: it doesn’t fill, it refines.","about.more":"More about Dr. Shin and the treatment →","foot.disc":"Provided for reference only; it does not replace an in-person examination with a licensed physician. Results vary with individual anatomy and skin condition.","foot.copy":"© 2026 Dr. Shin · Korean Aesthetic Doctor","chat.label":"1:1 Chat","chat.fab":"1:1 chat — Messenger, Zalo, WhatsApp, LINE","chat.panel":"Contact Dr. Shin directly","aria.prev":"Previous month","aria.next":"Next month","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"dow":["Mo","Tu","We","Th","Fr","Sa","Su"],"mf":"{m} {y}","locale":"en-GB","chooseDate":"Choose your date below","block.tag1":"Korea Derma","block.tag2":"Hanoi","block.l1":"10–14 Dec · Korea Derma (Seoul) — not open for booking","block.l2":"17–20 Dec · Hanoi clinic — not open for booking","e_block":"Dr. Shin is away on those dates. Please choose another day.","via":"via","hint":{"Zalo":["Your Zalo number or ID","tel"],"WhatsApp":["Your WhatsApp number (with country code)","tel"],"LINE":["Your LINE ID","text"],"Email":["Your email address","email"]},"e_date":"Please choose a date.","e_time":"Please choose a time.","e_mess":"Please choose how we should reply.","e_contact":"Please enter your contact or ID.","e_email":"Please enter a valid email address.","e_generic":"Sorry, something went wrong. Please try again.","sending":"Sending…","submit":"Request Appointment","nav.journal":"Journal"},"vi":{"about.journal":"Đọc tạp chí của bác sĩ Shin →","meta.title":"K-Beauty tại Sài Gòn · Dr. Shin · Liosa Beauty Medi, Quận 1","meta.desc":"Dr. Shin · Bác sĩ Thẩm mỹ Hàn Quốc tại Việt Nam. Tư vấn riêng 1:1 tại Liosa Beauty Medi, Số 9 Phùng Khắc Khoan, Quận 1, TP.HCM. Hành nghề tại Việt Nam từ năm 2014 · Chứng chỉ hành nghề (CCHN) · Giấy phép hành nghề Hàn Quốc (MOHW).","nav.home":"Trang chủ","logo.sub":"Bác sĩ thẩm mỹ Hàn Quốc","strip.saigon":"Sài Gòn","strip.district":"Quận 1","strip.clinicT":"Phòng khám","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"Tư vấn","strip.consultD":"Riêng 1:1","strip.book":"Đặt lịch","hero.tab":"Đặt lịch ngay","hero.h1":"K-Beauty tại Sài Gòn","hero.p":"Gặp bác sĩ thẩm mỹ Hàn Quốc tại Quận&nbsp;1","band.k":"Tư vấn riêng 1:1","band.h":"Chỉ nhận lịch hẹn trước. Chọn ngày và cho chúng tôi biết kênh phản hồi.","form.l1":"1 · Ngày mong muốn","form.l2":"2 · Giờ mong muốn","form.l3":"3 · Kênh phản hồi","form.l4":"4 · Thông tin liên hệ","form.name":"Tên","form.ph_contact":"Chọn kênh liên lạc trước","form.ph_name":"Tên của bạn","form.submit":"Gửi yêu cầu đặt lịch","done.lbl":"Đã nhận yêu cầu","done.h3":"Cảm ơn bạn.","done.p":"Chúng tôi sẽ kiểm tra lịch của Dr. Shin và phản hồi qua kênh bạn đã chọn.","visit.head":"Địa chỉ · Sài Gòn","visit.clinicT":"Phòng khám","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"Khu vực","visit.areaD":"Đa Kao, Quận 1","visit.addrT":"Địa chỉ","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, Quận 1, TP. Hồ Chí Minh","visit.maps":"Mở trên Google Maps","about.head":"Về Dr. Shin","about.f1b":"Từ 2014","about.f1s":"tại Việt Nam","about.f2s":"Chứng chỉ Việt Nam","about.f3s":"Giấy phép Hàn Quốc","about.p1":"Bác sĩ Hàn Quốc hành nghề tại Việt Nam. Liệu pháp kích thích collagen tự thân, đặt đúng độ sâu: không làm đầy, chỉ tinh chỉnh.","about.more":"Tìm hiểu thêm về Dr. Shin và liệu trình →","foot.disc":"Thông tin chỉ mang tính tham khảo, không thay thế việc thăm khám trực tiếp với bác sĩ có giấy phép hành nghề. Kết quả có thể khác nhau tùy cơ địa và tình trạng da của từng người.","foot.copy":"© 2026 Dr. Shin · Bác sĩ Thẩm mỹ Hàn Quốc","chat.label":"Chat 1:1","chat.fab":"Chat 1:1 — Messenger, Zalo, WhatsApp, LINE","chat.panel":"Liên hệ trực tiếp với Dr. Shin","aria.prev":"Tháng trước","aria.next":"Tháng sau","months":["Tháng 1","Tháng 2","Tháng 3","Tháng 4","Tháng 5","Tháng 6","Tháng 7","Tháng 8","Tháng 9","Tháng 10","Tháng 11","Tháng 12"],"dow":["T2","T3","T4","T5","T6","T7","CN"],"mf":"{m} {y}","locale":"vi-VN","chooseDate":"Chọn ngày của bạn bên dưới","block.tag1":"Korea Derma","block.tag2":"Hanoi","block.l1":"10–14/12 · Korea Derma (Seoul) — không nhận đặt lịch","block.l2":"17–20/12 · Phòng khám Hà Nội — không nhận đặt lịch","e_block":"Bác sĩ Shin vắng trong những ngày này. Vui lòng chọn ngày khác.","via":"qua","hint":{"Zalo":["Số Zalo hoặc ID của bạn","tel"],"WhatsApp":["Số WhatsApp (kèm mã quốc gia)","tel"],"LINE":["ID LINE của bạn","text"],"Email":["Địa chỉ email của bạn","email"]},"e_date":"Vui lòng chọn ngày.","e_time":"Vui lòng chọn giờ.","e_mess":"Vui lòng chọn kênh phản hồi.","e_contact":"Vui lòng nhập thông tin liên hệ hoặc ID.","e_email":"Vui lòng nhập địa chỉ email hợp lệ.","e_generic":"Xin lỗi, đã có lỗi xảy ra. Vui lòng thử lại.","sending":"Đang gửi…","submit":"Gửi yêu cầu đặt lịch","nav.journal":"Tạp chí"},"zh-tw":{"about.journal":"閱讀 Dr. Shin 專欄 →","meta.title":"西貢 K-Beauty · Dr. Shin · Liosa Beauty Medi，第一郡","meta.desc":"Dr. Shin · 韓國醫美醫師（越南）。於胡志明市第一郡 Liosa Beauty Medi（Số 9 Phùng Khắc Khoan）提供一對一私密諮詢。2014 年起在越南執業 · 越南衛生部執業證書（CCHN）· 韓國保健福祉部醫師執照（MOHW）。","nav.home":"首頁","logo.sub":"韓國醫美醫師","strip.saigon":"西貢","strip.district":"第一郡","strip.clinicT":"診所","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"諮詢","strip.consultD":"一對一","strip.book":"預約","hero.tab":"立即預約","hero.h1":"西貢 K-Beauty","hero.p":"在第一郡與韓國醫美醫師面對面","band.k":"一對一私密諮詢","band.h":"僅接受預約。請選擇日期，並告訴我們回覆方式。","form.l1":"1 · 希望日期","form.l2":"2 · 希望時間","form.l3":"3 · 回覆方式","form.l4":"4 · 您的聯絡方式","form.name":"姓名","form.ph_contact":"請先選擇聯絡方式","form.ph_name":"您的姓名","form.submit":"送出預約申請","done.lbl":"已收到申請","done.h3":"謝謝您。","done.p":"我們會確認 Dr. Shin 的門診時間，並透過您選擇的聯絡方式回覆。","visit.head":"門診資訊 · 西貢","visit.clinicT":"診所","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"區域","visit.areaD":"Đa Kao, 第一郡","visit.addrT":"地址","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, 第一郡, 胡志明市","visit.maps":"在 Google 地圖開啟","about.head":"關於 Dr. Shin","about.f1b":"2014 年起","about.f1s":"越南執業","about.f2s":"越南執業證書","about.f3s":"韓國醫師執照","about.p1":"在越南執業的韓國醫師。自體膠原蛋白增生療程，精準植入正確層次：不是填充，而是精雕。","about.more":"了解更多 Dr. Shin 與療程 →","foot.disc":"本頁僅供參考，不能取代由合格醫師進行的面對面診察。效果因個人體質與膚況而異。","foot.copy":"© 2026 Dr. Shin · 韓國醫美醫師","chat.label":"1:1 諮詢","chat.fab":"1:1 諮詢 — Messenger、Zalo、WhatsApp、LINE","chat.panel":"直接聯絡 Dr. Shin","aria.prev":"上個月","aria.next":"下個月","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"dow":["一","二","三","四","五","六","日"],"mf":"{y}年{m}","locale":"zh-TW","chooseDate":"請在下方選擇日期","block.tag1":"Korea Derma","block.tag2":"河內","block.l1":"12/10–14 · Korea Derma（首爾）— 暫停線上預約","block.l2":"12/17–20 · 河內診所 — 暫停線上預約","e_block":"該日期醫師不在，無法預約。請選擇其他日期。","via":"透過","hint":{"Zalo":["您的 Zalo 號碼或 ID","tel"],"WhatsApp":["您的 WhatsApp 號碼（含國碼）","tel"],"LINE":["您的 LINE ID","text"],"Email":["您的電子郵件地址","email"]},"e_date":"請選擇日期。","e_time":"請選擇時間。","e_mess":"請選擇回覆方式。","e_contact":"請輸入聯絡方式或 ID。","e_email":"請輸入有效的電子郵件地址。","e_generic":"抱歉，發生錯誤，請再試一次。","sending":"傳送中…","submit":"送出預約申請","nav.journal":"專欄"},"zh-cn":{"about.journal":"阅读 Dr. Shin 专栏 →","meta.title":"西贡 K-Beauty · Dr. Shin · Liosa Beauty Medi，第一郡","meta.desc":"Dr. Shin · 韩国医美医师（越南）。在胡志明市第一郡 Liosa Beauty Medi（Số 9 Phùng Khắc Khoan）提供一对一私密咨询。2014 年起在越南执业 · 越南卫生部执业证书（CCHN）· 韩国保健福祉部医师执照（MOHW）。","nav.home":"首页","logo.sub":"韩国医美医师","strip.saigon":"西贡","strip.district":"第一郡","strip.clinicT":"诊所","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"咨询","strip.consultD":"一对一","strip.book":"预约","hero.tab":"立即预约","hero.h1":"西贡 K-Beauty","hero.p":"在第一郡与韩国医美医师面对面","band.k":"一对一私密咨询","band.h":"仅接受预约。请选择日期，并告诉我们回复方式。","form.l1":"1 · 希望日期","form.l2":"2 · 希望时间","form.l3":"3 · 回复方式","form.l4":"4 · 您的联系方式","form.name":"姓名","form.ph_contact":"请先选择联系方式","form.ph_name":"您的姓名","form.submit":"提交预约申请","done.lbl":"已收到申请","done.h3":"谢谢您。","done.p":"我们会确认 Dr. Shin 的门诊时间，并通过您选择的方式回复。","visit.head":"门诊信息 · 西贡","visit.clinicT":"诊所","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"区域","visit.areaD":"Đa Kao, 第一郡","visit.addrT":"地址","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, 第一郡, 胡志明市","visit.maps":"在 Google 地图打开","about.head":"关于 Dr. Shin","about.f1b":"2014 年起","about.f1s":"越南执业","about.f2s":"越南执业证书","about.f3s":"韩国医师执照","about.p1":"在越南执业的韩国医师。自体胶原蛋白增生疗程，精准植入正确层次：不是填充，而是精雕。","about.more":"了解更多 Dr. Shin 与疗程 →","foot.disc":"本页仅供参考，不能取代由合格医师进行的面对面诊察。效果因个人体质与肤况而异。","foot.copy":"© 2026 Dr. Shin · 韩国医美医师","chat.label":"1:1 咨询","chat.fab":"1:1 咨询 — Messenger、Zalo、WhatsApp、LINE","chat.panel":"直接联系 Dr. Shin","aria.prev":"上个月","aria.next":"下个月","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"dow":["一","二","三","四","五","六","日"],"mf":"{y}年{m}","locale":"zh-CN","chooseDate":"请在下方选择日期","block.tag1":"Korea Derma","block.tag2":"河内","block.l1":"12/10–14 · Korea Derma（首尔）— 暂停线上预约","block.l2":"12/17–20 · 河内诊所 — 暂停线上预约","e_block":"该日期医师不在，无法预约。请选择其他日期。","via":"通过","hint":{"Zalo":["您的 Zalo 号码或 ID","tel"],"WhatsApp":["您的 WhatsApp 号码（含国际区号）","tel"],"LINE":["您的 LINE ID","text"],"Email":["您的电子邮箱地址","email"]},"e_date":"请选择日期。","e_time":"请选择时间。","e_mess":"请选择回复方式。","e_contact":"请输入联系方式或 ID。","e_email":"请输入有效的电子邮箱地址。","e_generic":"抱歉，发生错误，请再试一次。","sending":"发送中…","submit":"提交预约申请","nav.journal":"专栏"},"ja":{"about.journal":"Dr. Shin コラムを読む →","meta.title":"サイゴンで K-Beauty · Dr. Shin · Liosa Beauty Medi（1区）","meta.desc":"Dr. Shin · ベトナムの韓国美容皮膚科医。ホーチミン市1区の Liosa Beauty Medi（Số 9 Phùng Khắc Khoan）にて1対1のプライベートカウンセリング。2014年からベトナムで診療 · ベトナム保健省開業証明（CCHN）· 韓国保健福祉部 医師免許（MOHW）。","nav.home":"ホーム","logo.sub":"韓国美容皮膚科医","strip.saigon":"サイゴン","strip.district":"1区","strip.clinicT":"クリニック","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"カウンセリング","strip.consultD":"1対1","strip.book":"予約","hero.tab":"今すぐ予約","hero.h1":"サイゴンで K-Beauty","hero.p":"1区で韓国の美容皮膚科医に会う","band.k":"1対1 プライベートカウンセリング","band.h":"完全予約制。ご希望の日とご連絡方法をお選びください。","form.l1":"1 · ご希望の日","form.l2":"2 · ご希望の時間","form.l3":"3 · ご連絡方法","form.l4":"4 · ご連絡先","form.name":"お名前","form.ph_contact":"先に連絡方法を選択してください","form.ph_name":"お名前","form.submit":"予約をリクエスト","done.lbl":"リクエストを受け付けました","done.h3":"ありがとうございます。","done.p":"Dr. Shin の診療枠を確認のうえ、ご指定の連絡方法でご返信します。","visit.head":"アクセス · サイゴン","visit.clinicT":"クリニック","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"エリア","visit.areaD":"Đa Kao, 1区","visit.addrT":"住所","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, 1区, ホーチミン市","visit.maps":"Google マップで開く","about.head":"Dr. Shin について","about.f1b":"2014年から","about.f1s":"ベトナムで","about.f2s":"ベトナム免許","about.f3s":"韓国免許","about.p1":"ベトナムで診療する韓国人医師。コラーゲン再生治療を最適な深さに正確に：埋めるのではなく、整える。","about.more":"Dr. Shin と施術について詳しく →","foot.disc":"本ページは参考情報であり、有資格医師による対面診察に代わるものではありません。効果には個人差があります。","foot.copy":"© 2026 Dr. Shin · 韓国美容皮膚科医","chat.label":"1:1 チャット","chat.fab":"1:1 チャット — Messenger、Zalo、WhatsApp、LINE","chat.panel":"Dr. Shin に直接連絡","aria.prev":"前の月","aria.next":"次の月","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"dow":["月","火","水","木","金","土","日"],"mf":"{y}年{m}","locale":"ja-JP","chooseDate":"下から日付をお選びください","block.tag1":"Korea Derma","block.tag2":"ハノイ","block.l1":"12/10–14 · Korea Derma（ソウル）— オンライン予約不可","block.l2":"12/17–20 · ハノイ診療 — オンライン予約不可","e_block":"その日程は診療しておらず、予約できません。別の日をお選びください。","via":"希望","hint":{"Zalo":["Zalo の電話番号または ID","tel"],"WhatsApp":["WhatsApp の電話番号（国番号あり）","tel"],"LINE":["LINE の ID","text"],"Email":["メールアドレス","email"]},"e_date":"日付をお選びください。","e_time":"時間をお選びください。","e_mess":"ご返信方法をお選びください。","e_contact":"ご連絡先または ID をご入力ください。","e_email":"有効なメールアドレスをご入力ください。","e_generic":"申し訳ありません。もう一度お試しください。","sending":"送信中…","submit":"予約をリクエスト","nav.journal":"コラム"}};
+
+/* FAQ — 6 questions, 5 site languages (added 2026-12-06) */
+(function(){
+  var F = {
+    "en": {
+      "faq.eyebrow": "Before you come",
+      "faq.head": "FAQ",
+      "faq.h2": "Questions,<br><em>answered.</em>",
+      "faq.q1": "Are all products genuine and opened in front of me?",
+      "faq.a1": "Yes. Every filler, botox, and skin booster (including Radiesse) is 100% authentic and sealed. Dr. Shin checks the box, expiration date, and QR verification seal together with you before opening it on the spot.",
+      "faq.q2": "Can I consult directly in English or Korean?",
+      "faq.a2": "Yes. Dr. Shin conducts 1:1 consultations directly in Korean and English, with Vietnamese and Chinese interpretation support available at the clinic so there is zero communication gap.",
+      "faq.q3": "What are Dr. Shin’s medical credentials?",
+      "faq.a3": "Dr. Shin Kyoung Mi holds both a Korean physician license and a Vietnam Ministry of Health Dermatology practice license (0020382/BYT-CCHN). With 23 years of aesthetic experience—including over 13 years practicing full-time in Ho Chi Minh City—she is never a “flying doctor.”",
+      "faq.q4": "Do you recommend a lot of volume or push extra treatments?",
+      "faq.a4": "No. As a “Face Designer,” Dr. Shin focuses on natural facial harmony rather than high-volume templates. If a procedure is not needed yet, she honestly advises you to wait.",
+      "faq.q5": "How are prices and bookings handled?",
+      "faq.a5": "Treatment plans and transparent pricing are explained clearly before any procedure—never forced. Consultations are 1:1 by appointment via kdoctorvietnam.com or WhatsApp (+84 965 796 621).",
+      "faq.q6": "Where is the clinic located and what are the hours?",
+      "faq.a6": "9 Phùng Khắc Khoan, District 1, Ho Chi Minh City (at Liosa Beauty Medi). Open Monday to Saturday, 10:00 AM – 6:00 PM (closed Sundays, advance booking required)."
+    },
+    "vi": {
+      "faq.eyebrow": "Trước khi đến",
+      "faq.head": "Hỏi đáp",
+      "faq.h2": "Câu hỏi thường gặp<br><em>đã được giải đáp.</em>",
+      "faq.q1": "Tất cả sản phẩm có phải hàng chính hãng và được mở trước mặt tôi không?",
+      "faq.a1": "Có. Mọi sản phẩm filler, botox và skin booster (bao gồm Radiesse) đều là hàng chính hãng, còn nguyên niêm phong. Bác sĩ Shin cùng bạn kiểm tra hộp, hạn sử dụng và tem QR xác thực trước khi mở tại chỗ.",
+      "faq.q2": "Tôi có thể tư vấn trực tiếp bằng tiếng Anh hoặc tiếng Hàn không?",
+      "faq.a2": "Có. Bác sĩ Shin trực tiếp tư vấn 1:1 bằng tiếng Hàn và tiếng Anh; phòng khám có hỗ trợ phiên dịch tiếng Việt và tiếng Trung để bạn trao đổi thoải mái.",
+      "faq.q3": "Bác sĩ Shin có bằng cấp chuyên môn gì?",
+      "faq.a3": "Bác sĩ Shin Kyoung Mi có giấy phép hành nghề bác sĩ tại Hàn Quốc và chứng chỉ hành nghề chuyên khoa Da liễu do Bộ Y tế Việt Nam cấp (0020382/BYT-CCHN). Với 23 năm kinh nghiệm thẩm mỹ — trong đó hơn 13 năm hành nghề toàn thời gian tại TP. Hồ Chí Minh — bác sĩ hành nghề thường trú tại đây, không phải bác sĩ chỉ ghé qua trong thời gian ngắn.",
+      "faq.q4": "Bác sĩ có khuyên tiêm nhiều hay gợi ý thêm dịch vụ không?",
+      "faq.a4": "Không. Với vai trò “Face Designer”, bác sĩ Shin ưu tiên sự hài hòa tự nhiên của toàn khuôn mặt thay vì chạy theo khuôn mẫu đầy đặn. Nếu chưa thật sự cần thiết, bác sĩ sẽ thẳng thắn khuyên bạn chờ thêm.",
+      "faq.q5": "Chi phí và việc đặt hẹn được thực hiện thế nào?",
+      "faq.a5": "Phác đồ điều trị và chi phí được giải thích rõ ràng trước khi làm bất kỳ thủ thuật nào — không hề ép buộc. Tư vấn theo hình thức 1:1, đặt hẹn trước qua kdoctorvietnam.com hoặc WhatsApp (+84 965 796 621).",
+      "faq.q6": "Phòng khám ở đâu và giờ làm việc thế nào?",
+      "faq.a6": "Số 9 Phùng Khắc Khoan, Quận 1, TP. Hồ Chí Minh (tại Liosa Beauty Medi). Làm việc thứ Hai đến thứ Bảy, 10:00 – 18:00 (nghỉ Chủ nhật, cần đặt hẹn trước)."
+    },
+    "zh-tw": {
+      "faq.eyebrow": "就診前",
+      "faq.head": "常見問題",
+      "faq.h2": "常見問題<br><em>一次解答。</em>",
+      "faq.q1": "所有產品都是正品，並在我面前開封嗎？",
+      "faq.a1": "是。所有填充劑、肉毒桿菌與皮膚 booster（包括 Radiesse）皆為正品且完整封裝。施作前，院長會與您一起確認外盒、有效期限與正品 QR 封條，再當場開封。",
+      "faq.q2": "可以直接用英文或韓文諮詢嗎？",
+      "faq.a2": "可以。院長以韓文與英文親自進行 1:1 諮詢，診所並提供越南語與中文口譯協助，溝通沒有落差。",
+      "faq.q3": "院長的醫師資歷為何？",
+      "faq.a3": "申京美院長同時持有韓國醫師執照與越南衛生部皮膚科執業證書（0020382/BYT-CCHN）。23 年醫美經驗，其中超過 13 年於胡志明市全職執業，為在地常駐醫師，並非僅短期巡診。",
+      "faq.q4": "會不會建議一次打很多，或推銷額外療程？",
+      "faq.a4": "不會。院長以「臉部設計師」的角度，重視整體臉型的自然協調，而非追求高劑量的制式美感；若目前還不需要，會誠實建議您先等待。",
+      "faq.q5": "費用與預約如何進行？",
+      "faq.a5": "療程規劃與費用在任何施作前都會清楚說明，絕不強迫推銷。諮詢採 1:1 預約制，可透過 kdoctorvietnam.com 或 WhatsApp（+84 965 796 621）預約。",
+      "faq.q6": "診所位置與看診時間？",
+      "faq.a6": "胡志明市第一郡 9 Phùng Khắc Khoan（Liosa Beauty Medi 內）。週一至週六 10:00–18:00（週日休診，需事先預約）。"
+    },
+    "zh-cn": {
+      "faq.eyebrow": "就诊前",
+      "faq.head": "常见问题",
+      "faq.h2": "常见问题<br><em>一次解答。</em>",
+      "faq.q1": "所有产品都是正品，并在我面前开封吗？",
+      "faq.a1": "是。所有填充剂、肉毒杆菌与皮肤 booster（包括 Radiesse）均为正品且完整封装。施作前，院长会与您一起确认外盒、有效期限与正品 QR 封条，再当场开封。",
+      "faq.q2": "可以直接用英文或韩文咨询吗？",
+      "faq.a2": "可以。院长以韩文与英文亲自进行 1:1 咨询，诊所并提供越南语与中文口译协助，沟通没有落差。",
+      "faq.q3": "院长的医师资历为何？",
+      "faq.a3": "申京美院长同时持有韩国医师执照与越南卫生部皮肤科执业证书（0020382/BYT-CCHN）。23 年医美经验，其中超过 13 年于胡志明市全职执业，为在地常驻医师，并非仅短期巡诊。",
+      "faq.q4": "会不会建议一次打很多，或推销额外疗程？",
+      "faq.a4": "不会。院长以“脸部设计师”的角度，重视整体脸型的自然协调，而非追求高剂量的制式美感；若目前还不需要，会诚实建议您先等待。",
+      "faq.q5": "费用与预约如何进行？",
+      "faq.a5": "疗程规划与费用在任何施作前都会清楚说明，绝不强迫推销。咨询采 1:1 预约制，可通过 kdoctorvietnam.com 或 WhatsApp（+84 965 796 621）预约。",
+      "faq.q6": "诊所位置与看诊时间？",
+      "faq.a6": "胡志明市第一郡 9 Phùng Khắc Khoan（Liosa Beauty Medi 内）。周一至周六 10:00–18:00（周日休诊，需事先预约）。"
+    },
+    "ja": {
+      "faq.eyebrow": "ご来院前に",
+      "faq.head": "よくあるご質問",
+      "faq.h2": "よくあるご質問<br><em>お答えします。</em>",
+      "faq.q1": "製品はすべて正規品で、目の前で開封してもらえますか？",
+      "faq.a1": "はい。フィラー、ボトックス、スキンブースター（Radiesseを含む）はすべて正規品・未開封です。施術前に箱、使用期限、正規品QRシールを院長と一緒に確認してから、その場で開封します。",
+      "faq.q2": "英語や韓国語で直接相談できますか？",
+      "faq.a2": "はい。院長が韓国語と英語で1対1のカウンセリングを直接行います。院内ではベトナム語・中国語の通訳サポートもご利用いただけます。",
+      "faq.q3": "院長の医師資格について教えてください。",
+      "faq.a3": "シン・ギョンミ院長は韓国の医師免許と、ベトナム保健省発行の皮膚科診療資格（0020382/BYT-CCHN）を保有しています。美容医療23年、うち13年以上をホーチミン市で常勤として診療しており、短期の出張診療のみの医師ではありません。",
+      "faq.q4": "量を多く勧めたり、追加施術を押したりしませんか？",
+      "faq.a4": "いいえ。院長は「フェイスデザイナー」として、高いボリュームの画一的な形ではなく、顔全体の自然な調和を重視します。まだ必要でない施術は、正直にお待ちいただくようご案内します。",
+      "faq.q5": "料金と予約はどのように決まりますか？",
+      "faq.a5": "施術前に治療計画と料金を明確にご説明します。押し売りは一切ありません。カウンセリングは1対1・完全予約制で、kdoctorvietnam.com または WhatsApp（+84 965 796 621）からお申し込みいただけます。",
+      "faq.q6": "場所と診療時間を教えてください。",
+      "faq.a6": "ホーチミン市1区 9 Phùng Khắc Khoan（Liosa Beauty Medi内）。月曜〜土曜 10:00〜18:00（日曜休診・事前予約制）。"
+    }
+  };
+  for (var l in F) {
+    if (!window.I18N[l]) continue;
+    for (var k in F[l]) window.I18N[l][k] = F[l][k];
+  }
+})();
 (function(){
   var LANGS = [["en", "EN", "English"], ["vi", "VI", "Tiếng Việt"], ["zh-tw", "繁中", "繁體中文"], ["zh-cn", "簡中", "简体中文"], ["ja", "日本語", "日本語"]];
   var HTML_LANG = {"en": "en", "vi": "vi", "zh-tw": "zh-Hant", "zh-cn": "zh-Hans", "ja": "ja"};
