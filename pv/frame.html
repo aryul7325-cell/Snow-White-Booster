@@ -12,11 +12,13 @@ iframe{border:0;display:block;background:#fff}
 <div id="tag"></div>
 <script>
 (function(){
+  function b64(s){ try{ return decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))); }catch(e){ return ''; } }
   var q = new URLSearchParams(location.search);
   var w = parseInt(q.get('w')||'390',10);
   var h = parseInt(q.get('h')||'844',10);
   var u = q.get('u')||'/';
-  var css = q.get('css')||'';
+  var css = q.get('c64') ? b64(q.get('c64')) : (q.get('css')||'');
+  var js  = q.get('j64') ? b64(q.get('j64')) : (q.get('js')||'');
   var bust = q.get('bust');
   var f = document.getElementById('f');
   f.style.width = w+'px'; f.style.height = h+'px';
@@ -32,6 +34,10 @@ iframe{border:0;display:block;background:#fff}
       var s = d.getElementById('pvCSS');
       if(!s){ s = d.createElement('style'); s.id='pvCSS'; (d.head||d.documentElement).appendChild(s); }
       s.textContent = css;
+      if(js && !d.getElementById('pvJS')){
+        var sc = d.createElement('script'); sc.id='pvJS'; sc.textContent = js;
+        (d.body||d.documentElement).appendChild(sc);
+      }
     }catch(e){ document.getElementById('tag').textContent = 'ERR '+e.message; }
   }
   f.addEventListener('load', function(){ inject(); setTimeout(inject, 250); setTimeout(inject, 1200); });
