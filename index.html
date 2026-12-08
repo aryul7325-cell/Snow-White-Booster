@@ -559,6 +559,13 @@ section.treat{padding-top:34px}
 .who__info .cred__facts dt{font-size:11px;letter-spacing:.14em}
 .who__info .cred__facts dd{font-size:15px;line-height:1.4;margin:3px 0 0}
 .who__info .cred__facts dd em{display:block;font-size:13px}
+</style><style id="heroWide">/* 2026-12-08: wide screens (fold open / tablet / landscape / desktop) — the portrait no longer sits in a 560px column with empty beige on both sides. The studio backdrop of the photo is carried across the full width (soft warm light field + one blurred copy of the photo, set from JS with no extra bytes) and the photo's side edges melt into it. Phones (<600px) are untouched. The red apple chat button, all copy and the sections below are unchanged. */
+.hero__amb{display:none}
+@media (min-width:600px){
+.hero__amb{display:block;position:absolute;left:0;right:0;top:0;height:var(--himg);z-index:0;pointer-events:none;background-repeat:no-repeat;background-position:50% 6%;background-size:118% auto;filter:blur(200px) saturate(.6) brightness(1.18);transform:scale(1.06);opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000 52%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(180deg,#000 52%,rgba(0,0,0,0) 96%)}
+.hero__img{position:relative;z-index:0;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 20%,#000 80%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 20%,#000 80%,rgba(0,0,0,0) 100%)}
+.hero{background:radial-gradient(64% 66% at 50% 26%,rgba(223,216,206,.55) 0,rgba(233,227,219,.34) 34%,rgba(244,240,234,.14) 58%,rgba(251,248,243,0) 80%) 0 0/100% var(--himg) no-repeat,linear-gradient(180deg,#F1ECE5 0,#FAF7F2 55%,#FBF8F3 76%) 0 0/100% var(--himg) no-repeat,var(--ivory)}
+}
 </style></head>
 <body id="top">
 
@@ -982,6 +989,7 @@ u();window.addEventListener('scroll',u,{passive:true});window.addEventListener('
 l.addEventListener('click',function(){if(c.getAttribute('aria-expanded')==='true')c.click();},true);
 c.addEventListener('click',function(){if(l.getAttribute('aria-expanded')==='true')l.click();},true);})();</script><script>(function(){var c=document.getElementById('chat'),k=document.querySelector('.vn--kicker'),sw=document.getElementById('swText'),bo=document.querySelector('.hero__body h1 em'),img=document.querySelector('.hero__img'),h=document.querySelector('.hero');
 if(h&&k&&k.parentNode!==h)h.appendChild(k);
+if(h&&img&&!h.querySelector('.hero__amb')){var amb=document.createElement('div');amb.className='hero__amb';amb.setAttribute('aria-hidden','true');amb.style.backgroundImage='url("'+img.src+'")';h.insertBefore(amb,h.firstChild);}
 function p(){if(!img)return;var r=img.getBoundingClientRect(),hr=h.getBoundingClientRect(),sy=window.scrollY;
 if(k){var kt=r.top-hr.top+r.height*.13;k.style.right='auto';k.style.left=(r.left-hr.left+r.width*.705)+'px';k.style.top=(r.top-hr.top+r.height*.125)+'px';var lb=document.querySelector('.langbar');if(lb){var ls=lb.querySelectorAll('a,button,li,span');var st=19;if(ls.length>1){var d=ls[1].getBoundingClientRect().top-ls[0].getBoundingClientRect().top;if(d>8&&d<40)st=d;}lb.style.setProperty('top',(kt-st)+'px','important');}var mf={style:{}};mf.style.left=(r.left-hr.left+r.width*.70)+'px';mf.style.top=(r.top-hr.top+r.height*.07)+'px';mf.style.width=(r.width*.26)+'px';mf.style.height=(r.height*.26)+'px';}
 if(c&&c.classList.contains('chat--top')&&sw&&bo){var a=sw.getBoundingClientRect(),b=bo.getBoundingClientRect();
