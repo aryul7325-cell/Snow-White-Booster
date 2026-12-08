@@ -11,12 +11,12 @@
 </style>
 </head>
 <body>
-<iframe id="p" src="/?v=apple0" title="Home at 390px"></iframe>
+<iframe id="p" src="/?v=apple150" title="Home at 390px"></iframe>
 <script>
 (function(){
   var q=new URLSearchParams(location.search);
   var lang=q.get('lang')||'en';
-  var v=q.get('v')||'apple0';
+  var v=q.get('v')||'apple150';
   var f=document.getElementById('p');
   f.src='/?v='+encodeURIComponent(v)+'&lang='+encodeURIComponent(lang);
   if(q.get('open')){f.addEventListener('load',function(){try{f.contentDocument.getElementById('chatFab').click();}catch(e){}});}
