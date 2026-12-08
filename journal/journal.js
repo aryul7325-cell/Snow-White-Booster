@@ -1,18 +1,26 @@
-/* Dr. Shin · Journal — three-language switcher (KO / EN / VI)
-   All three language bodies stay in the HTML so search engines read every version;
-   the active one is chosen from ?lang=, then the visitor's saved preference, then the browser. */
+/* Dr. Shin · Journal — language switcher
+   Every language body stays in the HTML so search engines read every version;
+   the active one is chosen from ?lang=, then the visitor's saved preference, then the browser.
+   The language list is read from the panes on the page, so a two-language note and a
+   five-language column share this one script. */
 (function () {
   var root = document.documentElement;
   var KEY = 'kdrv_journal_lang';
   var panes = [].slice.call(document.querySelectorAll('[data-pane]'));
   if (!panes.length) return;
 
+  var LANGS = panes.map(function (p) { return p.getAttribute('data-pane'); });
+
+  var HTML_LANG = { 'en': 'en', 'vi': 'vi', 'ko': 'ko', 'ja': 'ja', 'zh-hant': 'zh-Hant', 'zh-hans': 'zh-Hans' };
+
   function norm(v) {
     if (!v) return null;
-    v = String(v).toLowerCase();
+    v = String(v).toLowerCase().replace(/_/g, '-').trim();
     if (v.indexOf('vi') === 0) return 'vi';
-    if (v.indexOf('ko') === 0) return 'ko';
     if (v.indexOf('en') === 0) return 'en';
+    if (v.indexOf('ko') === 0) return 'ko';
+    if (v.indexOf('ja') === 0) return 'ja';
+    if (v.indexOf('zh') === 0) return /hant|tw|hk|mo/.test(v) ? 'zh-hant' : 'zh-hans';
     return null;
   }
   function fromQuery() {
@@ -23,8 +31,7 @@
   }
 
   var lang = fromQuery() || stored() || norm(navigator.language) || 'en';
-  var LANGS = ['ko', 'en', 'vi'];
-  if (LANGS.indexOf(lang) < 0) lang = 'en';
+  if (LANGS.indexOf(lang) < 0) lang = LANGS.indexOf('en') >= 0 ? 'en' : LANGS[0];
 
   root.classList.remove('nojs');
   root.classList.add('js');
@@ -36,7 +43,7 @@
 
   function apply(l, keepUrl) {
     lang = l;
-    root.setAttribute('lang', l === 'ko' ? 'ko' : l === 'vi' ? 'vi' : 'en');
+    root.setAttribute('lang', HTML_LANG[l] || l);
     root.setAttribute('data-lang', l);
 
     panes.forEach(function (p) {
