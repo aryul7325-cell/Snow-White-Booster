@@ -567,11 +567,12 @@ section.treat{padding-top:34px}
 .hero{background:radial-gradient(64% 66% at 50% 26%,rgba(223,216,206,.55) 0,rgba(233,227,219,.34) 34%,rgba(244,240,234,.14) 58%,rgba(251,248,243,0) 80%) 0 0/100% var(--himg) no-repeat,linear-gradient(180deg,#F1ECE5 0,#FAF7F2 55%,#FBF8F3 76%) 0 0/100% var(--himg) no-repeat,var(--ivory)}
 }
 </style><style id="bookcta">
-/* 2026-12-09: a Book button on the first screen — in the top bar beside the language column */
-.langbar{--book:#8C1D2F}
-.langbar .jpill--book{display:inline-flex;position:absolute;left:calc(100% + 10px);top:0;height:32px;padding:0 15px;border:1px solid #A6844A;border-radius:16px;background:var(--book);color:#FBF8F3;font:600 10px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 6px 16px rgba(140,29,47,.24);-webkit-backdrop-filter:none;backdrop-filter:none}
-.langbar .jpill--book:hover,.langbar .jpill--book:focus-visible{background:#7A1728;border-color:#8E6C33;color:#fff}
-@media (max-width:380px){.langbar .jpill--book{height:30px;padding:0 12px;font-size:9.5px;left:calc(100% + 8px)}}
+/* 2026-12-09: a Book button on the first screen — inside the top bar, just under the language column */
+.langbar .jpill--book{display:inline-flex;position:absolute;left:0;top:calc(100% + 8px);height:31px;padding:0 14px;border:1px solid #A6844A;border-radius:16px;background:#FBF8F3;color:#8C1D2F;font:600 9.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 5px 16px rgba(43,38,34,.18);-webkit-backdrop-filter:none;backdrop-filter:none}
+.langbar .jpill--book:hover,.langbar .jpill--book:focus-visible{background:#8C1D2F;border-color:#8C1D2F;color:#FBF8F3;box-shadow:0 7px 20px rgba(140,29,47,.3)}
+/* the apple's label is now a phrase (Book · 1:1): give it room so it stays on one line, still inside the 64px apple */
+.chat.chat--top .chat__label,.chat .chat__label{width:56px}
+@media (max-width:380px){.langbar .jpill--book{height:29px;padding:0 12px;font-size:9px;letter-spacing:.18em}}
 </style>
 </head>
 <body id="top">
