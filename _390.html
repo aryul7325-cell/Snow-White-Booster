@@ -20,6 +20,7 @@
   var f=document.getElementById('p');
   f.src='/?v='+encodeURIComponent(v)+'&lang='+encodeURIComponent(lang);
   if(q.get('open')){f.addEventListener('load',function(){try{f.contentDocument.getElementById('chatFab').click();}catch(e){}});}
+  if(q.get('scroll')){f.addEventListener('load',function(){try{f.contentWindow.scrollTo(0,Number(q.get('scroll')));}catch(e){}});}
 })();
 </script>
 </body>
