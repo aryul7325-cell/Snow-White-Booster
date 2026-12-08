@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>390 preview</title>
+<style>
+  html,body{margin:0;padding:0;background:#000}
+  iframe{width:390px;height:844px;border:0;display:block;background:#fff}
+</style>
+</head>
+<body>
+<iframe id="p" src="/?v=apple0" title="Home at 390px"></iframe>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var lang=q.get('lang')||'en';
+  var v=q.get('v')||'apple0';
+  var f=document.getElementById('p');
+  f.src='/?v='+encodeURIComponent(v)+'&lang='+encodeURIComponent(lang);
+  if(q.get('open')){f.addEventListener('load',function(){try{f.contentDocument.getElementById('chatFab').click();}catch(e){}});}
+})();
+</script>
+</body>
+</html>
