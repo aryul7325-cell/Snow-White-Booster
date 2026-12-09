@@ -89,6 +89,20 @@
 
   gtag('config', 'AW-18595509436');
 </script>
+<!-- Google Ads conversion events (added 2026-12-10) -->
+<script>
+(function(){
+  window.__gads=function(label){ try{ if(typeof gtag==='function'){ gtag('event','conversion',{'send_to':label}); } }catch(e){} };
+  var CTA='AW-18595509436/l9iTCOWJg8gdELzpg6NF';
+  var re=/^https?:\/\/(wa\.me|zalo\.me|m\.me|line\.me)\//;
+  document.addEventListener('click',function(e){
+    var t=e.target; if(t&&t.nodeType!==1)t=t.parentElement; if(!t||!t.closest)return;
+    var a=t.closest('a[href]'); if(!a)return;
+    var h=a.getAttribute('href')||'';
+    if(a.classList.contains('chat__ic')||re.test(h)||/^tel:/.test(h)){ window.__gads(CTA); }
+  },true);
+})();
+</script>
 </head>
 <body id="top">
 
