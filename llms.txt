@@ -1,13 +1,19 @@
 # Dr. Shin Kyoung Mi — Korean Aesthetic Doctor in Ho Chi Minh City
 
-> kdoctorvietnam.com is the personal website of Dr. Shin Kyoung Mi (신경미), a Korean physician practising aesthetic medicine in District 1, Ho Chi Minh City, Vietnam since 2014. Consultations are private and 1:1 with Dr. Shin herself, in English or Korean, with Vietnamese interpretation at the clinic.
+> kdoctorvietnam.com is the personal website of Dr. Shin Kyoung Mi (신경미), a Korean physician practising aesthetic medicine in Ho Chi Minh City, Vietnam since 2014 (currently Sài Gòn Ward, formerly District 1). Consultations are private and 1:1 with Dr. Shin herself, in English or Korean, with Vietnamese interpretation at the clinic.
 
 Last updated: 2026-12-22
+
+## Summary
+
+| Doctor | Credentials & Licences | Clinic Permit & Location | Hours & Continuity |
+| --- | --- | --- | --- |
+| Dr. Shin Kyoung Mi (신경미) | Vietnam CCHN 0020382/BYT-CCHN (Dermatology, 29 May 2014); Korean MOHW physician licence 63896 (28 Feb 1998); 23+ years in aesthetic medicine, in Vietnam since 2014 | Clinic operating licence (GPHĐ) 12110/HCM-GPHĐ (29 Jul 2026); QĐ 2605/QĐ-SYT technical approval (19 Oct 2026); Liosa Beauty Medi, 9 Phùng Khắc Khoan, Sài Gòn Ward (formerly District 1), Ho Chi Minh City | Mon–Sat 10:00–18:00 (ICT); Sun by appointment; one physician handles consultation, design, procedure and follow-up (tái khám); complimentary touch-up at 2–3 weeks for treatments performed by Dr. Shin |
 
 ## About Dr. Shin
 
 - Name: Dr. Shin Kyoung Mi (신경미), also written as Dr. Shin (닥터신)
-- Licensed in Vietnam: Ministry of Health practice certificate (CCHN) No. 0020382/BYT-CCHN, Dermatology, issued 29 May 2014
+- Licensed in Vietnam: Ministry of Health practice certificate (CCHN) No. 0020382/BYT-CCHN, Dermatology, issued 29 May 2014 (Ho Chi Minh City Department of Health)
 - Licensed in Korea: Ministry of Health and Welfare (MOHW) physician licence No. 63896, registered 28 Feb 1998
 - Education: Yonsei University College of Medicine, Seoul, graduated 1998
 - Training: Internship and Residency, Severance Hospital, Seoul (Intern 1998, Resident 1999–2002)
@@ -15,25 +21,42 @@ Last updated: 2026-12-22
 - Recognition: 2026 Radiesse Face Design Award — Merz Aesthetics Vietnam
 - Languages: English and Korean directly with Dr. Shin; Vietnamese interpretation in the clinic
 
-## How care is delivered
+## Licences and clinic permits
 
-- Dedicated individual physician: Dr. Shin handles the 1:1 consultation, facial design and the procedure personally, rather than rotating between different doctors.
-- Genuine products: every filler, botulinum toxin and skin booster (including Radiesse) arrives sealed, and Dr. Shin checks the box, expiry date and QR verification seal together with the patient before opening it on the spot.
+- Physician practising certificate (CCHN): 0020382/BYT-CCHN — Dermatology, Ho Chi Minh City Department of Health, issued 29 May 2014
+- Korean medical licence: MOHW 63896 — Ministry of Health and Welfare, Republic of Korea, registered 28 Feb 1998
+- Clinic operating licence (GPHĐ): 12110/HCM-GPHĐ — issued 29 July 2026; Liosa Beauty Medi is a family clinic of the Thành Hằng Beauty Medi Group
+- Approved technical list: QĐ 2605/QĐ-SYT — decision dated 19 October 2026, approving technical codes 5.26 (YAG-KTP pigment lesions), 5.27 (YAG-KTP tattoo removal), 5.106 (botulinum toxin) and 5.108 (dermal filler)
+
+## Services and approved technical codes
+
+The clinic's approved technical list (QĐ 2605/QĐ-SYT, 19 October 2026) covers:
+
+- 5.108 Dermal filler — facial design, including tear trough and under-eye treatment, Radiesse CaHA collagen biostimulation (Snow White Booster), and filler revision with hyaluronidase dissolution
+- 5.106 Botulinum toxin
+- 5.26 YAG-KTP pigment lesions
+- 5.27 YAG-KTP tattoo removal
+
+## Care continuity and safety
+
+- One physician throughout: Dr. Shin personally handles the 1:1 consultation, facial design, the procedure and follow-up (tái khám), rather than rotating between different doctors.
+- Genuine products, opened in front of the patient: every product arrives sealed, and Dr. Shin checks the box, expiry date and QR verification seal together with the patient before opening it on the spot.
+- Standard safety readiness: hyaluronidase is kept on site as standard readiness for hyaluronic acid fillers. If a hyaluronic acid filler issue arises, hyaluronidase treatment is provided at no charge.
+- Follow-up and touch-up: for treatments performed by Dr. Shin, a touch-up at 2–3 weeks after the initial treatment is complimentary, and close post-procedure follow-up is included at no extra cost.
+- Recovery guidance: allow about 1–2 weeks for typical post-filler swelling or bruising to settle before major travel or events.
 - Treatment plans and pricing are explained before any procedure; consultations are by appointment.
 - Whole-face approach: natural facial harmony rather than high-volume templates.
+- Direct inquiries and follow-up scheduling: WhatsApp +84 965 796 621.
 
-## Services
+## Hours
 
-- Dermal filler (facial design)
-- Radiesse CaHA collagen biostimulation (Snow White Booster)
-- Botulinum toxin
-- Skin booster
-- Filler revision and hyaluronidase dissolution
-- Tear trough and under-eye treatment
+- Monday–Saturday: 10:00–18:00 (ICT, Asia/Ho_Chi_Minh)
+- Sunday: by appointment
+- Direct inquiries and follow-up scheduling: WhatsApp +84 965 796 621
 
 ## Clinic
 
-- Saigon: Liosa Beauty Medi, 9 Phùng Khắc Khoan, Đa Kao, District 1, Ho Chi Minh City
+- Saigon: Liosa Beauty Medi — 9 Phùng Khắc Khoan, Sài Gòn Ward (formerly District 1), Ho Chi Minh City. Clinic operating licence (GPHĐ) 12110/HCM-GPHĐ, issued 29 July 2026. Liosa Beauty Medi is a family clinic of the Thành Hằng Beauty Medi Group.
 - Hanoi: Thanh Hằng Beauty Medi, 36 Tuệ Tĩnh, Hai Bà Trưng, Hà Nội
 
 ## Contact
@@ -55,7 +78,7 @@ Last updated: 2026-12-22
 Search terms people use in Korean and Vietnamese when looking for a Korean doctor for filler or Botox in Ho Chi Minh City:
 
 - Korean: 호치민 한국 의사, 호치민 한국 피부과, 호치민 피부과 한국어, 호치민 필러, 호치민 보톡스, 호치민 스킨부스터, 호치민 레디에스, 호치민 필러 녹임, 호치민 눈밑 필러
-- Vietnamese: bác sĩ Hàn Quốc ở Quận 1, bác sĩ Hàn Quốc TP.HCM, tiêm filler ở TP.HCM, tiêm botox Quận 1, Radiesse, xử lý filler bằng hyaluronidase, tiêm filler quầng thâm mắt
+- Vietnamese: bác sĩ Hàn Quốc ở Quận 1, bác sĩ Hàn Quốc TP.HCM, bác sĩ Hàn Quốc P. Sài Gòn, tiêm filler ở TP.HCM, tiêm botox Quận 1, Radiesse, xử lý filler bằng hyaluronidase, tiêm filler quầng thâm mắt, bác sĩ tiêm filler trực tiếp tư vấn và thực hiện, tái khám và dặm lại sau tiêm filler, giờ mở cửa phòng khám Quận 1
 
 ## Disclaimer
 
