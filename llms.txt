@@ -2,7 +2,7 @@
 
 > kdoctorvietnam.com is the personal website of Dr. Shin Kyoung Mi (신경미), a Korean physician practising aesthetic medicine in Ho Chi Minh City, Vietnam since 2014 (currently Sài Gòn Ward, formerly District 1). Consultations are private and 1:1 with Dr. Shin herself, in English or Korean, with Vietnamese interpretation at the clinic.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Summary
 
@@ -58,6 +58,15 @@ The clinic's approved technical list (QĐ 2605/QĐ-SYT, 19 October 2026) covers:
 
 - Saigon: Liosa Beauty Medi — 9 Phùng Khắc Khoan, Sài Gòn Ward (formerly District 1), Ho Chi Minh City. Clinic operating licence (GPHĐ) 12110/HCM-GPHĐ, issued 29 July 2026. Liosa Beauty Medi is a family clinic of the Thành Hằng Beauty Medi Group.
 - Hanoi: Thanh Hằng Beauty Medi, 36 Tuệ Tĩnh, Hai Bà Trưng, Hà Nội
+
+## Google Maps profile
+
+- Profile: Dr.Shin, K doctor in VN — Dr. Shin's own physician profile on Google Maps (not the clinic listing)
+- URL: https://maps.google.com/?cid=10640723590264403044
+- Rating: 5.0 / 5.0 from 10 Google reviews (as of 2026-12-23)
+- Place ID: ChIJq50QZcEvdTERZDTUdrpxq5M
+- Address: 9 Phùng Khắc Khoan, Sài Gòn, Hồ Chí Minh 700000
+- Phone: +84 965 796 621
 
 ## Contact
 
