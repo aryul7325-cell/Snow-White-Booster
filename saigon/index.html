@@ -95,8 +95,8 @@ html[data-lang="en"] .awl>[data-l="en"],html[data-lang="vi"] .awl>[data-l="vi"],
 
 /* 3. booking form */
 .book{padding:clamp(18px,3.4vw,30px) 0 clamp(44px,6vw,68px)}
-.formnote{font:400 14px/1.5 var(--sans);color:var(--muted);margin-bottom:20px}
-form{display:grid;gap:26px}
+.formnote{font:400 14px/1.5 var(--sans);color:var(--muted);margin-bottom:20px;max-width:40ch;text-wrap:balance}
+form{display:grid;gap:24px}
 .fr{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
 .lbl{display:block;font:600 10.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
 .fr .lbl{margin-bottom:0}
@@ -133,8 +133,11 @@ form{display:grid;gap:26px}
 .field input{width:100%;min-height:52px;padding:0 16px;border:1px solid var(--line);background:var(--paper);font:400 16px/1 var(--sans);border-radius:0;-webkit-appearance:none;color:var(--espresso)}
 .field input::placeholder{color:#A29688}
 .field input:focus{outline:none;border-color:var(--espresso)}
-.chosen{font:500 15px/1.4 var(--sans);color:var(--espresso);min-height:21px}
-.err{color:var(--err);font-size:13px;min-height:18px;margin-top:-14px}
+.form-foot{display:grid;gap:10px;margin-top:-4px}
+.chosen{font:500 14.5px/1.5 var(--sans);color:var(--espresso);margin:0}
+.chosen:empty{display:none}
+.err{color:var(--err);font-size:13px;line-height:1.5;margin:0}
+.err:empty{display:none}
 .submit{width:100%;min-height:56px;background:var(--espresso);color:var(--linen);font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .2s}
 .submit:hover{background:var(--espresso-2)}
 .submit[disabled]{opacity:.55}
@@ -323,9 +326,11 @@ footer{padding:26px 20px 28px;text-align:center;font-size:11px;line-height:1.6;c
         <span class="lbl" data-i18n="form.name">Name</span>
         <input id="name" name="name" autocomplete="name" placeholder="Your name" data-i18n-ph="form.ph_name">
       </div>
-      <div class="chosen" id="chosen"></div>
-      <p class="err" id="err" role="alert"></p>
-      <button class="submit" type="submit" id="submit" data-i18n="form.submit">Request Appointment</button>
+      <div class="form-foot">
+        <div class="chosen" id="chosen"></div>
+        <p class="err" id="err" role="alert"></p>
+        <button class="submit" type="submit" id="submit" data-i18n="form.submit">Request Appointment</button>
+      </div>
     </form>
     <div class="done" id="done" role="status" aria-live="polite">
       <p class="lbl" data-i18n="done.lbl">Request received</p>
