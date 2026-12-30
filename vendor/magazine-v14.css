@@ -1,0 +1,923 @@
+/* ==========================================================================
+   kdoctorvietnam.com · v14 Editorial Magazine + StPageFlip + Device Polish
+   Single source of truth: DESIGN.md (Soft Minimal + Editorial · Apple HIG + MD3)
+   Palette: Ivory #FAF7F2 · Linen #F2E7D4 · Espresso #2B211A · Taupe #DDD3C6 · Gold #B08D54
+   Fonts: Cormorant Garamond (display/serif) + DM Sans (body/UI) · LH 1.5 · Track -0.02em
+   ========================================================================== */
+
+:root, html, body {
+  --ivory: #FAF7F2;
+  --linen: #F2E7D4;
+  --paper: #FFFDF9;
+  --ink: #2B211A;
+  --espresso: #2B211A;
+  --espresso-2: #3C2F25;
+  --muted: #6F6257;
+  --gold: #B08D54;
+  --line: #DDD3C6;
+  --line-2: #EAE2D7;
+  --serif: 'Cormorant Garamond', Georgia, serif !important;
+  --sans: 'DM Sans', system-ui, -apple-system, sans-serif !important;
+}
+
+html[data-lang="zh-tw"] {
+  --sans: 'DM Sans', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif !important;
+  --serif: 'Cormorant Garamond', 'Noto Serif TC', 'Songti TC', 'PingFang TC', Georgia, serif !important;
+}
+html[data-lang="zh-cn"] {
+  --sans: 'DM Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif !important;
+  --serif: 'Cormorant Garamond', 'Noto Serif SC', 'Songti SC', 'PingFang SC', Georgia, serif !important;
+}
+html[data-lang="ja"] {
+  --sans: 'DM Sans', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', system-ui, sans-serif !important;
+  --serif: 'Cormorant Garamond', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', Georgia, serif !important;
+}
+
+body.mag-on {
+  background: var(--ivory);
+  color: var(--espresso);
+  font: 400 16px/1.5 var(--sans);
+  letter-spacing: -0.02em;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+/* ---------- 1. Eliminate all legacy burgundy (#8C1D2F) & align typography ---------- */
+body.mag-on .sn {
+  color: var(--gold) !important;
+  font-family: var(--sans) !important;
+  border-right-color: var(--line) !important;
+}
+body.mag-on .who__jr,
+body.mag-on .who__jr em {
+  color: var(--gold) !important;
+  font-family: var(--serif) !important;
+}
+body.mag-on .who__fs {
+  color: var(--muted) !important;
+  font-family: var(--serif) !important;
+}
+body.mag-on .who__name,
+body.mag-on h1,
+body.mag-on h2 {
+  font-family: var(--serif) !important;
+  color: var(--espresso);
+  letter-spacing: -0.02em;
+}
+body.mag-on .eyebrow {
+  font-family: var(--sans) !important;
+  color: var(--gold) !important;
+  letter-spacing: 0.22em;
+}
+body.mag-on .philo__sub {
+  color: var(--gold) !important;
+  font-family: var(--serif) !important;
+}
+body.mag-on .philo__p {
+  font: 400 clamp(18px, 2.2vw, 22px)/1.5 var(--serif) !important;
+  color: var(--espresso) !important;
+  letter-spacing: -0.01em;
+}
+body.mag-on .philo__v {
+  font: 400 14.5px/1.5 var(--sans) !important;
+  color: var(--muted) !important;
+  letter-spacing: -0.01em;
+  border-top-color: var(--line) !important;
+}
+body.mag-on .philo__q {
+  background: var(--paper) !important;
+  border: 1px solid var(--line) !important;
+  border-left: 2px solid var(--gold) !important;
+  border-radius: 0 !important;
+  padding: 20px 22px !important;
+}
+body.mag-on .philo__q p {
+  font: italic 500 clamp(19px, 2.2vw, 22px)/1.45 var(--serif) !important;
+  color: var(--espresso) !important;
+}
+body.mag-on .philo__q cite {
+  color: var(--gold) !important;
+  font-family: var(--sans) !important;
+}
+
+/* Award card (P.4): Espresso + Linen + Muted Gold double hairline (replaces burgundy) */
+body.mag-on .awbox {
+  background: transparent !important;
+  padding: 20px 0 0 !important;
+}
+body.mag-on .awbox__card {
+  background: var(--espresso) !important;
+  color: var(--linen) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 12px 28px rgba(43, 33, 26, 0.14) !important;
+  border: 1px solid rgba(176, 141, 84, 0.35) !important;
+}
+body.mag-on .awbox__card:before {
+  border-color: rgba(176, 141, 84, 0.55) !important;
+  border-radius: 1px !important;
+}
+body.mag-on .awbox__ic {
+  stroke: var(--gold) !important;
+}
+body.mag-on .awbox__k,
+body.mag-on .awbox__y {
+  color: var(--gold) !important;
+}
+body.mag-on .awbox__line {
+  background: var(--gold) !important;
+}
+body.mag-on .awbox__t,
+body.mag-on .awbox__by {
+  color: var(--linen) !important;
+}
+body.mag-on .awbox__ph {
+  border-radius: 2px !important;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+body.mag-on .awbox__ph figcaption {
+  color: var(--linen) !important;
+  font-family: var(--sans) !important;
+}
+
+/* P.5 What to Expect: Soft Minimal hairline tiles */
+body.mag-on .expect__list {
+  gap: 14px !important;
+}
+body.mag-on .expect__list li {
+  background: var(--paper) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 2px !important;
+  padding: 20px 20px 20px 18px !important;
+  gap: 16px !important;
+}
+body.mag-on .expect__list b {
+  font: 500 28px/1 var(--serif) !important;
+  color: var(--gold) !important;
+  min-width: 32px !important;
+}
+body.mag-on .expect__list span {
+  font: 400 15px/1.5 var(--sans) !important;
+  color: var(--espresso) !important;
+  letter-spacing: -0.02em;
+}
+body.mag-on .expect__lang {
+  margin-top: 26px !important;
+  padding-top: 20px !important;
+  border-top: 1px solid var(--line) !important;
+}
+body.mag-on .expect__lang .k {
+  color: var(--gold) !important;
+  font-family: var(--sans) !important;
+}
+body.mag-on .expect__lang .t {
+  font: 400 15px/1.55 var(--sans) !important;
+  color: var(--espresso) !important;
+  letter-spacing: -0.02em;
+}
+
+/* Links, hovers, FAQ, Press, Drawer — zero burgundy */
+body.mag-on .prs:hover,
+body.mag-on .faq__q:hover,
+body.mag-on .v2__cv a:hover,
+body.mag-on .v2__mail:hover,
+#v10menu nav a:hover,
+#v10menu nav a:focus-visible {
+  color: var(--gold) !important;
+}
+body.mag-on .v2__cv a:hover,
+body.mag-on .v2__mail:hover {
+  border-color: var(--gold) !important;
+}
+body.mag-on .faq__q {
+  min-height: 48px;
+  font: 500 clamp(18px, 2vw, 20px)/1.35 var(--serif) !important;
+  color: var(--espresso) !important;
+}
+body.mag-on .faq__a p {
+  font: 400 15px/1.55 var(--sans) !important;
+  color: var(--muted) !important;
+  letter-spacing: -0.02em;
+}
+body.mag-on .cred__info p,
+body.mag-on .cred__facts dd em,
+body.mag-on .viseo__p,
+body.mag-on .viseo__list li,
+body.mag-on .viseo__note {
+  font-family: var(--sans) !important;
+  line-height: 1.55 !important;
+  letter-spacing: -0.02em;
+}
+body.mag-on .cred__facts dd {
+  font-family: var(--serif) !important;
+  color: var(--espresso);
+}
+body.mag-on .cred__thumb {
+  background: var(--paper);
+  border-color: var(--line);
+}
+body.mag-on .cred__thumb span {
+  background: var(--espresso);
+  color: var(--linen);
+}
+body.mag-on .city,
+body.mag-on .jcard,
+body.mag-on .v2__ci {
+  background: var(--paper);
+  border-color: var(--line);
+}
+body.mag-on .v2__gm {
+  min-height: 44px;
+  border-color: var(--line);
+  background: var(--paper);
+  color: var(--espresso);
+  font-family: var(--sans);
+}
+body.mag-on .v2__gm:hover {
+  border-color: var(--espresso);
+}
+body.mag-on .viseo__cta a {
+  border-color: var(--espresso);
+  color: var(--espresso);
+}
+body.mag-on .viseo__cta a.solid {
+  background: var(--espresso);
+  color: var(--linen);
+}
+
+/* Menu drawer */
+#v10menu .v10__panel {
+  background: var(--ivory);
+}
+#v10menu .v10__mhead span {
+  font: 600 11px/1 var(--sans) !important;
+  color: var(--gold) !important;
+}
+#v10menu nav a {
+  border-top-color: var(--line);
+  font: 500 26px/1.2 var(--serif) !important;
+  color: var(--espresso);
+}
+#v10menu nav a:last-child {
+  border-bottom-color: var(--line);
+}
+#v10menu nav a .no {
+  font: 500 11px/1 var(--sans) !important;
+  color: var(--gold);
+}
+
+/* Bottom bar & HUD typography */
+.v10bar {
+  background: var(--espresso);
+}
+.v10bar__philo {
+  left: 72px !important;
+  right: 118px !important;
+  padding-left: 0 !important;
+  font: 500 11px/1 var(--sans) !important;
+  letter-spacing: 0.22em !important;
+  color: var(--linen);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (min-width: 600px) and (max-width: 959px) {
+  .v10bar__philo {
+    left: 66px !important;
+    right: 114px !important;
+    font-size: clamp(8.5px, 1.32vw, 10px) !important;
+    letter-spacing: clamp(0.05em, 0.14vw, 0.15em) !important;
+  }
+}
+@media (max-width: 599px) {
+  .v10bar__philo {
+    left: 64px !important;
+    right: 10px !important;
+    font-size: clamp(7.6px, 2.02vw, 8.6px) !important;
+    letter-spacing: 0.03em !important;
+  }
+}
+.mag__count {
+  font: 600 11px/1 var(--sans) !important;
+  color: var(--linen);
+}
+#v10hero .v10__book {
+  font: 600 13.5px/1 var(--sans) !important;
+  background: var(--espresso);
+  color: var(--linen);
+}
+
+/* ---------- 2. Persistent Top Bar (moved outside #page-cover for StPageFlip) ---------- */
+.v10__top {
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 145;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) max(28px, env(safe-area-inset-right, 0px)) 0 max(22px, env(safe-area-inset-left, 0px));
+  transition: background-color 0.24s ease, border-color 0.24s ease;
+}
+body.mag-on:not(.at-cover) .v10__top {
+  background: linear-gradient(180deg, rgba(250, 247, 242, 0.98) 0%, rgba(250, 247, 242, 0.94) 76%, rgba(250, 247, 242, 0) 100%);
+  padding-bottom: 12px;
+}
+.v10__menu {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: var(--espresso);
+}
+.v10__menu svg {
+  display: block;
+  width: 28px;
+  height: 19px;
+  fill: none;
+  stroke: var(--espresso);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.v10__menu:hover svg,
+.v10__menu:focus-visible svg {
+  opacity: 0.72;
+}
+.v10__menu:focus-visible {
+  outline: 2px solid var(--espresso);
+  outline-offset: 3px;
+}
+.v10__langs {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  height: 44px;
+  font: 500 13.5px/1 var(--sans);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.v10__langs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 4px;
+  color: #3C2F25;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.18s ease;
+}
+.v10__langs a:hover,
+.v10__langs a:focus-visible {
+  color: var(--espresso);
+  outline: none;
+}
+.v10__langs a.is-active {
+  font-weight: 700;
+  color: var(--espresso);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1.5px;
+}
+.v10__langs .sep {
+  color: rgba(43, 33, 26, 0.34);
+  margin: 0 1px;
+  font-weight: 400;
+  pointer-events: none;
+}
+
+/* Mobile top language bar right-side breathing room (preserve 44x44px HIG touch target) */
+@media (max-width: 599px) {
+  .v10__top {
+    padding: calc(10px + env(safe-area-inset-top, 0px)) max(26px, calc(18px + env(safe-area-inset-right, 0px))) 0 max(12px, env(safe-area-inset-left, 0px)) !important;
+  }
+  .v10__langs {
+    font-size: 12.5px;
+    letter-spacing: 0;
+  }
+  .v10__langs a {
+    min-width: 44px;
+    height: 44px;
+    margin: 0 -4px;
+    padding: 0 4px;
+  }
+  .v10__langs a:first-child {
+    margin-left: 0;
+  }
+  .v10__langs a:last-child {
+    margin-right: 0;
+    padding-right: 2px;
+  }
+  .v10__langs .sep {
+    margin: 0 1px;
+  }
+}
+@media (max-width: 360px) {
+  .v10__top {
+    padding-right: 20px !important;
+    padding-left: 10px !important;
+  }
+  .v10__langs {
+    font-size: 12px;
+  }
+  .v10__langs a {
+    margin: 0 -6px;
+  }
+}
+
+/* ---------- 3. StPageFlip Full-Viewport Magazine Stage ---------- */
+.stf__parent {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  transform: translateZ(0);
+  -ms-touch-action: pan-y;
+  touch-action: pan-y;
+}
+.stf__wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+.stf__block {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  perspective: 2200px;
+}
+.stf__item {
+  display: none;
+  position: absolute;
+  transform-style: preserve-3d;
+  background: var(--ivory);
+  will-change: transform, clip-path;
+}
+.stf__outerShadow,
+.stf__innerShadow,
+.stf__hardShadow,
+.stf__hardInnerShadow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+}
+
+body.mag-on.pf-ready .mag {
+  display: block !important;
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden !important;
+  scroll-snap-type: none !important;
+  background: var(--ivory);
+}
+body.mag-on.pf-ready .stf__wrapper {
+  padding-bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+body.mag-on.pf-ready .mag__slide {
+  position: absolute;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  background: var(--ivory);
+  padding: 76px 0 96px;
+}
+body.mag-on.pf-ready .mag__slide--cover {
+  overflow: hidden !important;
+  padding: 0 !important;
+  background: #e2d2ba !important;
+}
+@media (max-width: 599px) {
+  body.mag-on.pf-ready .mag__slide:not(.mag__slide--cover) {
+    padding: 70px 0 calc(156px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Editorial page-turn arrow polish */
+body.mag-on .mag__arrow {
+  border-color: rgba(176, 141, 84, 0.45);
+  background: rgba(250, 247, 242, 0.78);
+  color: var(--espresso);
+}
+body.mag-on .mag__arrow:hover,
+body.mag-on .mag__arrow:focus-visible {
+  background: var(--paper);
+  border-color: var(--gold);
+}
+@media (max-width: 599px) {
+  body.mag-on .mag__dock {
+    background: rgba(250, 247, 242, 0.94);
+    border-color: rgba(176, 141, 84, 0.48);
+    color: var(--espresso);
+  }
+  body.mag-on .mag__dock .mag__count {
+    color: var(--espresso) !important;
+    font-size: 10px !important;
+    letter-spacing: 0.06em !important;
+  }
+}
+
+/* ---------- 4. Desktop & Wide-Screen Editorial Spread Upgrades (P.2 – P.7) ---------- */
+@media (min-width: 960px) {
+  body.mag-on .mag__slide:not(.mag__slide--cover) {
+    padding: 78px 0 88px;
+  }
+  body.mag-on .mag__slide:not(.mag__slide--cover) .wrap {
+    max-width: 880px;
+    padding: 0 40px;
+  }
+
+  /* P.2 Who is Dr. Shin? — Editorial 2-column magazine spread */
+  body.mag-on #page-who .who__grid {
+    display: grid !important;
+    grid-template-columns: 280px 1fr !important;
+    gap: 12px 42px !important;
+    align-items: start !important;
+    margin-top: 18px !important;
+  }
+  body.mag-on #page-who .who__ph {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    align-self: start !important;
+    margin: 0 !important;
+    border: 1px solid var(--line);
+    padding: 6px;
+    background: var(--paper);
+  }
+  body.mag-on #page-who .who__side {
+    grid-column: 2;
+    grid-row: 1;
+    padding-top: 0 !important;
+  }
+  body.mag-on #page-who .who__nm {
+    margin-top: 6px !important;
+  }
+  body.mag-on #page-who .who__info {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 0 !important;
+    padding-top: 12px !important;
+    border-top: 1px solid var(--line) !important;
+  }
+  body.mag-on #page-who .cred__facts {
+    margin-top: 0 !important;
+    border-top: 0 !important;
+  }
+  body.mag-on #page-who .cred__facts > div {
+    padding: 8px 0 !important;
+  }
+  body.mag-on #page-who .who__info p {
+    margin-top: 10px !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+  body.mag-on #page-who .cred-last {
+    margin-top: 0.65em !important;
+  }
+
+  /* P.3 Official Licences & Press — Balanced 2-column spread */
+  body.mag-on #page-cred .cred .wrap {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    column-gap: 44px;
+    align-items: start;
+  }
+  body.mag-on #page-cred .cred .eyebrow,
+  body.mag-on #page-cred .cred h2 {
+    grid-column: 1 / -1;
+  }
+  body.mag-on #page-cred .cred__pair {
+    grid-column: 1;
+    margin-top: 26px !important;
+    gap: 14px !important;
+  }
+  body.mag-on #page-cred .cred__info {
+    grid-column: 2;
+    margin-top: 26px !important;
+    padding-top: 0 !important;
+    border-top: 0 !important;
+  }
+  body.mag-on #page-cred .cred__facts {
+    margin-top: 0 !important;
+  }
+  body.mag-on #page-cred .cred__facts > div {
+    padding: 11px 0 !important;
+  }
+  body.mag-on #page-cred .awd-eb {
+    margin-top: 18px !important;
+  }
+  body.mag-on #page-cred .awd-facts {
+    margin-top: 8px !important;
+  }
+
+  /* P.4 Why Dr. Shin? — Philosophy (left) + 29.12 Photo & Award (right) */
+  body.mag-on #page-why .philo .wrap {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    column-gap: 42px;
+    align-items: start;
+  }
+  body.mag-on #page-why .philo .eyebrow,
+  body.mag-on #page-why .philo h2,
+  body.mag-on #page-why .philo__sub {
+    grid-column: 1 / -1;
+  }
+  body.mag-on #page-why .philo__p {
+    grid-column: 1;
+    grid-row: 4;
+    margin-top: 0;
+  }
+  body.mag-on #page-why .philo__v {
+    grid-column: 1;
+    grid-row: 5;
+  }
+  body.mag-on #page-why .philo__q {
+    grid-column: 1;
+    grid-row: 6;
+    margin-top: 20px !important;
+  }
+  body.mag-on #page-why .edph {
+    grid-column: 2;
+    grid-row: 4 / span 3;
+    margin: 0 !important;
+  }
+  body.mag-on #page-why .awbox--inwhy {
+    grid-column: 1 / -1;
+    grid-row: 7;
+    padding: 0 !important;
+    margin-top: 28px !important;
+  }
+  body.mag-on #page-why .awbox__pair {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 18px !important;
+    max-width: 640px;
+    margin: 0 auto;
+    align-items: stretch;
+  }
+  body.mag-on #page-why .awbox__card {
+    padding: 20px 14px 18px !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  body.mag-on #page-why .awbox__ic {
+    width: 48px !important;
+    height: 48px !important;
+    margin-bottom: 8px !important;
+  }
+  body.mag-on #page-why .awbox__t {
+    font-size: 24px !important;
+  }
+  body.mag-on #page-why .awbox__ph {
+    margin: 0 !important;
+    height: 100%;
+  }
+  body.mag-on #page-why .awbox__ph img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* 29.12 Editorial Consultation Photos (.edph) polish across P.2, P.4, P.5 */
+  body.mag-on .edph__frame {
+    border-radius: 2px !important;
+    background: var(--linen) !important;
+  }
+  body.mag-on .edph__frame:after {
+    border-radius: 1px !important;
+    border-color: rgba(176, 141, 84, 0.5) !important;
+  }
+  body.mag-on .edph__cap {
+    font-family: var(--sans) !important;
+    color: var(--gold) !important;
+  }
+  body.mag-on #page-what .edph--wide {
+    max-width: 620px;
+    margin: 24px auto 0 !important;
+  }
+  body.mag-on #page-who .edph--portrait {
+    max-width: 380px !important;
+    margin: 26px auto 0 !important;
+  }
+
+  /* P.6 Where — tighter vertical rhythm so clinics + visit fit cleanly */
+  body.mag-on #page-where .cities__grid {
+    margin-top: 20px;
+    gap: 18px;
+  }
+  body.mag-on #page-where .mag__slide > section ~ section,
+  body.mag-on #page-where > section ~ section {
+    margin-top: 24px !important;
+    padding-top: 24px !important;
+  }
+  body.mag-on #page-where .v2__contact {
+    margin-top: 18px;
+    padding-top: 18px;
+  }
+
+  /* P.7 FAQ — editorial reading measure */
+  body.mag-on #page-faq .wrap {
+    max-width: 780px;
+  }
+}
+
+/* ---------- 5. P.1 Cover — Real-Device Fold8 Landscape, Fold8 Portrait & Mobile Fixes ---------- */
+
+/* 5A. Landscape (PC 1440x900 + Fold8 unfolded landscape e.g. 904x736, 960x720, 904x580) */
+body.mag-on #v10hero.hero.hero--inv.v10hero {
+  height: 100% !important;
+  min-height: 0 !important;
+  /* Guarantees >= 16px clear marble above the 60px bottom espresso bar on EVERY landscape height */
+  --booktop: min(
+    calc(51.55dvh + 0.1258 * max(138.96vw, 187.1svh) + 18px),
+    calc(100dvh - 124px)
+  );
+}
+
+/* Title never clips into the top bar on Fold8 landscape while sitting elegantly above the card */
+body.mag-on #v10hero .v10__title {
+  top: clamp(
+    calc(58px + env(safe-area-inset-top, 0px)),
+    calc(51.55dvh - 0.06771 * max(138.96vw, 187.1svh) - 229px),
+    104px
+  ) !important;
+  font-size: clamp(44px, min(7.6dvh, 6.2vw), 74px) !important;
+  line-height: 0.94 !important;
+  letter-spacing: -0.02em !important;
+  color: #1F1711 !important;
+}
+body.mag-on #v10hero .v10__title em {
+  color: #1F1711 !important;
+}
+
+/* "30 minutes. Only for you." — clean placement & subtle marble halo, zero card/shadow collision */
+body.mag-on #v10hero .v10__note {
+  left: auto !important;
+  right: clamp(28px, 4.4vw, 72px) !important;
+  top: calc(var(--booktop) + 10px) !important;
+  transform: none !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+  font: italic 500 clamp(20px, min(2vw, 3dvh), 28px)/1.2 var(--serif) !important;
+  letter-spacing: -0.01em !important;
+  color: #2B211A !important;
+  text-shadow: 0 1px 14px rgba(250, 247, 242, 0.92), 0 0 3px rgba(250, 247, 242, 0.8);
+}
+
+/* Compact landscape (Fold8 unfolded horizontal ~880px–1180px wide or short height <=760px):
+   keep note neatly 2-line in lower-right corner, well clear of Face Design card, hourglass shadow & BOOK button */
+@media (min-width: 900px) and (max-width: 1220px), (min-width: 900px) and (max-height: 760px) {
+  body.mag-on #v10hero .v10__title {
+    top: clamp(56px, 7.2dvh, 84px) !important;
+    font-size: clamp(42px, min(7.2dvh, 5.6vw), 62px) !important;
+  }
+  body.mag-on #v10hero .v10__note {
+    right: clamp(20px, 3vw, 40px) !important;
+    top: calc(var(--booktop) - 4px) !important;
+    white-space: normal !important;
+    width: auto !important;
+    max-width: 220px !important;
+    font-size: clamp(18px, min(2.1vw, 2.9dvh), 23px) !important;
+    line-height: 1.22 !important;
+  }
+  body.mag-on #v10hero .v10__note .v10__br {
+    display: inline !important;
+  }
+}
+
+/* 5B. Portrait / Tablet / Fold8 Unfolded Portrait & Mobile (<740px or aspect <= 1.05) */
+@media (max-width: 739px), (max-width: 1250px) and (max-aspect-ratio: 1.05/1) {
+  body.mag-on #v10hero.hero.hero--inv.v10hero {
+    --u: min(100vw / 390, 100dvh / 844);
+    --booktop: min(calc(706 * var(--u)), calc(100dvh - 124px));
+    height: 100% !important;
+    min-height: 0 !important;
+    background: #e2d2ba;
+  }
+  body.mag-on #v10hero .v10__title {
+    top: clamp(62px, calc(112 * var(--u)), 142px) !important;
+    font-size: clamp(46px, calc(70 * var(--u)), 96px) !important;
+    line-height: 0.94 !important;
+  }
+  body.mag-on #v10hero .v10__br {
+    display: inline !important;
+  }
+  body.mag-on #v10hero .v10__note {
+    left: calc(50% - 180 * var(--u)) !important;
+    right: auto !important;
+    top: calc(var(--booktop) - 138 * var(--u)) !important;
+    width: calc(174 * var(--u)) !important;
+    max-width: none !important;
+    transform: none !important;
+    white-space: normal !important;
+    text-align: left !important;
+    font: italic 500 calc(23 * var(--u))/1.28 var(--serif) !important;
+    color: #2B211A !important;
+    text-shadow: 0 1px 10px rgba(250, 247, 242, 0.82);
+  }
+}
+
+/* Fold8 Portrait & Tablet Portrait seamless side blend — eliminates the sharp vertical seam between VI | 繁中 */
+@media (min-width: 480px) and (max-width: 1250px) and (max-aspect-ratio: 1.05/1) {
+  body.mag-on #v10hero::before {
+    inset: -12% !important;
+    filter: blur(44px) saturate(0.92) brightness(1.01) !important;
+    transform: scale(1.18) !important;
+  }
+  body.mag-on #v10hero .v10__art {
+    -webkit-mask-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(0, 0, 0, 0.55) 3.5%,
+      #000 8.5%,
+      #000 91.5%,
+      rgba(0, 0, 0, 0.55) 96.5%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(0, 0, 0, 0.55) 3.5%,
+      #000 8.5%,
+      #000 91.5%,
+      rgba(0, 0, 0, 0.55) 96.5%,
+      transparent 100%
+    );
+  }
+}
+
+/* Fold8 Unfolded Landscape (740px–1250px wide with landscape aspect > 1.05):
+   use full-bleed landscape cover hero-v10.jpg cleanly with safe top/bottom clearance */
+@media (min-width: 740px) and (max-width: 1250px) and (min-aspect-ratio: 1.051/1) {
+  body.mag-on #v10hero.hero.hero--inv.v10hero {
+    --booktop: min(calc(51.55dvh + 0.1258 * max(138.96vw, 187.1svh) + 14px), calc(100dvh - 122px));
+  }
+  body.mag-on #v10hero::before {
+    display: none !important;
+    content: none !important;
+  }
+  body.mag-on #v10hero .v10__art {
+    inset: 0 !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    transform: none !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+  }
+  body.mag-on #v10hero .v10__img {
+    position: absolute !important;
+    left: 42.08% !important;
+    top: 51.55% !important;
+    width: max(138.96vw, 187.1svh) !important;
+    height: auto !important;
+    transform: translate(-50%, -50%) !important;
+  }
+  body.mag-on #v10hero .v10__title {
+    top: clamp(56px, 7.2dvh, 80px) !important;
+    font-size: clamp(40px, min(7dvh, 5.6vw), 60px) !important;
+  }
+  body.mag-on #v10hero .v10__note {
+    left: auto !important;
+    right: clamp(20px, 3vw, 38px) !important;
+    top: calc(var(--booktop) - 4px) !important;
+    width: auto !important;
+    max-width: 215px !important;
+    transform: none !important;
+    white-space: normal !important;
+    text-align: right !important;
+    font: italic 500 clamp(17px, min(2.1vw, 2.8dvh), 23px)/1.22 var(--serif) !important;
+  }
+  body.mag-on #v10hero .v10__note .v10__br {
+    display: inline !important;
+  }
+}
+
+/* Phones (<600px): lift cover CTA cleanly above bottom dock pill */
+@media (max-width: 599px) {
+  body.mag-on #v10hero.hero.hero--inv.v10hero {
+    --booktop: min(calc(706 * var(--u) - 28px), calc(100dvh - 166px));
+  }
+  body.mag-on #v10hero .v10__note {
+    top: calc(var(--booktop) - 132 * var(--u)) !important;
+  }
+}
