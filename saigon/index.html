@@ -7,7 +7,7 @@
 <meta name="description" content="Book a 1:1 Face Design consultation with Korean doctor Dr. Shin at Liosa Beauty Medi, District 1, Ho Chi Minh City. Licensed in Korea and Vietnam.">
 <meta property="og:title" content="Beyond K-Beauty · Book 1:1 Consultation | Dr. Shin, HCMC">
 <meta property="og:description" content="Private 1:1 consultation with a Korean aesthetic doctor in District 1, Saigon.">
-<meta name="theme-color" content="#8C1D2F">
+<meta name="theme-color" content="#FAF7F2">
 <link rel="canonical" href="https://kdoctorvietnam.com/saigon/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kdoctorvietnam.com/saigon/">
@@ -17,202 +17,227 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Beyond K-Beauty · Book 1:1 Consultation | Dr. Shin, HCMC">
 <meta name="twitter:image" content="https://kdoctorvietnam.com/og/snow-white-booster.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238C1D2F'/%3E%3Cpath d='M16 4c.6 6.4 1.8 8.4 12 12-10.2 3.6-11.4 5.6-12 12-.6-6.4-1.8-8.4-12-12 10.2-3.6 11.4-5.6 12-12z' fill='%23E2B04A'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FAF7F2'/%3E%3Cpath d='M16 4c.6 6.4 1.8 8.4 12 12-10.2 3.6-11.4 5.6-12 12-.6-6.4-1.8-8.4-12-12 10.2-3.6 11.4-5.6 12-12z' fill='%23B08D54'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-/* Saigon v4 (2026-11-27) — airline-style layout after Sun PhuQuoc Airways' flight-selection page */
-:root{--wine:#8C1D2F;--wine-d:#6F1524;--gold:#E2B04A;--gold-d:#B8963E;--ink:#1D2022;--muted:#6E6A63;--line:#E4E0DA;--band:#F6F5F3;--cream:#F1EEE4;--sans:'Inter',system-ui,-apple-system,sans-serif;--serif:'Playfair Display',Georgia,serif}
+/* /saigon/ v12 (2026-12-30) — ivory · espresso editorial booking page, matched to the v11 home tone
+   (Soft Minimal + Editorial · Apple HIG 44px touch targets · 2 fonts: Cormorant Garamond + DM Sans · line-height 1.5 · tracking -0.02em) */
+:root{
+  --ivory:#FAF7F2;
+  --linen:#F2E7D4;
+  --paper:#FFFDF9;
+  --espresso:#2B211A;
+  --espresso-2:#3C2F25;
+  --muted:#6F6257;
+  --gold:#B08D54;
+  --line:#DDD3C6;
+  --line-2:#EAE2D7;
+  --err:#9A4A32;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'DM Sans',system-ui,-apple-system,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:#fff;color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--ivory);color:var(--espresso);font:400 16px/1.5 var(--sans);letter-spacing:-.02em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.band .wrap,.book .wrap{max-width:560px}
 
-/* 1. burgundy top bar */
-.bar{background:var(--wine);color:#fff;padding-top:env(safe-area-inset-top,0px)}
-.bar__in{max-width:1200px;margin:0 auto;height:64px;padding:0 20px;display:flex;align-items:center;gap:22px}
-.logo{display:flex;align-items:center;gap:10px;min-width:0}
-.logo svg{width:30px;height:30px;flex:none}
-.logo b{font:600 21px/1 var(--serif);letter-spacing:.01em;white-space:nowrap}
-.logo small{display:block;font:500 9.5px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;opacity:.85;margin-top:4px;white-space:nowrap}
-.nav{margin-left:auto;display:flex;align-items:center;font:400 15px/1 var(--sans)}
-.nav a,.nav span{padding:6px 14px}
-.nav span{border-left:1px solid rgba(255,255,255,.55)}
-@media (min-width:900px){.nav{margin-left:56px}}
+/* 1. slim ivory header */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(250,247,242,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar__in{max-width:1200px;margin:0 auto;min-height:56px;padding:0 12px 0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 4px;color:var(--espresso);letter-spacing:-.01em}
+.brand__arrow{font:400 15px/1 var(--sans);opacity:.7}
+.brand__name{font:italic 400 21px/1 var(--serif)}
+.brand__star{width:11px;height:11px;color:var(--gold);flex:none;margin-top:-6px}
+.brand:hover .brand__name{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.tnav{display:flex;align-items:center;gap:2px}
+.tnav__link{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font:500 10.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.tnav__link:hover{color:var(--espresso)}
 
-/* 2. white info strip */
-.strip{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:3}
-.cells{display:flex;flex-wrap:wrap;align-items:center;padding:14px 4px;max-width:1100px}
-.cell{padding:6px 18px;min-width:0}
-.cell+.cell{border-left:1px solid #C9C4BC}
-.cell dt{font:600 15px/1.25 var(--sans);color:var(--ink)}
-.cell dd{font:400 14px/1.35 var(--sans);color:#3B3F42;margin-top:4px}
-.route{display:flex;align-items:center;gap:10px}
-.route .code{font:500 24px/1 var(--sans);letter-spacing:.01em}
-.route .dots{flex:1;min-width:34px;border-top:2px dotted #8A857D;position:relative;height:0}
-.route .dots svg{position:absolute;right:-4px;top:-9px;width:16px;height:16px}
-.route-sub{display:flex;justify-content:space-between;gap:16px;font:400 14px/1.3 var(--sans);color:#3B3F42;margin-top:6px}
-.bookbtn{background:var(--wine);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:0 22px;min-width:96px;font:500 15px/1.1 var(--sans);text-align:center}
-.bookbtn svg{width:28px;height:28px}
-.bookbtn:hover{background:var(--wine-d)}
-@media (max-width:640px){
-  .cells{padding:10px 0}
-  .cell{padding:6px 14px}
-  .cell.c-route{flex:1 1 100%;border:0;padding-bottom:10px;margin-bottom:6px;border-bottom:1px solid var(--line)}
-  .cell.c-route~.cell{flex:1 1 0}
-  .cell.c-clinic{border-left:0}
-  .cell dt{font-size:13.5px}.cell dd{font-size:12.5px}
-  .route .code{font-size:21px}
-  .bookbtn{min-width:78px;padding:0 12px;font-size:13.5px}
+/* language switch inside the ivory header */
+.lang{position:relative;z-index:70}
+.lang__btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;padding:0 8px;color:var(--espresso);font:500 11px/1 var(--sans);letter-spacing:.14em;transition:color .2s}
+.lang__btn:hover{color:var(--gold)}
+.lang__btn .gl{font-size:12px;line-height:1;letter-spacing:0;opacity:.8}
+.lang__btn .cv{font-size:9px;line-height:1;opacity:.6;margin-left:1px}
+.lang__menu{position:absolute;right:0;top:calc(100% + 4px);width:196px;padding:6px;background:var(--paper);border:1px solid var(--line);box-shadow:0 16px 38px rgba(43,33,26,.14);display:none}
+.lang.open .lang__menu{display:block}
+.lang__menu button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 10px;font:400 14px/1.2 var(--sans);letter-spacing:0;color:var(--espresso);text-align:left;transition:background .15s}
+.lang__menu button:hover{background:var(--linen)}
+.lang__menu button b{min-width:38px;font:600 10px/1 var(--sans);letter-spacing:.06em;color:#9A8B79}
+.lang__menu button[aria-current="true"]{background:var(--linen)}
+.lang__menu button[aria-current="true"] b{color:var(--espresso)}
+@media (max-width:420px){
+  .topbar__in{min-height:52px;padding:0 8px 0 10px}
+  .brand__name{font-size:19px}
+  .tnav__link{padding:0 8px;font-size:10px;letter-spacing:.16em}
+  .lang__menu{width:186px}
 }
+/* CJK fallbacks (no extra webfont request) */
+html[data-lang="zh-tw"]{--sans:'DM Sans','PingFang TC','Microsoft JhengHei',system-ui,sans-serif;--serif:'Cormorant Garamond','Noto Serif TC','Songti TC','PingFang TC',Georgia,serif}
+html[data-lang="zh-cn"]{--sans:'DM Sans','PingFang SC','Microsoft YaHei',system-ui,sans-serif;--serif:'Cormorant Garamond','Noto Serif SC','Songti SC','PingFang SC',Georgia,serif}
+html[data-lang="ja"]{--sans:'DM Sans','Hiragino Sans','Yu Gothic','Noto Sans JP',system-ui,sans-serif;--serif:'Cormorant Garamond','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',Georgia,serif}
+html[data-lang="ja"] .band__t,html[data-lang^="zh"] .band__t,
+html[data-lang="ja"] .about .facts span,html[data-lang^="zh"] .about .facts span,
+html[data-lang="ja"] .visit dd,html[data-lang^="zh"] .visit dd{word-break:keep-all;overflow-wrap:break-word}
 
-/* 3. hero photo + frosted box */
-.hero{position:relative;height:clamp(300px,58vw,560px);overflow:hidden;background:#d9c9a0}
-.hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.hero__img{object-position:50% 40%;transform:scale(1.3);transform-origin:15% 30%}@media (max-width:699px){.hero{height:400px}.hero__img{transform:none;object-position:50% 0%}.frost{top:52px!important}.frost h1{font-size:24px}.frost p{font-size:13px}}
-.tab{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%);background:#fff;color:var(--wine);border-radius:0 0 26px 26px;padding:9px 30px 12px;font:400 clamp(17px,4.4vw,24px)/1 var(--sans);display:flex;align-items:center;gap:12px;white-space:nowrap;box-shadow:0 4px 10px rgba(0,0,0,.06)}
-.tab svg{width:16px;height:16px}
-.frost{position:absolute;z-index:1;left:50%;top:auto;bottom:auto;transform:translateX(-50%);width:min(84%,560px);padding:clamp(8px,1.6vw,14px) clamp(12px,3vw,28px);background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);text-align:center}
-.frost{top:56px}
-.frost h1{font:800 clamp(26px,7vw,44px)/1.06 var(--sans);letter-spacing:-.02em;color:#111}
-.frost p{font:400 clamp(14.5px,3.9vw,21px)/1.35 var(--sans);color:#222;margin-top:clamp(6px,1.4vw,12px)}
+/* 2. editorial title band (replaces the old hero photo + frosted card) */
+.band{padding:clamp(22px,5vw,46px) 0 clamp(14px,2.6vw,22px);border-bottom:1px solid var(--line);scroll-margin-top:60px}
+.band__t{font:500 clamp(28px,7.4vw,42px)/1.12 var(--serif);letter-spacing:-.02em;color:var(--espresso)}
+.band__v{margin-top:8px;font:400 14.5px/1.5 var(--sans);color:var(--muted)}
+.awl>[data-l]{display:none}
+html[data-lang="en"] .awl>[data-l="en"],html[data-lang="vi"] .awl>[data-l="vi"],html[data-lang="zh-tw"] .awl>[data-l="zh-tw"],html[data-lang="zh-cn"] .awl>[data-l="zh-cn"],html[data-lang="ja"] .awl>[data-l="ja"]{display:inline}
 
-/* 4. date-style band */
-.band{background:var(--band);padding:clamp(34px,7vw,64px) 0 clamp(28px,5vw,44px);text-align:center;border-bottom:2px solid #D8D4CC}
-.band .k{font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-.band .d{font:400 clamp(22px,5.6vw,36px)/1.2 var(--sans);color:var(--wine);margin-top:12px}
-.band .h{font:400 14.5px/1.5 var(--sans);color:var(--muted);margin-top:10px}
-
-/* booking */
-.book{background:var(--cream);padding:30px 0 56px}
-.lbl{display:block;font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-form{display:grid;gap:28px}
-.cal{background:#fff;border:1px solid #CFCAC0;padding:16px 12px 12px}
-.cal__nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;padding:0 4px}
-.cal__nav strong{font:500 18px/1 var(--sans)}
-.cal__nav button{width:40px;height:40px;border-radius:50%;background:var(--wine);color:#fff;font-size:20px;line-height:1}
-.cal__nav button:disabled{opacity:.25;cursor:default}
-.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
-.grid .dow{font:600 10.5px/2.4 var(--sans);letter-spacing:.08em;color:var(--muted)}
-.day{aspect-ratio:1;font:400 15px/1 var(--sans);display:flex;align-items:center;justify-content:center;border:1px solid transparent;transition:.15s}
-.day:hover:not(:disabled){border-color:var(--gold-d)}
-.day:disabled{color:#C7C2B8;cursor:default}
-.day.today{border-color:#CFCAC0}
-.day.sel{background:var(--gold-d);color:#fff;border-color:var(--gold-d);font-weight:600}
-/* off-clinic days (2026-12-10~14 Korea Derma, 12-17~20 Hanoi): neutral grey, labelled, not selectable */
-.day.off{flex-direction:column;gap:1px;padding:2px 1px;background:#F0F0F0;border-color:#E0E0E0;color:#9E9E9E;cursor:not-allowed;overflow:hidden}
-.day.off .n{font:400 14px/1 var(--sans)}
-.day.off .t{display:block;max-width:100%;font:700 6.4px/1.06 var(--sans);letter-spacing:.01em;color:#8E8E8E;overflow-wrap:anywhere}
+/* 3. booking form */
+.book{padding:clamp(18px,3.4vw,30px) 0 clamp(44px,6vw,68px)}
+.formnote{font:400 14px/1.5 var(--sans);color:var(--muted);margin-bottom:20px}
+form{display:grid;gap:26px}
+.fr{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.lbl{display:block;font:600 10.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.fr .lbl{margin-bottom:0}
+.pick{font:italic 500 16px/1.3 var(--serif);color:var(--espresso);text-align:right}
+.cal{background:var(--paper);border:1px solid var(--line);padding:14px 8px 10px}
+.cal__nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;padding:0 2px}
+.cal__nav strong{font:500 22px/1 var(--serif);letter-spacing:-.01em}
+.cal__nav button{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--espresso);font-size:18px;line-height:1;background:var(--paper);transition:background .2s,border-color .2s}
+.cal__nav button:hover:not(:disabled){background:var(--linen);border-color:var(--espresso)}
+.cal__nav button:disabled{opacity:.3;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.grid .dow{font:600 10px/2.6 var(--sans);letter-spacing:.08em;color:var(--muted)}
+.day{height:46px;min-width:0;border-radius:50%;font:400 15px/1 var(--sans);display:flex;align-items:center;justify-content:center;border:1px solid transparent;transition:.15s}
+.day:hover:not(:disabled){border-color:var(--espresso)}
+.day:disabled{color:#B8AC9D;cursor:default}
+.day.today{border-color:var(--line)}
+.day.sel{background:var(--espresso);color:var(--linen);border-color:var(--espresso);font-weight:600}
+/* off-clinic days (Korea Derma, Hanoi, AMWC Japan): linen grey, tagged, not selectable */
+.day.off{flex-direction:column;gap:1px;padding:2px 1px;border-radius:6px;background:#F2EADF;border-color:var(--line);color:#A39584;cursor:not-allowed;overflow:hidden}
+.day.off .n{font:400 13.5px/1 var(--sans)}
+.day.off .t{display:block;max-width:100%;font:700 6.4px/1.06 var(--sans);letter-spacing:.01em;color:#93857A;overflow-wrap:anywhere}
 @media (min-width:520px){.day.off .t{font-size:7.8px}}
-.cal__legend{margin-top:11px;border-top:1px solid #EAE4DA;padding-top:9px;display:grid;gap:4px;font:400 11.5px/1.4 var(--sans);color:#706B63}
+.cal__legend{margin-top:10px;border-top:1px solid var(--line-2);padding-top:9px;display:grid;gap:4px;font:400 11.5px/1.4 var(--sans);color:var(--muted)}
 .cal__legend>span{display:block;position:relative;padding-left:15px;overflow-wrap:anywhere}
-.cal__legend i{position:absolute;left:0;top:4px;width:9px;height:9px;background:#F0F0F0;border:1px solid #E0E0E0}
+.cal__legend i{position:absolute;left:0;top:4px;width:9px;height:9px;background:#F2EADF;border:1px solid var(--line)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{position:relative}
 .chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.chip span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border:1px solid #CFCAC0;background:#fff;font:400 14.5px/1 var(--sans);transition:.15s}
-.chip input:checked+span{background:var(--wine);color:#fff;border-color:var(--wine)}
-.chip input:focus-visible+span{outline:2px solid var(--gold-d);outline-offset:2px}
-.field input{width:100%;min-height:52px;padding:0 16px;border:1px solid #CFCAC0;background:#fff;font:400 16px/1 var(--sans);border-radius:0;-webkit-appearance:none}
-.field input:focus{outline:none;border-color:var(--wine)}
-.chosen{font:500 15px/1.4 var(--sans);color:var(--wine);min-height:21px}
-.err{color:#9b3d3d;font-size:13px;min-height:18px;margin-top:-16px}
-.submit{width:100%;min-height:56px;background:var(--wine);color:#fff;font:600 15px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
-.submit:hover{background:var(--wine-d)}
+.chip span{display:flex;align-items:center;justify-content:center;min-height:46px;min-width:44px;padding:0 16px;border:1px solid var(--line);background:var(--paper);font:400 14.5px/1 var(--sans);transition:.15s}
+.chip input:checked+span{background:var(--espresso);color:var(--linen);border-color:var(--espresso)}
+.chip input:focus-visible+span{outline:2px solid var(--espresso);outline-offset:2px}
+.chip:hover span{border-color:var(--espresso)}
+.chip input:checked:hover+span{border-color:var(--espresso)}
+.field input{width:100%;min-height:52px;padding:0 16px;border:1px solid var(--line);background:var(--paper);font:400 16px/1 var(--sans);border-radius:0;-webkit-appearance:none;color:var(--espresso)}
+.field input::placeholder{color:#A29688}
+.field input:focus{outline:none;border-color:var(--espresso)}
+.chosen{font:500 15px/1.4 var(--sans);color:var(--espresso);min-height:21px}
+.err{color:var(--err);font-size:13px;min-height:18px;margin-top:-14px}
+.submit{width:100%;min-height:56px;background:var(--espresso);color:var(--linen);font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .2s}
+.submit:hover{background:var(--espresso-2)}
 .submit[disabled]{opacity:.55}
-.done{display:none;text-align:center;padding:40px 22px;background:#fff;border:1px solid #CFCAC0}
-.done h3{font:700 26px/1.2 var(--sans);margin:12px 0 10px}
+.done{display:none;text-align:center;padding:44px 24px;background:var(--paper);border:1px solid var(--line)}
+.done h3{font:500 32px/1.15 var(--serif);margin:10px 0 10px}
 .done p{color:var(--muted);font-size:15px}
-.done .sum{margin-top:16px;font:600 14px/1.6 var(--sans);color:var(--wine)}
+.done .sum{margin-top:16px;font:600 14px/1.6 var(--sans);color:var(--espresso)}
+
+/* 4. section headings — hairline + gold eyebrow */
+.sec-h .wrap{border-top:1px solid var(--line);padding-top:40px;padding-bottom:4px}
+.sec-h .wrap>span{display:block;font:600 10.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
 
 /* visit */
-.sec-h{background:var(--wine);color:#fff}
-.sec-h .wrap{padding-top:14px;padding-bottom:14px;font:600 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase}
-.visit{padding:34px 0 40px}
-.visit dl{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
-.visit dl>div{padding:16px 16px}
-.visit dl>div+div{border-left:1px solid var(--line)}
-.visit dl>div.wide{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}
-.visit dt{font:600 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.visit dd{font:500 16px/1.45 var(--sans);margin-top:8px}
-.maps{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:50px;padding:0 22px;border:1px solid var(--ink);font:600 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase}
-.maps:hover{background:var(--ink);color:#fff}
+.visit{padding:18px 0 46px}
+.visit dl{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--paper)}
+.visit dl>div{padding:16px}
+.visit dl>div+div{border-left:1px solid var(--line-2)}
+.visit dl>div.wide{grid-column:1/-1;border-left:0;border-top:1px solid var(--line-2)}
+.visit dt{font:600 10.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.visit dd{font:400 15.5px/1.5 var(--sans);margin-top:8px;color:var(--espresso)}
+.visit__tel{color:var(--espresso);border-bottom:1px solid var(--gold);transition:color .2s,border-color .2s}
+.visit__tel:hover{color:var(--gold)}
+.maps{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:48px;padding:0 22px;border:1px solid var(--espresso);font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--espresso);transition:.2s}
+.maps:hover{background:var(--espresso);color:var(--linen)}
 .gm{width:15px;height:21px;flex:none}
+@media (max-width:520px){
+  .visit dl{grid-template-columns:1fr}
+  .visit dl>div+div{border-left:0;border-top:1px solid var(--line-2)}
+  .visit dl>div.wide{border-top:1px solid var(--line-2)}
+}
 
-/* about strip */
-.about{background:var(--band);padding:30px 0 36px;border-top:1px solid var(--line)}
-.about .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-bottom:18px;background:#fff;border:1px solid var(--line)}
-.about .facts div{padding:14px 10px;text-align:center}
-.about .facts div+div{border-left:1px solid var(--line)}
-.about .facts b{display:block;font:700 clamp(17px,4.6vw,22px)/1.1 var(--sans);color:var(--wine)}
-.about .facts span{display:block;margin-top:6px;font:500 10px/1.35 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.about p{font-size:15px;line-height:1.6;color:#33363A}
-.about p+p{margin-top:12px}
-.about a.more{color:var(--wine);font-weight:600}
-/* FAQ — 6 questions, same accordion component as the home page (added 2026-12-06) */
-.faq{background:#fff;padding:32px 0 40px}
-.faq h2{font:400 clamp(24px,6vw,32px)/1.15 var(--serif);letter-spacing:-.01em;color:var(--ink)}
-.faq__list{margin-top:22px;border-top:1px solid var(--line)}
+/* FAQ */
+.faq{padding:14px 0 46px}
+.faq h2{font:500 clamp(30px,7.6vw,42px)/1.12 var(--serif);letter-spacing:-.02em;color:var(--espresso);margin-top:14px}
+.faq h2 em{font-style:italic;color:var(--gold)}
+.faq__list{margin-top:26px;border-top:1px solid var(--line)}
 .faq__i{border-bottom:1px solid var(--line);padding:0}
-.faq__i summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:17px 0;font:400 17px/1.35 var(--serif);color:var(--ink)}
-.faq__i summary::-webkit-details-marker{display:none}
-.faq__i summary::marker{content:""}
-.faq__i summary span{flex:1;min-width:0;overflow-wrap:break-word}
+.faq__q{width:100%;display:flex;gap:14px;align-items:baseline;justify-content:space-between;padding:17px 0;min-height:44px;text-align:left;font:500 18px/1.35 var(--serif);color:var(--espresso);cursor:pointer}
+.faq__q:hover{color:var(--gold)}
+.faq__q:focus-visible{outline:2px solid var(--espresso);outline-offset:2px}
+.faq__q span{flex:1;min-width:0;overflow-wrap:break-word}
 .faq__pm{position:relative;flex:none;width:13px;height:13px;transform:translateY(3px)}
-.faq__pm:before,.faq__pm:after{content:"";position:absolute;left:50%;top:50%;background:var(--gold-d);transition:transform .25s,opacity .25s}
+.faq__pm:before,.faq__pm:after{content:"";position:absolute;left:50%;top:50%;background:var(--gold);transition:transform .25s,opacity .25s}
 .faq__pm:before{width:13px;height:1px;transform:translate(-50%,-50%)}
 .faq__pm:after{width:1px;height:13px;transform:translate(-50%,-50%)}
-.faq__i[open] .faq__pm:after{opacity:0;transform:translate(-50%,-50%) scaleY(0)}
-.faq__i p{padding:0 24px 20px 0;color:var(--muted);font-size:14.5px;line-height:1.66}
-html[data-lang="ja"] .faq__i summary span,html[data-lang^="zh"] .faq__i summary span{word-break:keep-all;overflow-wrap:break-word}
-@media (max-width:360px){.faq__i summary{font-size:16px;gap:12px}.faq__i p{font-size:14px;line-height:1.6}}
-footer{padding:22px 22px calc(env(safe-area-inset-bottom,0px) + 30px);text-align:center;font-size:11px;line-height:1.6;color:var(--muted);max-width:720px;margin:0 auto}
+.faq__q[aria-expanded="true"] .faq__pm:after{opacity:0;transform:translate(-50%,-50%) scaleY(0)}
+.faq__a[hidden]{display:none}
+.faq__a p{padding:0 24px 20px 0;color:var(--muted);font-size:14.5px;line-height:1.66}
+html[data-lang="ja"] .faq__q span,html[data-lang^="zh"] .faq__q span{word-break:keep-all;overflow-wrap:break-word}
+@media (max-width:360px){.faq__q{font-size:16px;gap:12px}.faq__a p{font-size:14px;line-height:1.6}}
 
-/* reveal — content stays visible unless JS is running, plus a safety timer */
-.js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
-.js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-/* 2026-11-29: single gold "1:1 CHAT" button + 4-channel popover (Messenger / Zalo / WhatsApp / LINE) */
-.chat{position:fixed;right:20px;bottom:20px;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:var(--sans);pointer-events:none}
+/* about strip */
+.about{padding:14px 0 48px;background:var(--ivory)}
+.about .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-bottom:20px;background:var(--paper);border:1px solid var(--line)}
+.about .facts div{padding:18px 10px;text-align:center}
+.about .facts div+div{border-left:1px solid var(--line-2)}
+.about .facts b{display:block;font:500 clamp(20px,5vw,26px)/1.1 var(--serif);color:var(--espresso)}
+.about .facts span{display:block;margin-top:6px;font:500 9.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.about p{font-size:15px;line-height:1.65;color:#3B3129}
+.about p+p{margin-top:12px}
+.about a.more{color:var(--espresso);font-weight:600;border-bottom:1px solid var(--gold);padding-bottom:2px;transition:color .2s}
+.about a.more:hover{color:var(--gold)}
+
+/* footer */
+footer{padding:26px 20px 28px;text-align:center;font-size:11px;line-height:1.6;color:var(--muted);max-width:720px;margin:0 auto;border-top:1px solid var(--line)}
+.foot__nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:2px 10px;margin-bottom:12px;font:500 10.5px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--espresso)}
+.foot__nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;color:var(--espresso);transition:color .2s}
+.foot__nav a:hover{color:var(--gold)}
+.foot__nav span{color:var(--gold)}
+.foot__social{display:flex;justify-content:center;gap:12px;margin:0 0 16px;flex-wrap:wrap}
+.foot__sc{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font:500 10.5px/1 var(--sans);letter-spacing:.1em;color:var(--espresso);text-decoration:none;background:var(--paper);transition:border-color .2s}
+.foot__sc:hover{border-color:var(--espresso)}
+.foot__sc--fb svg{color:#0866FF}.foot__sc--ig svg{color:#C13584}
+.foot__sc:active{opacity:.7}
+@media (min-width:641px){footer{padding-bottom:100px}}
+
+/* reveal — sections are always visible (no hidden state to wait for) */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* 5. 1:1 CHAT — espresso pill (desktop) / fixed bottom bar (mobile) with 4 messenger channels */
+.chat{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:var(--sans);pointer-events:none}
 .chat__fab,.chat__ic{pointer-events:auto}
-.chat__fab{position:relative;display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:22px 22px 2px 22px;background:#A6844A;color:#fff;box-shadow:0 10px 26px rgba(166,132,74,.34);font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .22s,box-shadow .22s,transform .22s}
-.chat__fab:hover{background:#8E6C33;box-shadow:0 12px 30px rgba(142,108,51,.4)}
+.chat__fab{position:relative;display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border-radius:999px;background:var(--espresso);color:var(--linen);border:1px solid var(--espresso);box-shadow:0 8px 22px rgba(43,33,26,.18);font:600 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .2s,color .2s,transform .15s}
+.chat__fab:hover{background:var(--espresso-2)}
 .chat__fab:active{transform:scale(.98)}
-.chat__fab:focus-visible{outline:2px solid #2B2622;outline-offset:3px}
-.chat__fab svg{width:18px;height:18px;flex:none}
-.chat__fab::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none}
-.chat__fab::before{content:"";position:absolute;right:1px;bottom:-7px;width:12px;height:7px;background:inherit;clip-path:polygon(0 0,100% 0,100% 100%);transition:background .22s;pointer-events:none;z-index:1}
-/* 2026-11-29c: livelier closed-state attention — 2.2s cycle, three-beat bounce with a 1->1.05 scale pulse and a crisp gold halo ring; everything stops while the popover is open */
-@keyframes chatBounce{0%,100%{translate:0 0;scale:1}12%{translate:0 -7px;scale:1.05}24%{translate:0 0;scale:1}34%{translate:0 -3.5px;scale:1.025}46%{translate:0 0;scale:1}60%{translate:0 -1.2px;scale:1.008}72%,100%{translate:0 0;scale:1}}
-@keyframes chatHalo{0%{box-shadow:0 0 0 0 rgba(166,132,74,.38)}12%{box-shadow:0 0 0 5px rgba(166,132,74,.2)}40%{box-shadow:0 0 0 11px rgba(166,132,74,.08)}65%,100%{box-shadow:0 0 0 16px rgba(166,132,74,0)}}
-@keyframes chatRing{0%{opacity:.9;scale:1}38%{opacity:.5;scale:1.12}72%{opacity:.16;scale:1.2}92%,100%{opacity:0;scale:1.24}}
-.chat:not(.on) .chat__fab{animation:chatBounce 2.2s cubic-bezier(.3,0,.25,1) infinite}
-.chat:not(.on) .chat__fab::after{animation:chatHalo 2.2s cubic-bezier(.2,.55,.3,1) infinite}
-.chat:not(.on) .chat__ring{animation:chatRing 2.2s cubic-bezier(.2,.55,.3,1) infinite}
-.chat:not(.on) .chat__fab:hover,.chat:not(.on) .chat__fab:focus-visible{animation-play-state:paused}
-.chat.on .chat__fab,.chat.on .chat__fab::after{animation:none;translate:0 0;scale:1}
-.chat.on .chat__ring{animation:none;opacity:0;scale:1}
-/* label only when closed; the close mark fades in over the same spot, so the pill never changes size */
-.chat__label{display:block;transition:opacity .16s ease}
-.chat__ring{position:absolute;inset:0;border-radius:inherit;border:1.5px solid rgba(166,132,74,.7);opacity:0;pointer-events:none}
-.chat__x{position:absolute;left:50%;top:50%;translate:-50% -50%;opacity:0;pointer-events:none;transition:opacity .16s ease}
+.chat__fab:focus-visible{outline:2px solid var(--espresso);outline-offset:3px}
+.chat__ring,.chat__fab::before,.chat__fab::after{display:none!important;animation:none!important}
+.chat__label{display:inline-flex!important;align-items:center;gap:7px;white-space:nowrap;transition:opacity .16s ease}
+.chat__label::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--linen);flex:none}
+.chat__x{position:absolute;left:50%;top:50%;translate:-50% -50%;width:16px;height:16px;opacity:0;pointer-events:none;transition:opacity .16s ease}
 .chat.on .chat__fab .chat__label{opacity:0}
 .chat.on .chat__fab .chat__x{opacity:1}
 .chat__stack{display:flex;flex-direction:column;align-items:flex-end;gap:11px;pointer-events:none;visibility:hidden;opacity:0;transform:translateY(10px);transition:opacity .22s ease,transform .26s cubic-bezier(.22,.61,.36,1),visibility .26s}
 .chat.on .chat__stack{visibility:visible;opacity:1;transform:none}
-.chat__ic{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;flex:none;color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(43,38,34,.22),0 1px 3px rgba(43,38,34,.14);opacity:0;transform:translateY(8px) scale(.9);transition:opacity .2s ease,transform .24s cubic-bezier(.22,.61,.36,1),box-shadow .2s}
+.chat__ic{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;flex:none;color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(43,33,26,.2),0 1px 3px rgba(43,33,26,.12);opacity:0;transform:translateY(8px) scale(.9);transition:opacity .2s ease,transform .24s cubic-bezier(.22,.61,.36,1),box-shadow .2s}
 .chat.on .chat__ic{opacity:1;transform:none}
 .chat.on .chat__ic:nth-child(1){transition-delay:.12s}
 .chat.on .chat__ic:nth-child(2){transition-delay:.08s}
 .chat.on .chat__ic:nth-child(3){transition-delay:.04s}
 .chat.on .chat__ic:nth-child(4){transition-delay:0s}
-.chat__ic:hover{box-shadow:0 9px 22px rgba(43,38,34,.26),0 2px 4px rgba(43,38,34,.16);transform:translateY(-1px) scale(1.05)}
+.chat__ic:hover{box-shadow:0 9px 22px rgba(43,33,26,.24),0 2px 4px rgba(43,33,26,.14);transform:translateY(-1px) scale(1.05)}
 .chat__ic:active{transform:scale(.96)}
-.chat__ic:focus-visible{outline:2px solid #2B2622;outline-offset:3px}
+.chat__ic:focus-visible{outline:2px solid var(--espresso);outline-offset:3px}
 .chat__ic svg{width:26px;height:26px;display:block}
 .chat__ic--wa{background:#67D073;overflow:hidden}
 .chat__ic--wa img,.chat__ic--zl img,.chat__ic--ln img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
@@ -220,202 +245,53 @@ footer{padding:22px 22px calc(env(safe-area-inset-bottom,0px) + 30px);text-align
 .chat__ic--ms{background:#fff}
 .chat__ic--ms svg{width:30px;height:30px}
 .chat__ic--zl{background:#0068FF;overflow:hidden}
-@media (max-width:380px){.chat{right:14px;bottom:14px}.chat__fab{height:44px;padding:0 19px;font-size:10px;border-radius:20px 20px 2px 20px}.chat__ic{width:46px;height:46px}}
-@media (prefers-reduced-motion:reduce){.chat,.chat *{transition:none!important}.chat__fab,.chat__fab::after,.chat__ring{animation:none!important}.chat__ring{opacity:0}}
-@media (max-width:520px){.nav .nav__home{display:none}}/* 2026-11-30: below 340px the brand subtitle would clip against the wider nav (Journal), so drop it */
-@media (max-width:340px){.logo small{display:none}}</style>
-<script>document.documentElement.classList.add('js')</script>
-<style>
-/* ---- 2026-11-29: 5-language switcher inside the burgundy bar ---- */
-.lang{position:relative;z-index:70;margin-left:2px;border-left:1px solid rgba(255,255,255,.55);padding-left:14px}
-.lang__btn{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border:1px solid rgba(255,255,255,.5);border-radius:15px;background:rgba(255,255,255,.12);color:#fff;font:600 11px/1 var(--sans);letter-spacing:.08em}
-.lang__btn .gl{font-size:12px;line-height:1;letter-spacing:0}
-.lang__btn .cv{font-size:9px;line-height:1;opacity:.75;margin-left:1px}
-.lang__menu{position:absolute;right:0;top:calc(100% + 9px);width:196px;padding:5px;background:#fff;border:1px solid var(--line);box-shadow:0 16px 38px rgba(29,32,34,.22);display:none}
-.lang.open .lang__menu{display:block}
-.lang__menu button{display:flex;align-items:center;gap:10px;width:100%;padding:9px;font:400 13px/1.2 var(--sans);color:#2A2D2F;text-align:left;letter-spacing:normal;text-transform:none}
-.lang__menu button:hover{background:#F7F3EA}
-.lang__menu button b{min-width:36px;font:700 10px/1 var(--sans);letter-spacing:.06em;color:#9A927F}
-.lang__menu button[aria-current="true"]{background:#F6F1E7}
-.lang__menu button[aria-current="true"] b{color:var(--wine)}
-.nav .lang span{padding:0;border-left:0}
-.nav .lang .lang__menu span{padding:0;border-left:0}
-@media (max-width:420px){
-  .bar__in{gap:9px;padding:0 13px}
-  .bar__in .nav>a{white-space:nowrap;font-size:13.5px;padding:6px 6px}
-  .logo{min-width:0;overflow:hidden}
-  .logo small{font-size:8.2px;letter-spacing:.03em}
-  .lang{padding-left:9px;margin-left:0}
-  .lang__btn{height:26px;padding:0 8px;font-size:10px}
-  .lang__menu{width:186px}
-}
-/* CJK heading fallbacks (no extra webfont request) */
-html[data-lang="zh-tw"]{--sans:'Inter','PingFang TC','Microsoft JhengHei',system-ui,sans-serif}
-html[data-lang="zh-cn"]{--sans:'Inter','PingFang SC','Microsoft YaHei',system-ui,sans-serif}
-html[data-lang="ja"]{--sans:'Inter','Hiragino Sans','Yu Gothic','Noto Sans JP',system-ui,sans-serif}
-html[data-lang="ja"] .band .d,html[data-lang^="zh"] .band .d,
-html[data-lang="ja"] .about .facts span,html[data-lang^="zh"] .about .facts span,
-html[data-lang="ja"] .visit dd,html[data-lang^="zh"] .visit dd{word-break:keep-all;overflow-wrap:break-word}
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Physician","@id":"https://kdoctorvietnam.com/#physician","name":"Dr. Shin Kyoung Mi","alternateName":["닥터신","신경미","Shin Kyoung Mi"],"url":"https://kdoctorvietnam.com/","image":"https://kdoctorvietnam.com/og/snow-white-booster.jpg","jobTitle":"Aesthetic physician","description":"Korean aesthetic physician with 23 years in aesthetic medicine, practising in Ho Chi Minh City since 2014. Holder of Vietnam Ministry of Health practice certificate 0020382/BYT-CCHN and Korean physician licence No. 63896.","medicalSpecialty":["Dermatology"],"worksFor":[{"@id":"https://kdoctorvietnam.com/#clinic-saigon"},{"@id":"https://kdoctorvietnam.com/#clinic-hanoi"}],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"license","name":"Vietnam Ministry of Health practice certificate (CCHN)","identifier":"0020382/BYT-CCHN","recognizedBy":{"@type":"Organization","name":"Bộ Y tế Việt Nam (Vietnam Ministry of Health)"}},{"@type":"EducationalOccupationalCredential","credentialCategory":"license","name":"Korean physician licence (MOHW)","identifier":"63896","recognizedBy":{"@type":"Organization","name":"Ministry of Health and Welfare, Republic of Korea"}}],"knowsAbout":["Dermal filler","Radiesse calcium hydroxylapatite collagen biostimulation","Filler revision with hyaluronidase","Tear trough and under-eye treatment","Facial anatomy and aesthetic face design"],"areaServed":["Ho Chi Minh City","Hanoi","Vietnam"]},{"@type":"MedicalClinic","@id":"https://kdoctorvietnam.com/#clinic-saigon","name":"Liosa Beauty Medi","url":"https://kdoctorvietnam.com/saigon/","image":"https://kdoctorvietnam.com/og/snow-white-booster.jpg","description":"Private aesthetic clinic in District 1, Ho Chi Minh City, where Dr. Shin Kyoung Mi consults in person.","address":{"@type":"PostalAddress","streetAddress":"9 Phùng Khắc Khoan, Đa Kao","addressLocality":"Quận 1, Ho Chi Minh City","addressCountry":"VN"},"telephone":"+84 96 579 6621","medicalSpecialty":["Dermatology"],"availableService":[{"@type":"MedicalTherapy","name":"Dermal filler"},{"@type":"MedicalTherapy","name":"Radiesse CaHA collagen booster (Snow White Booster)"},{"@type":"MedicalTherapy","name":"Filler revision and hyaluronidase dissolution"},{"@type":"MedicalTherapy","name":"Tear trough and under-eye treatment"}],"sameAs":["https://www.facebook.com/KdoctorVietnam","https://www.instagram.com/dr.shin_kr_vn/","https://m.me/61593982644731","https://zalo.me/0983158188","https://wa.me/84965796621","https://line.me/ti/p/PS-B7qxFwS"],"areaServed":"Ho Chi Minh City"},{"@type":"MedicalClinic","@id":"https://kdoctorvietnam.com/#clinic-hanoi","name":"Thanh Hang Beauty Medi","url":"https://www.beautymedi.vn/","address":{"@type":"PostalAddress","streetAddress":"36 Tuệ Tĩnh, Hai Bà Trưng","addressLocality":"Hà Nội","addressCountry":"VN"},"areaServed":"Hanoi"},{"@type":"FAQPage","@id":"https://kdoctorvietnam.com/saigon/#faq","url":"https://kdoctorvietnam.com/saigon/","mainEntity":[{"@type":"Question","name":"Are all products genuine and opened in front of me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every filler, botulinum toxin and skin booster (including Radiesse) is genuine and arrives sealed. Dr. Shin checks the box, expiry date and QR verification seal together with you before opening it on the spot."}},{"@type":"Question","name":"Can I consult directly in English or Korean?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dr. Shin holds every consultation herself, 1:1, in Korean or English. The clinic team speaks Vietnamese and English."}},{"@type":"Question","name":"What are Dr. Shin's medical credentials?","acceptedAnswer":{"@type":"Answer","text":"Dr. Shin Kyoung Mi holds a Korean physician licence (No. 63896) and a Vietnam Ministry of Health licence to practise dermatology (0020382/BYT-CCHN). She has 23 years in aesthetic medicine and has been practising in Vietnam since 2014."}},{"@type":"Question","name":"Do you recommend a lot of volume or push extra treatments?","acceptedAnswer":{"@type":"Answer","text":"No. As a Face Designer, Dr. Shin focuses on natural facial harmony rather than high-volume templates. If a procedure is not needed yet, she honestly advises you to wait."}},{"@type":"Question","name":"How are prices and bookings handled?","acceptedAnswer":{"@type":"Answer","text":"Treatment plans and transparent pricing are explained clearly before any procedure, never forced. Consultations are 1:1 by appointment via kdoctorvietnam.com or WhatsApp (+84 965 796 621)."}},{"@type":"Question","name":"Where is the clinic located and what are the hours?","acceptedAnswer":{"@type":"Answer","text":"9 Phùng Khắc Khoan, District 1, Ho Chi Minh City (at Liosa Beauty Medi). Consultations are by appointment, including Sundays. Message us on WhatsApp (+84 965 796 621) for available times."}}]}]}</script>
-<style>.foot__social{display:flex;justify-content:center;gap:12px;margin:0 0 16px;flex-wrap:wrap}.foot__sc{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;font:500 11px/1 var(--sans);letter-spacing:.08em;color:var(--ink);text-decoration:none;background:transparent}.foot__sc--fb svg{color:#0866FF}.foot__sc--ig svg{color:#C13584}.foot__sc:active{opacity:.7}</style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18595509436"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-18595509436');
-</script>
-
-<!-- Google Ads conversion events (added 2026-12-08; the 1:1 chat pill included 2026-12-10) -->
-<script>
-(function(){
-  window.__gads=function(label){ try{ if(typeof gtag==='function'){ gtag('event','conversion',{'send_to':label}); } }catch(e){} };
-  var CTA='AW-18595509436/l9iTCOWJg8gdELzpg6NF';
-  var re=/^https?:\/\/(wa\.me|zalo\.me|m\.me|line\.me)\//;
-  document.addEventListener('click',function(e){
-    var t=e.target; if(t&&t.nodeType!==1)t=t.parentElement; if(!t||!t.closest)return;
-    if(t.closest('.chat__fab')){ window.__gads(CTA); return; } /* the 1:1 chat pill opens the four channels */
-    var a=t.closest('a[href]'); if(!a)return;
-    var h=a.getAttribute('href')||'';
-    if(a.classList.contains('chat__ic')||re.test(h)||/^tel:/.test(h)){ window.__gads(CTA); }
-  },true);
-})();
-</script>
-<style id="saigonFixes">
-/* 2026-12-30 editorial bug fixes for /saigon/ */
-.js .rv{opacity:1!important;transform:none!important}
-.hero{height:clamp(320px,54vw,520px);background:#EFEAE0}
-.hero__img{transform:none!important;object-position:50% 42%!important}
-.frost{
-  top:50%!important;bottom:auto!important;transform:translate(-50%,-50%)!important;
-  width:min(88%,560px);padding:clamp(20px,3.2vw,30px) clamp(18px,3.8vw,36px)!important;
-  background:rgba(251,248,243,.90)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
-  border:1px solid rgba(232,225,212,.95);
-}
-.frost h1{font:500 clamp(28px,6.8vw,44px)/1.1 var(--serif)!important;letter-spacing:-.01em!important;color:#1D2022!important}
-.frost p{font:400 clamp(13.5px,3.4vw,16px)/1.5 var(--sans)!important;color:#46423B!important;margin-top:10px!important}
-.hero__cta{
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  margin-top:18px;height:42px;padding:0 22px;
-  background:var(--wine);color:#FBF8F3;border:1px solid var(--wine);
-  font:500 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;
-  transition:background .2s;
-}
-.hero__cta:hover{background:var(--wine-d)}
-.hero__cta svg{width:14px;height:14px;flex:none}
-@media (max-width:699px){
-  .hero{height:300px}
-  .hero__img{object-position:50% 35%!important}
-  .frost{padding:18px 16px!important}
-  .frost h1{font-size:25px!important}
-  .frost p{font-size:12.5px!important;margin-top:7px!important}
-  .hero__cta{height:36px;padding:0 16px;font-size:10px;margin-top:12px}
-  .band{padding:24px 0 22px!important}
-  
-}
-
-/* Compact, calm 1:1 Chat pill (no bounce, never crowds award card on 390px mobile) */
-.chat{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
-.chat .chat__fab{
-  height:40px!important;padding:0 16px!important;border-radius:999px!important;
-  background:#FBF8F3!important;color:#1D2022!important;border:1px solid #B08D54!important;
-  box-shadow:0 6px 18px rgba(29,32,34,.12)!important;animation:none!important;
-  font:600 10.5px/1 var(--sans)!important;letter-spacing:.14em!important;
-}
-.chat .chat__fab:hover{background:var(--wine)!important;border-color:var(--wine)!important;color:#FBF8F3!important}
-.chat.on .chat__fab{background:#1D2022!important;border-color:#1D2022!important;color:#FBF8F3!important}
-.chat .chat__fab::before,.chat .chat__fab::after,.chat .chat__ring{display:none!important;animation:none!important}
-.chat__label{display:inline-flex!important;align-items:center;gap:7px;white-space:nowrap}
-.chat__label::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--wine);flex:none}
-.chat .chat__fab:hover .chat__label::before{background:#E2C995}
 @media (max-width:640px){
-  body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
-  .chat{
-    left:0!important;right:0!important;bottom:0!important;
-    padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px))!important;
-    background:rgba(251,248,243,.96)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
-    border-top:1px solid #E8E1D4!important;
-    align-items:center!important;gap:0!important;pointer-events:auto!important;
-  }
-  .chat__stack{
-    position:absolute!important;bottom:calc(100% + 10px)!important;right:16px!important;
-    align-items:flex-end!important;
-  }
-  .chat .chat__fab{
-    width:100%!important;max-width:358px!important;height:40px!important;
-    border-radius:4px!important;box-shadow:none!important;
-    justify-content:center!important;
-  }
-  footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 28px)!important}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+  .chat{left:0!important;right:0!important;bottom:0!important;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))!important;background:rgba(250,247,242,.96)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line)!important;align-items:center!important;gap:0!important;pointer-events:auto!important}
+  .chat__stack{position:absolute!important;bottom:calc(100% + 10px)!important;right:16px!important;align-items:flex-end!important}
+  .chat .chat__fab{width:100%!important;max-width:528px!important;height:46px!important;border-radius:6px!important;box-shadow:none!important;justify-content:center!important}
+  .wrap{padding:0 16px}
+  .cal{padding:12px 6px 8px}
+  .grid{gap:2px}
+  footer{padding-bottom:28px}
 }
-
-/* Visit card phone/hours & footer navigation */
-.visit__tel{color:var(--ink);border-bottom:1px solid var(--gold-d);transition:color .2s}
-.visit__tel:hover{color:var(--wine)}
-@media (max-width:520px){
-  .visit dl{grid-template-columns:1fr!important}
-  .visit dl>div+div{border-left:0!important;border-top:1px solid var(--line)!important}
+@media (max-width:380px){
+  .wrap{padding:0 12px}
+  .cal{padding:12px 4px 8px}
+  .grid{gap:1px}
 }
-.foot__nav{
-  display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px 12px;
-  margin-bottom:14px;font:500 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);
-}
-.foot__nav a{color:var(--ink);border-bottom:1px solid transparent;padding-bottom:2px;transition:color .2s,border-color .2s}
-.foot__nav a:hover{color:var(--wine);border-color:var(--gold-d)}
-.foot__nav span{color:var(--gold-d)}
-footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 84px)!important}
-
-/* Accessible FAQ button */
-.faq__q{
-  width:100%;display:flex;gap:14px;align-items:baseline;justify-content:space-between;
-  padding:17px 0;text-align:left;font:400 17px/1.35 var(--serif);color:var(--ink);cursor:pointer;
-}
-.faq__q:hover{color:var(--wine)}
-.faq__q:focus-visible{outline:2px solid var(--gold-d);outline-offset:2px}
-.faq__q span{flex:1;min-width:0;overflow-wrap:break-word}
-.faq__q[aria-expanded="true"] .faq__pm:after{opacity:0;transform:translate(-50%,-50%) scaleY(0)}
-.faq__a[hidden]{display:none}
-.faq__a p{padding:0 24px 20px 0;color:var(--muted);font-size:14.5px;line-height:1.66}
 </style>
 </head>
 <body id="top">
 
-<header class="bar">
-  <div class="bar__in">
-    <a class="logo" href="https://kdoctorvietnam.com/" data-langlink="https://kdoctorvietnam.com/" aria-label="Dr. Shin home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c.7 7.6 2.1 10 14 14-11.9 4-13.3 6.4-14 14-.7-7.6-2.1-10-14-14 11.9-4 13.3-6.4 14-14z" fill="#E2B04A"/></svg>
-      <span><b>Dr. Shin</b><small data-i18n="logo.sub">Korean Aesthetic Doctor</small></span>
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="https://kdoctorvietnam.com/" data-langlink="https://kdoctorvietnam.com/" aria-label="Dr. Shin — Home">
+      <span class="brand__arrow" aria-hidden="true">←</span>
+      <span class="brand__name">Dr. Shin</span>
+      <svg class="brand__star" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 4c.6 6.4 1.8 8.4 12 12-10.2 3.6-11.4 5.6-12 12-.6-6.4-1.8-8.4-12-12 10.2-3.6 11.4-5.6 12-12z"/></svg>
     </a>
-    <nav class="nav"><a class="nav__home" href="https://kdoctorvietnam.com/" data-langlink="https://kdoctorvietnam.com/" data-i18n="nav.home">Home</a><a class="nav__journal" href="https://kdoctorvietnam.com/journal/" data-langlink="https://kdoctorvietnam.com/journal/" data-i18n="nav.journal">Journal</a><div class="lang" id="lang"><button class="lang__btn" type="button" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language"><span class="gl" aria-hidden="true">🌐</span><span class="code" id="langCode">EN</span><span class="cv" aria-hidden="true">▾</span></button><div class="lang__menu" id="langMenu" role="listbox" aria-label="Language"><button type="button" role="option" data-set="en"><b>EN</b><span>English</span></button><button type="button" role="option" data-set="vi"><b>VI</b><span>Tiếng Việt</span></button><button type="button" role="option" data-set="zh-tw"><b>繁中</b><span>繁體中文</span></button><button type="button" role="option" data-set="zh-cn"><b>簡中</b><span>简体中文</span></button><button type="button" role="option" data-set="ja"><b>日本語</b><span>日本語</span></button></div></div></nav>
+    <nav class="tnav" aria-label="Site">
+      <a class="tnav__link" href="https://kdoctorvietnam.com/journal/" data-langlink="https://kdoctorvietnam.com/journal/" data-i18n="nav.journal">Journal</a>
+      <div class="lang" id="lang"><button class="lang__btn" type="button" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language"><span class="gl" aria-hidden="true">🌐</span><span class="code" id="langCode">EN</span><span class="cv" aria-hidden="true">▾</span></button><div class="lang__menu" id="langMenu" role="listbox" aria-label="Language"><button type="button" role="option" data-set="en"><b>EN</b><span>English</span></button><button type="button" role="option" data-set="vi"><b>VI</b><span>Tiếng Việt</span></button><button type="button" role="option" data-set="zh-tw"><b>繁中</b><span>繁體中文</span></button><button type="button" role="option" data-set="zh-cn"><b>簡中</b><span>简体中文</span></button><button type="button" role="option" data-set="ja"><b>日本語</b><span>日本語</span></button></div></div>
+    </nav>
   </div>
 </header>
 
-<!-- strip (SGN–D1) removed per Dr. Shin 2026-12-06 -->
-<section class="hero" aria-label="Beyond K-Beauty — Liosa Beauty Medi, District 1, Saigon">
-  <img class="hero__img" src="/img/saigon-clinic-hero.jpg" width="1129" height="604" alt="Liosa Beauty Medi clinic exterior at 9 Phùng Khắc Khoan, District 1, Ho Chi Minh City" fetchpriority="high" decoding="async">
-  <div class="frost">
-    <h1 data-i18n="hero.h1">Beyond K-Beauty</h1>
-    <p data-i18n="hero.p">1:1 Face Design with Dr. Shin · District 1, Saigon</p>
-    <a class="hero__cta" href="#book"><span data-i18n="hero.tab">Book Appointment</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a>
-  </div>
-</section>
-
 <main>
 <div class="band" id="book">
-  <p class="k" data-i18n="band.k">Private 1:1 Consultation</p>
-  <p class="d" id="dateLine"></p>
-  <p class="h" data-i18n="band.h">By appointment only. Pick a day, and tell us where to reply.</p>
-  <p class="h pv-vis awl" id="pv-visia"><span data-l="en">VISIA 3D skin analysis before your consultation.</span><span data-l="vi" lang="vi">Phân tích da bằng VISIA 3D trước buổi tư vấn.</span><span data-l="zh-tw">諮詢前先以 VISIA 3D 進行肌膚分析。</span><span data-l="zh-cn">咨询前先以 VISIA 3D 进行皮肤分析。</span><span data-l="ja">カウンセリング前に VISIA 3D で肌を分析します。</span></p>
+  <div class="wrap">
+    <h1 class="band__t" data-i18n="band.k">Private 1:1 Consultation</h1>
+    <p class="band__v awl" id="pv-visia"><span data-l="en">VISIA 3D skin analysis before your consultation.</span><span data-l="vi" lang="vi">Phân tích da bằng VISIA 3D trước buổi tư vấn.</span><span data-l="zh-tw">諮詢前先以 VISIA 3D 進行肌膚分析。</span><span data-l="zh-cn">咨询前先以 VISIA 3D 进行皮肤分析。</span><span data-l="ja">カウンセリング前に VISIA 3D で肌を分析します。</span></p>
+  </div>
 </div>
 
-<style>.awl>[data-l]{display:none}html[data-lang="en"] .awl>[data-l="en"],html[data-lang="vi"] .awl>[data-l="vi"],html[data-lang="zh-tw"] .awl>[data-l="zh-tw"],html[data-lang="zh-cn"] .awl>[data-l="zh-cn"],html[data-lang="ja"] .awl>[data-l="ja"]{display:inline}.awd-eb{margin-top:30px}.awd-facts{margin-top:14px}</style><style>/* preview 2026-12-06 */.band .h.pv-vis{margin-top:6px;color:var(--wine);font-weight:500}</style><section class="book">
+<section class="book">
   <div class="wrap">
+    <p class="formnote" data-i18n="band.h">By appointment only. Pick a day, and tell us where to reply.</p>
     <form id="bookForm" novalidate>
       <div>
-        <span class="lbl" data-i18n="form.l1">1 · Preferred date</span>
+        <div class="fr"><span class="lbl" data-i18n="form.l1">1 · Preferred date</span><span class="pick" id="dateLine" aria-live="polite"></span></div>
         <div class="cal">
           <div class="cal__nav"><button type="button" id="prev" aria-label="Previous month" data-i18n-aria="aria.prev">‹</button><strong id="mLabel"></strong><button type="button" id="next" aria-label="Next month" data-i18n-aria="aria.next">›</button></div>
           <div class="grid" id="grid"></div>
@@ -506,7 +382,7 @@ footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 84px)!important}
 
 <footer><div class="foot__nav"><a href="https://kdoctorvietnam.com/" data-langlink="https://kdoctorvietnam.com/" data-i18n="nav.home">Home</a><span aria-hidden="true">·</span><a href="https://kdoctorvietnam.com/journal/" data-langlink="https://kdoctorvietnam.com/journal/" data-i18n="nav.journal">Journal</a><span aria-hidden="true">·</span><a href="tel:+84965796621">+84 965 796 621</a><span aria-hidden="true">·</span><a href="mailto:Aryul7325@gmail.com" style="text-transform:none;letter-spacing:.02em">Aryul7325@gmail.com</a></div><div class="foot__social"><a class="foot__sc foot__sc--fb" href="https://www.facebook.com/KdoctorVietnam" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" width="15" height="15"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.5V21h3z"/></svg><span>Facebook</span></a><a class="foot__sc foot__sc--ig" href="https://www.instagram.com/dr.shin_kr_vn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" width="15" height="15"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>Instagram</span></a></div><span data-i18n="foot.disc">Provided for reference only; it does not replace an in-person examination with a licensed physician. Results vary with individual anatomy and skin condition.</span><br><span data-i18n="foot.copy">© 2026 Dr. Shin · Korean Aesthetic Doctor</span></footer>
 
-<!-- 1:1 chat: gold pill closed; tapping it floats the 4 round messenger icons above it (no card) -->
+<!-- 1:1 chat: espresso pill closed; tapping it floats the 4 round messenger icons above it (no card) -->
 <div class="chat" id="chat">
   <div class="chat__stack" id="chatPanel" role="group" aria-label="Contact Dr. Shin directly" data-i18n-aria="chat.panel">
     <a class="chat__ic chat__ic--ms" href="https://m.me/61593982644731" target="_blank" rel="noopener noreferrer" aria-label="Messenger"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="msg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2FA8FF"/><stop offset="1" stop-color="#0866FF"/></linearGradient></defs><g fill="url(#msg)" fill-rule="evenodd"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.43 3.14 7.17.16.15.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.98-.87c.17-.08.36-.09.53-.04.91.25 1.88.38 2.91.38 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm6 7.46-2.94 4.66a1.5 1.5 0 0 1-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.94-4.66a1.5 1.5 0 0 1 2.17-.4l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63z"/></g></svg></a>
@@ -520,7 +396,6 @@ footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 84px)!important}
     <svg class="chat__x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
   </button>
 </div>
-
 
 <script>
 window.I18N = {"en":{"about.journal":"Read the Dr. Shin Journal →","meta.title":"Beyond K-Beauty · Book 1:1 Consultation | Dr. Shin, HCMC","meta.desc":"Book a 1:1 Face Design consultation with Korean doctor Dr. Shin at Liosa Beauty Medi, District 1, Ho Chi Minh City. Licensed in Korea and Vietnam.","nav.home":"Home","logo.sub":"Korean Aesthetic Doctor","strip.saigon":"Saigon","strip.district":"District 1","strip.clinicT":"Clinic","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"Consultation","strip.consultD":"Private 1:1","strip.book":"Book","hero.tab":"Book Appointment","hero.h1":"Beyond K-Beauty","hero.p":"1:1 Face Design with Dr. Shin · District 1, Saigon","band.k":"Private 1:1 Consultation","band.h":"By appointment only. Pick a day, and tell us where to reply.","form.l1":"1 · Preferred date","form.l2":"2 · Preferred time","form.l3":"3 · Reply via","form.l4":"4 · Your contact","form.name":"Name","form.ph_contact":"Choose a messenger first","form.ph_name":"Your name","form.submit":"Request Appointment","done.lbl":"Request received","done.h3":"Thank you.","done.p":"We will check Dr. Shin’s availability and reply via your chosen messenger.","visit.head":"Visit · Saigon","visit.clinicT":"Clinic","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"Area","visit.areaD":"Đa Kao, District 1","visit.addrT":"Address","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, District 1, Ho Chi Minh City","visit.maps":"Open in Google Maps","about.head":"About Dr. Shin","about.f1b":"Since 2014","about.f1s":"in Vietnam","about.f2s":"Vietnam licence","about.f3s":"Korea licence","about.p1":"A Korean doctor practicing in Vietnam. Collagen biostimulation, placed at the precise depth: it doesn’t fill, it refines.","about.more":"More about Dr. Shin and the treatment →","foot.disc":"Provided for reference only; it does not replace an in-person examination with a licensed physician. Results vary with individual anatomy and skin condition.","foot.copy":"© 2026 Dr. Shin · Korean Aesthetic Doctor","chat.label":"1:1 Chat","chat.fab":"1:1 chat — Messenger, Zalo, WhatsApp, LINE","chat.panel":"Contact Dr. Shin directly","aria.prev":"Previous month","aria.next":"Next month","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"dow":["Mo","Tu","We","Th","Fr","Sa","Su"],"mf":"{m} {y}","locale":"en-GB","chooseDate":"Choose your date below","block.tag1":"Korea Derma","block.tag2":"Hanoi","block.tag3":"AMWC Japan","block.l1":"10–14 Dec · Korea Derma (Seoul) — not open for booking","block.l2":"17–20 Dec · Hanoi clinic — not open for booking","e_block":"Dr. Shin is away on those dates. Please choose another day.","via":"via","hint":{"Zalo":["Your Zalo number or ID","tel"],"WhatsApp":["Your WhatsApp number (with country code)","tel"],"LINE":["Your LINE ID","text"],"Email":["Your email address","email"]},"e_date":"Please choose a date.","e_time":"Please choose a time.","e_mess":"Please choose how we should reply.","e_contact":"Please enter your contact or ID.","e_email":"Please enter a valid email address.","e_generic":"Sorry, something went wrong. Please try again.","sending":"Sending…","submit":"Request Appointment","nav.journal":"Journal","visit.phoneT":"Phone &amp; WhatsApp","visit.hoursT":"Hours (ICT)","visit.hoursD":"Mon–Sat 10:00–18:00 · Sun by appt"},"vi":{"about.journal":"Đọc tạp chí của bác sĩ Shin →","meta.title":"Beyond K-Beauty · Đặt lịch tư vấn 1:1 | Bác sĩ Shin, TP.HCM","meta.desc":"Đặt lịch tư vấn Thiết Kế Khuôn Mặt 1:1 cùng bác sĩ Hàn Quốc Shin Kyoung Mi tại Liosa Beauty Medi, Quận 1, TP.HCM. Chứng chỉ CCHN & MOHW.","nav.home":"Trang chủ","logo.sub":"Bác sĩ thẩm mỹ Hàn Quốc","strip.saigon":"Sài Gòn","strip.district":"Quận 1","strip.clinicT":"Phòng khám","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"Tư vấn","strip.consultD":"Riêng 1:1","strip.book":"Đặt lịch","hero.tab":"Đặt lịch hẹn","hero.h1":"Beyond K-Beauty","hero.p":"Thiết Kế Khuôn Mặt 1:1 cùng Bác sĩ Shin · Quận 1, Sài Gòn","band.k":"Tư vấn riêng 1:1","band.h":"Chỉ nhận lịch hẹn trước. Chọn ngày và cho chúng tôi biết kênh phản hồi.","form.l1":"1 · Ngày mong muốn","form.l2":"2 · Giờ mong muốn","form.l3":"3 · Kênh phản hồi","form.l4":"4 · Thông tin liên hệ","form.name":"Tên","form.ph_contact":"Chọn kênh liên lạc trước","form.ph_name":"Tên của bạn","form.submit":"Gửi yêu cầu đặt lịch","done.lbl":"Đã nhận yêu cầu","done.h3":"Cảm ơn bạn.","done.p":"Chúng tôi sẽ kiểm tra lịch của Dr. Shin và phản hồi qua kênh bạn đã chọn.","visit.head":"Địa chỉ · Sài Gòn","visit.clinicT":"Phòng khám","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"Khu vực","visit.areaD":"Đa Kao, Quận 1","visit.addrT":"Địa chỉ","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, Quận 1, TP. Hồ Chí Minh","visit.maps":"Mở trên Google Maps","about.head":"Về Dr. Shin","about.f1b":"Từ 2014","about.f1s":"tại Việt Nam","about.f2s":"Chứng chỉ Việt Nam","about.f3s":"Giấy phép Hàn Quốc","about.p1":"Bác sĩ Hàn Quốc hành nghề tại Việt Nam. Liệu pháp kích thích collagen tự thân, đặt đúng độ sâu: không làm đầy, chỉ tinh chỉnh.","about.more":"Tìm hiểu thêm về Dr. Shin và liệu trình →","foot.disc":"Thông tin chỉ mang tính tham khảo, không thay thế việc thăm khám trực tiếp với bác sĩ có giấy phép hành nghề. Kết quả có thể khác nhau tùy cơ địa và tình trạng da của từng người.","foot.copy":"© 2026 Dr. Shin · Bác sĩ Thẩm mỹ Hàn Quốc","chat.label":"Chat 1:1","chat.fab":"Chat 1:1 — Messenger, Zalo, WhatsApp, LINE","chat.panel":"Liên hệ trực tiếp với Dr. Shin","aria.prev":"Tháng trước","aria.next":"Tháng sau","months":["Tháng 1","Tháng 2","Tháng 3","Tháng 4","Tháng 5","Tháng 6","Tháng 7","Tháng 8","Tháng 9","Tháng 10","Tháng 11","Tháng 12"],"dow":["T2","T3","T4","T5","T6","T7","CN"],"mf":"{m} {y}","locale":"vi-VN","chooseDate":"Chọn ngày của bạn bên dưới","block.tag1":"Korea Derma","block.tag2":"Hanoi","block.tag3":"AMWC Japan","block.l1":"10–14/12 · Korea Derma (Seoul) — không nhận đặt lịch","block.l2":"17–20/12 · Phòng khám Hà Nội — không nhận đặt lịch","e_block":"Bác sĩ Shin vắng trong những ngày này. Vui lòng chọn ngày khác.","via":"qua","hint":{"Zalo":["Số Zalo hoặc ID của bạn","tel"],"WhatsApp":["Số WhatsApp (kèm mã quốc gia)","tel"],"LINE":["ID LINE của bạn","text"],"Email":["Địa chỉ email của bạn","email"]},"e_date":"Vui lòng chọn ngày.","e_time":"Vui lòng chọn giờ.","e_mess":"Vui lòng chọn kênh phản hồi.","e_contact":"Vui lòng nhập thông tin liên hệ hoặc ID.","e_email":"Vui lòng nhập địa chỉ email hợp lệ.","e_generic":"Xin lỗi, đã có lỗi xảy ra. Vui lòng thử lại.","sending":"Đang gửi…","submit":"Gửi yêu cầu đặt lịch","nav.journal":"Tạp chí","visit.phoneT":"Điện thoại &amp; WhatsApp","visit.hoursT":"Giờ làm việc","visit.hoursD":"Thứ 2 – Thứ 7 · 10:00–18:00 · CN theo hẹn"},"zh-tw":{"about.journal":"閱讀 Dr. Shin 專欄 →","meta.title":"Beyond K-Beauty · 預約 1:1 諮詢 | Dr. Shin 胡志明市第一郡","meta.desc":"預約韓國醫美醫師申京美院長於胡志明市第一郡 Liosa Beauty Medi 的 1:1 臉部設計私人諮詢。持有韓國與越南雙醫師執照。","nav.home":"首頁","logo.sub":"韓國醫美醫師","strip.saigon":"西貢","strip.district":"第一郡","strip.clinicT":"診所","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"諮詢","strip.consultD":"一對一","strip.book":"預約","hero.tab":"預約門診","hero.h1":"Beyond K-Beauty","hero.p":"1:1 臉部設計諮詢 · 胡志明市第一郡 Liosa Beauty Medi","band.k":"一對一私密諮詢","band.h":"僅接受預約。請選擇日期，並告訴我們回覆方式。","form.l1":"1 · 希望日期","form.l2":"2 · 希望時間","form.l3":"3 · 回覆方式","form.l4":"4 · 您的聯絡方式","form.name":"姓名","form.ph_contact":"請先選擇聯絡方式","form.ph_name":"您的姓名","form.submit":"送出預約申請","done.lbl":"已收到申請","done.h3":"謝謝您。","done.p":"我們會確認 Dr. Shin 的門診時間，並透過您選擇的聯絡方式回覆。","visit.head":"門診資訊 · 西貢","visit.clinicT":"診所","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"區域","visit.areaD":"Đa Kao, 第一郡","visit.addrT":"地址","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, 第一郡, 胡志明市","visit.maps":"在 Google 地圖開啟","about.head":"關於 Dr. Shin","about.f1b":"2014 年起","about.f1s":"越南執業","about.f2s":"越南執業證書","about.f3s":"韓國醫師執照","about.p1":"在越南執業的韓國醫師。自體膠原蛋白增生療程，精準植入正確層次：不是填充，而是精雕。","about.more":"了解更多 Dr. Shin 與療程 →","foot.disc":"本頁僅供參考，不能取代由合格醫師進行的面對面診察。效果因個人體質與膚況而異。","foot.copy":"© 2026 Dr. Shin · 韓國醫美醫師","chat.label":"1:1 諮詢","chat.fab":"1:1 諮詢 — Messenger、Zalo、WhatsApp、LINE","chat.panel":"直接聯絡 Dr. Shin","aria.prev":"上個月","aria.next":"下個月","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"dow":["一","二","三","四","五","六","日"],"mf":"{y}年{m}","locale":"zh-TW","chooseDate":"請在下方選擇日期","block.tag1":"Korea Derma","block.tag2":"河內","block.tag3":"AMWC Japan","block.l1":"12/10–14 · Korea Derma（首爾）— 暫停線上預約","block.l2":"12/17–20 · 河內診所 — 暫停線上預約","e_block":"該日期醫師不在，無法預約。請選擇其他日期。","via":"透過","hint":{"Zalo":["您的 Zalo 號碼或 ID","tel"],"WhatsApp":["您的 WhatsApp 號碼（含國碼）","tel"],"LINE":["您的 LINE ID","text"],"Email":["您的電子郵件地址","email"]},"e_date":"請選擇日期。","e_time":"請選擇時間。","e_mess":"請選擇回覆方式。","e_contact":"請輸入聯絡方式或 ID。","e_email":"請輸入有效的電子郵件地址。","e_generic":"抱歉，發生錯誤，請再試一次。","sending":"傳送中…","submit":"送出預約申請","nav.journal":"專欄","visit.phoneT":"電話 &amp; WhatsApp","visit.hoursT":"門診時間","visit.hoursD":"週一至週六 10:00–18:00 · 週日預約制"},"zh-cn":{"about.journal":"阅读 Dr. Shin 专栏 →","meta.title":"Beyond K-Beauty · 预约 1:1 咨询 | Dr. Shin 胡志明市第一郡","meta.desc":"预约韩国医美医师申京美院长于胡志明市第一郡 Liosa Beauty Medi 的 1:1 面部设计私人咨询。持有韩国与越南双医师执照。","nav.home":"首页","logo.sub":"韩国医美医师","strip.saigon":"西贡","strip.district":"第一郡","strip.clinicT":"诊所","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"咨询","strip.consultD":"一对一","strip.book":"预约","hero.tab":"预约门诊","hero.h1":"Beyond K-Beauty","hero.p":"1:1 面部设计咨询 · 胡志明市第一郡 Liosa Beauty Medi","band.k":"一对一私密咨询","band.h":"仅接受预约。请选择日期，并告诉我们回复方式。","form.l1":"1 · 希望日期","form.l2":"2 · 希望时间","form.l3":"3 · 回复方式","form.l4":"4 · 您的联系方式","form.name":"姓名","form.ph_contact":"请先选择联系方式","form.ph_name":"您的姓名","form.submit":"提交预约申请","done.lbl":"已收到申请","done.h3":"谢谢您。","done.p":"我们会确认 Dr. Shin 的门诊时间，并通过您选择的方式回复。","visit.head":"门诊信息 · 西贡","visit.clinicT":"诊所","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"区域","visit.areaD":"Đa Kao, 第一郡","visit.addrT":"地址","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, 第一郡, 胡志明市","visit.maps":"在 Google 地图打开","about.head":"关于 Dr. Shin","about.f1b":"2014 年起","about.f1s":"越南执业","about.f2s":"越南执业证书","about.f3s":"韩国医师执照","about.p1":"在越南执业的韩国医师。自体胶原蛋白增生疗程，精准植入正确层次：不是填充，而是精雕。","about.more":"了解更多 Dr. Shin 与疗程 →","foot.disc":"本页仅供参考，不能取代由合格医师进行的面对面诊察。效果因个人体质与肤况而异。","foot.copy":"© 2026 Dr. Shin · 韩国医美医师","chat.label":"1:1 咨询","chat.fab":"1:1 咨询 — Messenger、Zalo、WhatsApp、LINE","chat.panel":"直接联系 Dr. Shin","aria.prev":"上个月","aria.next":"下个月","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"dow":["一","二","三","四","五","六","日"],"mf":"{y}年{m}","locale":"zh-CN","chooseDate":"请在下方选择日期","block.tag1":"Korea Derma","block.tag2":"河内","block.tag3":"AMWC Japan","block.l1":"12/10–14 · Korea Derma（首尔）— 暂停线上预约","block.l2":"12/17–20 · 河内诊所 — 暂停线上预约","e_block":"该日期医师不在，无法预约。请选择其他日期。","via":"通过","hint":{"Zalo":["您的 Zalo 号码或 ID","tel"],"WhatsApp":["您的 WhatsApp 号码（含国际区号）","tel"],"LINE":["您的 LINE ID","text"],"Email":["您的电子邮箱地址","email"]},"e_date":"请选择日期。","e_time":"请选择时间。","e_mess":"请选择回复方式。","e_contact":"请输入联系方式或 ID。","e_email":"请输入有效的电子邮箱地址。","e_generic":"抱歉，发生错误，请再试一次。","sending":"发送中…","submit":"提交预约申请","nav.journal":"专栏","visit.phoneT":"电话 &amp; WhatsApp","visit.hoursT":"门诊时间","visit.hoursD":"周一至周六 10:00–18:00 · 周日预约制"},"ja":{"about.journal":"Dr. Shin コラムを読む →","meta.title":"Beyond K-Beauty · 1:1 診療予約 | Dr. Shin ホーチミン1区","meta.desc":"ホーチミン市1区 Liosa Beauty Medi にて韓国人医師 Dr. Shin による 1:1 フェイスデザイン診療をご予約いただけます。日韓越対応。","nav.home":"ホーム","logo.sub":"韓国美容皮膚科医","strip.saigon":"サイゴン","strip.district":"1区","strip.clinicT":"クリニック","strip.clinicD":"Liosa Beauty Medi","strip.consultT":"カウンセリング","strip.consultD":"1対1","strip.book":"予約","hero.tab":"診療予約","hero.h1":"Beyond K-Beauty","hero.p":"Dr. Shin 1:1 フェイスデザイン診療 · ホーチミン市1区","band.k":"1対1 プライベートカウンセリング","band.h":"完全予約制。ご希望の日とご連絡方法をお選びください。","form.l1":"1 · ご希望の日","form.l2":"2 · ご希望の時間","form.l3":"3 · ご連絡方法","form.l4":"4 · ご連絡先","form.name":"お名前","form.ph_contact":"先に連絡方法を選択してください","form.ph_name":"お名前","form.submit":"予約をリクエスト","done.lbl":"リクエストを受け付けました","done.h3":"ありがとうございます。","done.p":"Dr. Shin の診療枠を確認のうえ、ご指定の連絡方法でご返信します。","visit.head":"アクセス · サイゴン","visit.clinicT":"クリニック","visit.clinicD":"Liosa Beauty Medi","visit.areaT":"エリア","visit.areaD":"Đa Kao, 1区","visit.addrT":"住所","visit.addrD":"Số 9 Phùng Khắc Khoan, Đa Kao, 1区, ホーチミン市","visit.maps":"Google マップで開く","about.head":"Dr. Shin について","about.f1b":"2014年から","about.f1s":"ベトナムで","about.f2s":"ベトナム免許","about.f3s":"韓国免許","about.p1":"ベトナムで診療する韓国人医師。コラーゲン再生治療を最適な深さに正確に：埋めるのではなく、整える。","about.more":"Dr. Shin と施術について詳しく →","foot.disc":"本ページは参考情報であり、有資格医師による対面診察に代わるものではありません。効果には個人差があります。","foot.copy":"© 2026 Dr. Shin · 韓国美容皮膚科医","chat.label":"1:1 チャット","chat.fab":"1:1 チャット — Messenger、Zalo、WhatsApp、LINE","chat.panel":"Dr. Shin に直接連絡","aria.prev":"前の月","aria.next":"次の月","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"dow":["月","火","水","木","金","土","日"],"mf":"{y}年{m}","locale":"ja-JP","chooseDate":"下から日付をお選びください","block.tag1":"Korea Derma","block.tag2":"ハノイ","block.tag3":"AMWC Japan","block.l1":"12/10–14 · Korea Derma（ソウル）— オンライン予約不可","block.l2":"12/17–20 · ハノイ診療 — オンライン予約不可","e_block":"その日程は診療しておらず、予約できません。別の日をお選びください。","via":"希望","hint":{"Zalo":["Zalo の電話番号または ID","tel"],"WhatsApp":["WhatsApp の電話番号（国番号あり）","tel"],"LINE":["LINE の ID","text"],"Email":["メールアドレス","email"]},"e_date":"日付をお選びください。","e_time":"時間をお選びください。","e_mess":"ご返信方法をお選びください。","e_contact":"ご連絡先または ID をご入力ください。","e_email":"有効なメールアドレスをご入力ください。","e_generic":"申し訳ありません。もう一度お試しください。","sending":"送信中…","submit":"予約をリクエスト","nav.journal":"コラム","visit.phoneT":"電話・WhatsApp","visit.hoursT":"診療時間","visit.hoursD":"月〜土 10:00–18:00・日曜予約制"}};
