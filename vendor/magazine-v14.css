@@ -629,7 +629,7 @@ body.mag-on .mag__arrow:focus-visible {
     margin-top: 8px !important;
   }
 
-  /* P.4 Why Dr. Shin? — Philosophy (left) + Award & Ceremony Photo (right) */
+  /* P.4 Why Dr. Shin? — Philosophy (left) + 29.12 Photo & Award (right) */
   body.mag-on #page-why .philo .wrap {
     display: grid;
     grid-template-columns: 1.05fr 0.95fr;
@@ -643,24 +643,34 @@ body.mag-on .mag__arrow:focus-visible {
   }
   body.mag-on #page-why .philo__p {
     grid-column: 1;
+    grid-row: 4;
     margin-top: 0;
   }
   body.mag-on #page-why .philo__v {
     grid-column: 1;
+    grid-row: 5;
   }
   body.mag-on #page-why .philo__q {
     grid-column: 1;
+    grid-row: 6;
     margin-top: 20px !important;
   }
-  body.mag-on #page-why .awbox--inwhy {
+  body.mag-on #page-why .edph {
     grid-column: 2;
     grid-row: 4 / span 3;
+    margin: 0 !important;
+  }
+  body.mag-on #page-why .awbox--inwhy {
+    grid-column: 1 / -1;
+    grid-row: 7;
     padding: 0 !important;
-    margin-top: 0 !important;
+    margin-top: 28px !important;
   }
   body.mag-on #page-why .awbox__pair {
     grid-template-columns: 1fr 1fr !important;
-    gap: 14px !important;
+    gap: 18px !important;
+    max-width: 640px;
+    margin: 0 auto;
     align-items: stretch;
   }
   body.mag-on #page-why .awbox__card {
@@ -684,6 +694,28 @@ body.mag-on .mag__arrow:focus-visible {
   body.mag-on #page-why .awbox__ph img {
     height: 100%;
     object-fit: cover;
+  }
+
+  /* 29.12 Editorial Consultation Photos (.edph) polish across P.2, P.4, P.5 */
+  body.mag-on .edph__frame {
+    border-radius: 2px !important;
+    background: var(--linen) !important;
+  }
+  body.mag-on .edph__frame:after {
+    border-radius: 1px !important;
+    border-color: rgba(176, 141, 84, 0.5) !important;
+  }
+  body.mag-on .edph__cap {
+    font-family: var(--sans) !important;
+    color: var(--gold) !important;
+  }
+  body.mag-on #page-what .edph--wide {
+    max-width: 620px;
+    margin: 24px auto 0 !important;
+  }
+  body.mag-on #page-who .edph--portrait {
+    max-width: 380px !important;
+    margin: 26px auto 0 !important;
   }
 
   /* P.6 Where — tighter vertical rhythm so clinics + visit fit cleanly */
