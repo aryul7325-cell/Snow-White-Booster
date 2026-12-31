@@ -7,7 +7,7 @@
 <meta name="description" content="Book a 1:1 Face Design consultation with Korean doctor Dr. Shin at Liosa Beauty Medi, District 1, Ho Chi Minh City. Licensed in Korea and Vietnam.">
 <meta property="og:title" content="Beyond K-Beauty · Book 1:1 Consultation | Dr. Shin, HCMC">
 <meta property="og:description" content="Private 1:1 consultation with a Korean aesthetic doctor in District 1, Saigon.">
-<meta name="theme-color" content="#FAF7F2">
+<meta name="theme-color" content="#F5F5F3">
 <link rel="canonical" href="https://kdoctorvietnam.com/saigon/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kdoctorvietnam.com/saigon/">
@@ -17,30 +17,40 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Beyond K-Beauty · Book 1:1 Consultation | Dr. Shin, HCMC">
 <meta name="twitter:image" content="https://kdoctorvietnam.com/og/snow-white-booster.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FAF7F2'/%3E%3Cpath d='M16 4c.6 6.4 1.8 8.4 12 12-10.2 3.6-11.4 5.6-12 12-.6-6.4-1.8-8.4-12-12 10.2-3.6 11.4-5.6 12-12z' fill='%23B08D54'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F5F5F3'/%3E%3Cpath d='M16 4c.6 6.4 1.8 8.4 12 12-10.2 3.6-11.4 5.6-12 12-.6-6.4-1.8-8.4-12-12 10.2-3.6 11.4-5.6 12-12z' fill='%23B08D54'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-/* /saigon/ v12 (2026-12-30) — ivory · espresso editorial booking page, matched to the v11 home tone
+/* /saigon/ v16.1 (2026-12-31) — gallery-white embossed editorial booking page, matched to the v16.1 home tone
+   Gallery white #F5F5F3 · Card #FBFBF9 · Espresso #2B211A · Linen #F2E7D4 · Gold #B08D54
    (Soft Minimal + Editorial · Apple HIG 44px touch targets · 2 fonts: Cormorant Garamond + DM Sans · line-height 1.5 · tracking -0.02em) */
 :root{
-  --ivory:#FAF7F2;
+  --gallery:#F5F5F3;
+  --gallery-hi:#FAFAF8;
+  --gallery-lo:#EDEDEA;
+  --ivory:#F5F5F3;
   --linen:#F2E7D4;
-  --paper:#FFFDF9;
+  --paper:#FBFBF9;
   --espresso:#2B211A;
   --espresso-2:#3C2F25;
   --muted:#6F6257;
   --gold:#B08D54;
-  --line:#DDD3C6;
-  --line-2:#EAE2D7;
+  --line:#D6D6D0;
+  --line-2:#E4E4DE;
   --err:#9A4A32;
   --serif:'Cormorant Garamond',Georgia,serif;
   --sans:'DM Sans',system-ui,-apple-system,sans-serif;
+  /* v16 blind-embossed frame geometry: outer line / inner line */
+  --f-x:3vw;--f-t:74px;--f-b:78px;--f-gap:14px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--ivory);color:var(--espresso);font:400 16px/1.5 var(--sans);letter-spacing:-.02em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--gallery);color:var(--espresso);font:400 16px/1.5 var(--sans);letter-spacing:-.02em;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:calc(var(--f-b) + var(--f-gap) + 24px)}
+/* v16 double-line blind-embossed frame (fixed viewport mat) */
+body::before,body::after{content:"";position:fixed;pointer-events:none;box-sizing:border-box;border-radius:1px;z-index:40}
+body::before{top:var(--f-t);right:var(--f-x);bottom:var(--f-b);left:var(--f-x);border:1px solid rgba(108,105,96,.22);box-shadow:1px 1px 0 rgba(255,255,255,.95),-1px -1px 0 rgba(255,255,255,.30),0 0 2px rgba(90,88,80,.10)}
+body::after{top:calc(var(--f-t) + var(--f-gap));right:calc(var(--f-x) + var(--f-gap));bottom:calc(var(--f-b) + var(--f-gap));left:calc(var(--f-x) + var(--f-gap));border:1px solid rgba(108,105,96,.17);box-shadow:1px 1px 0 rgba(255,255,255,.90),0 0 2px rgba(90,88,80,.08),0 0 0 9999px var(--gallery)}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
@@ -48,7 +58,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .band .wrap,.book .wrap{max-width:560px}
 
 /* 1. slim ivory header */
-.topbar{position:sticky;top:0;z-index:60;background:rgba(250,247,242,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;top:0;z-index:60;background:rgba(245,245,243,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .topbar__in{max-width:1200px;margin:0 auto;min-height:56px;padding:0 12px 0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 4px;color:var(--espresso);letter-spacing:-.01em}
 .brand__arrow{font:400 15px/1 var(--sans);opacity:.7}
@@ -68,9 +78,9 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .lang__menu{position:absolute;right:0;top:calc(100% + 4px);width:196px;padding:6px;background:var(--paper);border:1px solid var(--line);box-shadow:0 16px 38px rgba(43,33,26,.14);display:none}
 .lang.open .lang__menu{display:block}
 .lang__menu button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 10px;font:400 14px/1.2 var(--sans);letter-spacing:0;color:var(--espresso);text-align:left;transition:background .15s}
-.lang__menu button:hover{background:var(--linen)}
-.lang__menu button b{min-width:38px;font:600 10px/1 var(--sans);letter-spacing:.06em;color:#9A8B79}
-.lang__menu button[aria-current="true"]{background:var(--linen)}
+.lang__menu button:hover{background:var(--gallery-hi)}
+.lang__menu button b{min-width:38px;font:600 10px/1 var(--sans);letter-spacing:.06em;color:var(--muted)}
+.lang__menu button[aria-current="true"]{background:var(--gallery-hi)}
 .lang__menu button[aria-current="true"] b{color:var(--espresso)}
 @media (max-width:420px){
   .topbar__in{min-height:52px;padding:0 8px 0 10px}
@@ -108,23 +118,23 @@ form{display:grid;gap:24px}
 .cal__nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;padding:0 2px}
 .cal__nav strong{font:500 22px/1 var(--serif);letter-spacing:-.01em}
 .cal__nav button{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--espresso);font-size:18px;line-height:1;background:var(--paper);transition:background .2s,border-color .2s}
-.cal__nav button:hover:not(:disabled){background:var(--linen);border-color:var(--espresso)}
+.cal__nav button:hover:not(:disabled){background:var(--gallery-hi);border-color:var(--espresso)}
 .cal__nav button:disabled{opacity:.3;cursor:default}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
 .grid .dow{font:600 10px/2.6 var(--sans);letter-spacing:.08em;color:var(--muted)}
 .day{height:46px;min-width:0;border-radius:50%;font:400 15px/1 var(--sans);display:flex;align-items:center;justify-content:center;border:1px solid transparent;transition:.15s}
 .day:hover:not(:disabled){border-color:var(--espresso)}
-.day:disabled{color:#B8AC9D;cursor:default}
+.day:disabled{color:#ABA59B;cursor:default}
 .day.today{border-color:var(--line)}
 .day.sel{background:var(--espresso);color:var(--linen);border-color:var(--espresso);font-weight:600}
 /* off-clinic days (Korea Derma, Hanoi, AMWC Japan): linen grey, tagged, not selectable */
-.day.off{flex-direction:column;gap:1px;padding:2px 1px;border-radius:6px;background:#F2EADF;border-color:var(--line);color:#A39584;cursor:not-allowed;overflow:hidden}
+.day.off{flex-direction:column;gap:1px;padding:2px 1px;border-radius:6px;background:var(--gallery-lo);border-color:var(--line);color:var(--muted);cursor:not-allowed;overflow:hidden}
 .day.off .n{font:400 13.5px/1 var(--sans)}
-.day.off .t{display:block;max-width:100%;font:700 6.4px/1.06 var(--sans);letter-spacing:.01em;color:#93857A;overflow-wrap:anywhere}
+.day.off .t{display:block;max-width:100%;font:700 6.4px/1.06 var(--sans);letter-spacing:.01em;color:var(--muted);overflow-wrap:anywhere}
 @media (min-width:520px){.day.off .t{font-size:7.8px}}
 .cal__legend{margin-top:10px;border-top:1px solid var(--line-2);padding-top:9px;display:grid;gap:5px;font:400 11.5px/1.45 var(--sans);color:var(--muted)}
 .cal__legend>span{display:block;position:relative;padding-left:15px;text-wrap:pretty;word-break:keep-all;overflow-wrap:break-word}
-.cal__legend i{position:absolute;left:0;top:4px;width:9px;height:9px;background:#F2EADF;border:1px solid var(--line)}
+.cal__legend i{position:absolute;left:0;top:4px;width:9px;height:9px;background:var(--gallery-lo);border:1px solid var(--line)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{position:relative}
 .chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
@@ -134,7 +144,7 @@ form{display:grid;gap:24px}
 .chip:hover span{border-color:var(--espresso)}
 .chip input:checked:hover+span{border-color:var(--espresso)}
 .field input{width:100%;min-height:52px;padding:0 16px;border:1px solid var(--line);background:var(--paper);font:400 16px/1 var(--sans);border-radius:0;-webkit-appearance:none;color:var(--espresso)}
-.field input::placeholder{color:#A29688}
+.field input::placeholder{color:#9C958A}
 .field input:focus{outline:none;border-color:var(--espresso)}
 .chosen{font:500 14.5px/1.45 var(--sans);color:var(--espresso);margin-top:-6px}
 .chosen:empty{display:none}
@@ -198,7 +208,7 @@ html[data-lang="ja"] .faq__q span,html[data-lang^="zh"] .faq__q span{word-break:
 .about .facts div+div{border-left:1px solid var(--line-2)}
 .about .facts b{display:block;font:500 clamp(20px,5vw,26px)/1.1 var(--serif);color:var(--espresso)}
 .about .facts span{display:block;margin-top:6px;font:500 9.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.about p{font-size:15px;line-height:1.65;color:#3B3129}
+.about p{font-size:15px;line-height:1.65;color:var(--espresso-2)}
 .about p+p{margin-top:12px}
 .about a.more{color:var(--espresso);font-weight:600;border-bottom:1px solid var(--gold);padding-bottom:2px;transition:color .2s}
 .about a.more:hover{color:var(--gold)}
@@ -251,8 +261,9 @@ footer{padding:26px 20px 28px;text-align:center;font-size:11px;line-height:1.6;c
 .chat__ic--ms svg{width:30px;height:30px}
 .chat__ic--zl{background:#0068FF;overflow:hidden}
 @media (max-width:640px){
-  body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
-  .chat{left:0!important;right:0!important;bottom:0!important;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))!important;background:rgba(250,247,242,.96)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line)!important;align-items:center!important;gap:0!important;pointer-events:auto!important}
+  :root{--f-x:8px;--f-t:66px;--f-b:calc(67px + 10px + env(safe-area-inset-bottom,0px));--f-gap:5px}
+  body{padding-bottom:calc(var(--f-b) + var(--f-gap) + 20px)}
+  .chat{left:0!important;right:0!important;bottom:0!important;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))!important;background:rgba(245,245,243,.96)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line)!important;align-items:center!important;gap:0!important;pointer-events:auto!important}
   .chat__stack{position:absolute!important;bottom:calc(100% + 10px)!important;right:16px!important;align-items:flex-end!important}
   .chat .chat__fab{width:100%!important;max-width:528px!important;height:46px!important;border-radius:6px!important;box-shadow:none!important;justify-content:center!important}
   .wrap{padding:0 16px}

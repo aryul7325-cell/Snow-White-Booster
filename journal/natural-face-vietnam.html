@@ -24,12 +24,12 @@
 <meta name="twitter:title" content="What on Earth Is a “Natural” Face?">
 <meta name="twitter:description" content="Two people can look at the same face and disagree completely. “Natural” is not a measurement — it is the balance of the whole face.">
 <meta name="twitter:image" content="https://kdoctorvietnam.com/journal/assets/natural-face-dr-shin-portrait.jpg">
-<meta name="theme-color" content="#FBF8F3">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238C1D2F'/%3E%3Cpath d='M16 4c.6 6.4 1.8 8.4 12 12-10.2 3.6-11.4 5.6-12 12-.6-6.4-1.8-8.4-12-12 10.2-3.6 11.4-5.6 12-12z' fill='%23E2B04A'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#F5F5F3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F5F5F3'/%3E%3Cpath d='M16 4c.6 6.4 1.8 8.4 12 12-10.2 3.6-11.4 5.6-12 12-.6-6.4-1.8-8.4-12-12 10.2-3.6 11.4-5.6 12-12z' fill='%23B08D54'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="journal.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="journal.css?v=9">
 <script>/* pick the language before first paint so the five panes never flash together */
 (function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kdrv_journal_lang")||localStorage.getItem("kdrv_lang")||navigator.language||"en";q=String(q).toLowerCase();var l="en";if(q.indexOf("vi")===0)l="vi";else if(q.indexOf("ja")===0)l="ja";else if(q.indexOf("zh")===0)l=/hant|tw|hk|mo/.test(q)?"zh-hant":"zh-hans";document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l==="zh-hant"?"zh-Hant":l==="zh-hans"?"zh-Hans":l);document.documentElement.classList.remove("nojs");document.documentElement.classList.add("js");}catch(e){}})();
 </script>
@@ -39,9 +39,9 @@
 .jtabs--multi button b{letter-spacing:.04em}
 .jtabs--multi button span{display:none}
 @media (max-width:720px){.jtabs--multi{order:3;width:100%;justify-content:space-between}.jtabs--multi button{flex:1;justify-content:center;padding:8px 4px}}
-[lang="zh-Hant"]{font-family:'Inter','PingFang TC','Microsoft JhengHei','Noto Sans TC',system-ui,sans-serif}
-[lang="zh-Hans"]{font-family:'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}
-[lang="ja"]{font-family:'Inter','Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',system-ui,sans-serif}
+[lang="zh-Hant"]{font-family:'DM Sans','PingFang TC','Microsoft JhengHei','Noto Sans TC',system-ui,sans-serif}
+[lang="zh-Hans"]{font-family:'DM Sans','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}
+[lang="ja"]{font-family:'DM Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',system-ui,sans-serif}
 [lang="zh-Hant"] h1,[lang="zh-Hant"] h2,[lang="zh-Hant"] h3,[lang="zh-Hant"] .stand,[lang="zh-Hant"] .pull,
 [lang="zh-Hans"] h1,[lang="zh-Hans"] h2,[lang="zh-Hans"] h3,[lang="zh-Hans"] .stand,[lang="zh-Hans"] .pull,
 [lang="ja"] h1,[lang="ja"] h2,[lang="ja"] h3,[lang="ja"] .stand,[lang="ja"] .pull{letter-spacing:0;line-height:1.5}
@@ -57,13 +57,13 @@
 .sig a:hover{border-color:var(--gold)}
 /* photographs: a portrait under the standfirst, a wide one before the booking box */
 .poster{margin:26px 0 4px}
-.poster img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff}
+.poster img{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--paper)}
 .poster figcaption{margin:9px 2px 0;font:400 11px/1.5 var(--sans);letter-spacing:.04em;color:var(--muted)}
 .poster--portrait{max-width:352px;margin:28px auto 6px}
 .poster--portrait figcaption{text-align:center}
 @media (max-width:520px){.poster--portrait{max-width:290px}}
 .figure-wide{margin:34px 0 6px}
-.figure-wide img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff}
+.figure-wide img{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--paper)}
 .figure-wide figcaption{margin:9px 2px 0;font:400 11px/1.5 var(--sans);letter-spacing:.04em;color:var(--muted)}
 .vary{margin:26px 0 0;font:400 12.5px/1.6 var(--sans);color:var(--muted);letter-spacing:.02em}
 </style>
