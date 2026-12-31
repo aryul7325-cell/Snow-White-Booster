@@ -1,7 +1,8 @@
 /* ==========================================================================
-   kdoctorvietnam.com · v14 7-Page Editorial Magazine Controller (StPageFlip)
-   Preserves: StPageFlip realistic paper curl, finger swipe, < > arrows,
-   4s auto-turn + pause/resume (▶ 01/07), ≡ drawer jump, keyboard/wheel, ?lang=
+   kdoctorvietnam.com · v15 7-Page Editorial Magazine Controller
+   In-place 0.4s crossfade stage (no curl effect, no 3D, no external library)
+   Preserves: finger swipe, < > arrows, mobile dock ‹ ▶ 01/07 ›, 4s auto-turn
+   with pause/resume, ≡ drawer jump, keyboard/wheel, 5 language pages.
    ========================================================================== */
 (function () {
   var mag = document.getElementById('mag');
@@ -19,8 +20,6 @@
   var last = Date.now();
   var hovering = false;
   var wheelAt = 0;
-  var flipping = false;
-  var pf = null;
 
   var countEl = document.getElementById('magCount');
   var playBtn = document.getElementById('magPlay');
@@ -36,8 +35,31 @@
   var LBL_PAUSE = (D && D['mag.pause']) || (playBtn && playBtn.getAttribute('data-pause')) || 'Pause auto page turn';
   var LBL_PLAY = (D && D['mag.play']) || (playBtn && playBtn.getAttribute('data-play')) || 'Resume auto page turn';
 
+  /* Crossfade stage: all 7 slides are stacked in the same viewport box.
+     The .cf-ready class flips the inline scroll-snap layout into the
+     absolute-stacked crossfade stage (no-JS keeps the readable fallback). */
+  document.body.classList.add('cf-ready');
+
   function pad(n) {
     return (n < 10 ? '0' : '') + n;
+  }
+
+  function showSlide(i, instant) {
+    var cut = !!(instant || reduce);
+    if (cut) document.body.classList.add('cf-instant');
+    for (var k = 0; k < N; k++) {
+      if (k === i) slides[k].classList.add('is-active');
+      else slides[k].classList.remove('is-active');
+    }
+    if (cut) {
+      /* make the swap paint in the same frame without animating, then restore transitions */
+      void mag.offsetWidth;
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          document.body.classList.remove('cf-instant');
+        });
+      });
+    }
   }
 
   function setPage(i) {
@@ -56,169 +78,22 @@
   }
 
   function idxAt() {
-    if (pf) {
-      try {
-        var idx = pf.getCurrentPageIndex();
-        if (typeof idx === 'number' && !isNaN(idx)) return Math.max(0, Math.min(N - 1, idx));
-      } catch (e) {}
-      return cur;
-    }
-    var w = mag.clientWidth || 1;
-    return Math.max(0, Math.min(N - 1, Math.round(mag.scrollLeft / w)));
+    return cur;
   }
 
-  /* Initialize StPageFlip in full-viewport single-page mode (all viewports) */
-  function initPageFlip() {
-    if (!window.St || !window.St.PageFlip) return false;
-    var vw = Math.max(320, Math.round(window.innerWidth || document.documentElement.clientWidth || 1440));
-    var vh = Math.max(320, Math.round(window.innerHeight || document.documentElement.clientHeight || 900));
-
-    try {
-      document.body.classList.add('pf-ready');
-      pf = new window.St.PageFlip(mag, {
-        width: vw,
-        height: vh,
-        size: 'fixed',
-        minWidth: 320,
-        maxWidth: 4000,
-        minHeight: 320,
-        maxHeight: 3000,
-        usePortrait: true,
-        autoSize: false,
-        showCover: false,
-        drawShadow: true,
-        maxShadowOpacity: 0.36,
-        flippingTime: reduce ? 1 : 620,
-        useMouseEvents: false,
-        mobileScrollSupport: true,
-        disableFlipByClick: false,
-        clickEventForward: true,
-        startZIndex: 10
-      });
-
-      pf.on('flip', function (e) {
-        flipping = false;
-        if (e && typeof e.data === 'number') setPage(e.data);
-      });
-
-      pf.on('changeState', function (e) {
-        if (e && e.data === 'read') flipping = false;
-      });
-
-      pf.loadFromHTML(slides);
-      syncSize(true);
-      return true;
-    } catch (err) {
-      document.body.classList.remove('pf-ready');
-      pf = null;
-      return false;
-    }
-  }
-
-  var lastW = 0;
-  var lastH = 0;
-  function syncSize(force) {
-    if (!pf) return;
-    var vw = Math.max(320, Math.round(window.innerWidth || document.documentElement.clientWidth || 1440));
-    var vh = Math.max(320, Math.round(window.innerHeight || document.documentElement.clientHeight || 900));
-    if (!force && vw === lastW && vh === lastH) return;
-    lastW = vw;
-    lastH = vh;
-    try {
-      var st = pf.getSettings();
-      st.width = vw;
-      st.height = vh;
-      mag.style.minWidth = vw + 'px';
-      mag.style.minHeight = vh + 'px';
-      mag.style.width = vw + 'px';
-      mag.style.height = vh + 'px';
-      pf.update();
-    } catch (e) {}
-  }
-
-  var resizeT = null;
-  window.addEventListener('resize', function () {
-    if (resizeT) clearTimeout(resizeT);
-    resizeT = setTimeout(function () {
-      syncSize(false);
-    }, 90);
-  });
-  window.addEventListener('orientationchange', function () {
-    setTimeout(function () {
-      syncSize(true);
-    }, 180);
-  });
-
+  /* Go to slide i (mod N). instant = no transition (hash/deep-link jumps). */
   function go(i, instant) {
     var target = ((i % N) + N) % N;
     if (slides[target]) slides[target].scrollTop = 0;
 
-    if (pf) {
-      if (target === cur && !instant) return;
-      if (reduce || instant) {
-        flipping = false;
-        try {
-          pf.turnToPage(target);
-        } catch (e) {}
-        setPage(target);
-        return;
-      }
-      if (flipping) {
-        try {
-          pf.turnToPage(target);
-        } catch (e) {}
-        flipping = false;
-        setPage(target);
-        return;
-      }
-      flipping = true;
-      try {
-        if (target === cur + 1) {
-          pf.flipNext('bottom');
-        } else if (target === cur - 1) {
-          pf.flipPrev('bottom');
-        } else {
-          pf.flip(target, 'bottom');
-        }
-        setPage(target);
-      } catch (e) {
-        flipping = false;
-        try {
-          pf.turnToPage(target);
-        } catch (e2) {}
-        setPage(target);
-      }
-      setTimeout(function () {
-        flipping = false;
-      }, 720);
-      return;
-    }
+    if (target === cur && !instant) return;
 
-    /* Fallback if StPageFlip is unavailable */
-    var w = mag.clientWidth || 1;
-    var smooth = !(reduce || instant);
-    try {
-      mag.scrollTo({ left: target * w, top: 0, behavior: smooth ? 'smooth' : 'auto' });
-    } catch (e) {
-      mag.scrollLeft = target * w;
-    }
+    showSlide(target, instant);
     setPage(target);
   }
 
-  /* Scroll listener only needed in fallback mode */
-  var settleT = null;
-  mag.addEventListener('scroll', function () {
-    if (pf) return;
-    if (settleT) clearTimeout(settleT);
-    settleT = setTimeout(function () {
-      var i = idxAt();
-      if (i !== cur) setPage(i);
-    }, 120);
-  }, { passive: true });
-
   function held() {
     if (document.hidden) return true;
-    if (flipping) return true;
     if (menu && menu.classList.contains('on')) return true;
     if (chat && chat.classList.contains('on')) return true;
     if (lb && lb.classList.contains('on')) return true;
@@ -346,10 +221,6 @@
   mag.addEventListener('mouseleave', function () {
     hovering = false;
   });
-  window.addEventListener('load', function () {
-    last = Date.now();
-    syncSize(true);
-  });
 
   document.addEventListener('keydown', function (e) {
     if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -414,7 +285,9 @@
     });
   }
 
-  initPageFlip();
+  /* initial slide */
+  showSlide(0, true);
+  setPage(0);
 
   var h = (location.hash || '').replace(/^#/, '');
   if (h) {
@@ -427,14 +300,16 @@
     }
   }
 
-  setPage(idxAt());
   icon();
 
   window.KMAG = {
     go: go,
     index: idxAt,
+    current: function () { return cur; },
     isPlaying: function () { return playing; },
     slides: function () { return N; },
-    flipInstance: function () { return pf; }
+    mode: 'crossfade',
+    duration: 400,
+    flipInstance: function () { return null; }
   };
 })();
