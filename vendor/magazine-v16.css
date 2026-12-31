@@ -1,19 +1,19 @@
 /* ==========================================================================
-   kdoctorvietnam.com · v16 Full-Screen Gallery-White Embossed Edition
+   kdoctorvietnam.com · v16 Gallery-White Embossed Edition (v16.1 — P.1 restored)
    (built on v15: Editorial Magazine + 0.4s In-Place Crossfade + Device Polish)
    Single source of truth: DESIGN.md (Soft Minimal + Editorial · Apple HIG + MD3)
-   Palette: Gallery White #EDEDEA (sampled from hero-v12 embossed paper) · Card #FBFBF9
+   Palette: Gallery White #F5F5F3 · Card #FBFBF9
             Espresso #2B211A · Linen cream #F2E7D4 (text on espresso) · Gold #B08D54
    Fonts: Cormorant Garamond (display/serif) + DM Sans (body/UI) · LH 1.5 · Track -0.02em
    ========================================================================== */
 
 :root, html, body {
-  --ivory: #EDEDEA;
+  --ivory: #F5F5F3;
   --linen: #F2E7D4;
   --paper: #FBFBF9;
-  --gallery: #EDEDEA;
-  --gallery-hi: #F3F3F0;
-  --gallery-lo: #E6E6E2;
+  --gallery: #F5F5F3;
+  --gallery-hi: #FAFAF8;
+  --gallery-lo: #EDEDEA;
   --ink: #2B211A;
   --espresso: #2B211A;
   --espresso-2: #3C2F25;
@@ -327,7 +327,7 @@ body.mag-on .viseo__cta a.solid {
   transition: background-color 0.24s ease, border-color 0.24s ease;
 }
 body.mag-on:not(.at-cover) .v10__top {
-  background: linear-gradient(180deg, rgba(237, 237, 234, 0.985) 0%, rgba(237, 237, 234, 0.95) 76%, rgba(237, 237, 234, 0) 100%);
+  background: linear-gradient(180deg, rgba(245, 245, 243, 0.985) 0%, rgba(245, 245, 243, 0.95) 76%, rgba(245, 245, 243, 0) 100%);
   padding-bottom: 12px;
 }
 .v10__menu {
@@ -921,18 +921,23 @@ body.mag-on #v10hero .v10__note {
 }
 
 /* ==========================================================================
-   6. v16 FULL-SCREEN GALLERY-WHITE EMBOSSED EDITION
-   Paper sampled from hero-v12-fullframe-pc.png (paper mean RGB 235,235,232 ·
-   lit corner 243,244,242 · shade corner 223,223,220 · zero yellow/pink cast).
-   One blind-embossed double-line frame around every page P.1 ~ P.7.
+   6. v16 GALLERY-WHITE EMBOSSED EDITION — v16.1 P.1 RESTORATION
+   Sheet tone: Gallery White #F5F5F3 (P.1 ~ P.7).
+   P.1 uses the ORIGINAL hero-v12 artwork 100% uncropped (object-fit: contain,
+   zero zoom, zero fade mask) so the photographed 3D blind-embossed double-line
+   border, the Liosa BM wax-seal envelope, the brass rose-pink hourglass and the
+   airy margins show intact; the flat CSS frame is suppressed on P.1 only and
+   stays on P.2 ~ P.7. "Beyond K-Beauty" / "30 minutes…" stay in the DOM (h1)
+   but are visually hidden on P.1; only the espresso BOOK 1:1 pill sits inside
+   the bottom embossed line.
    ========================================================================== */
 
 /* ---- 6A. Gallery-white cotton-porcelain sheet ---- */
 body.mag-on {
-  --gallery: #EDEDEA;
-  --gallery-hi: #F4F4F1;
-  --gallery-lo: #E5E5E1;
-  /* embossed frame geometry: outer line / inner line */
+  --gallery: #F5F5F3;
+  --gallery-hi: #FAFAF8;
+  --gallery-lo: #EDEDEA;
+  /* embossed frame geometry (flat CSS frame — P.2 ~ P.7 only): outer / inner line */
   --f-x: 3vw;      /* side inset */
   --f-t: 74px;     /* top inset — clears the ≡ menu + language bar */
   --f-b: 78px;     /* bottom inset — 18px above the 60px espresso bar */
@@ -954,10 +959,10 @@ body.mag-on.cf-ready .mag__slide--cover {
 /* Top bar veil, arrows & mobile dock recoloured to the gallery sheet */
 body.mag-on:not(.at-cover) #v10hero .v10__top,
 body.mag-on:not(.at-cover) .v10__top {
-  background: linear-gradient(180deg, rgba(237, 237, 234, 0.985) 0%, rgba(237, 237, 234, 0.95) 72%, rgba(237, 237, 234, 0) 100%) !important;
+  background: linear-gradient(180deg, rgba(245, 245, 243, 0.985) 0%, rgba(245, 245, 243, 0.95) 72%, rgba(245, 245, 243, 0) 100%) !important;
 }
 body.mag-on .mag__arrow {
-  background: rgba(244, 244, 241, 0.74) !important;
+  background: rgba(248, 248, 246, 0.74) !important;
   border-color: rgba(176, 141, 84, 0.45) !important;
   color: var(--espresso) !important;
 }
@@ -968,13 +973,15 @@ body.mag-on .mag__arrow:focus-visible {
 }
 @media (max-width: 599px) {
   body.mag-on .mag__dock {
-    background: rgba(246, 246, 243, 0.95) !important;
+    background: rgba(250, 250, 248, 0.95) !important;
   }
 }
 
-/* ---- 6B. Full-viewport double-line blind-embossed frame (P.1 ~ P.7) ----
+/* ---- 6B. Full-viewport double-line blind-embossed frame (P.2 ~ P.7) ----
    position:fixed inside the crossfade slide => pinned to the viewport while the
-   page scrolls and fading with its own slide; pointer-events:none. */
+   page scrolls and fading with its own slide; pointer-events:none.
+   Suppressed on the P.1 cover slide: the real photographed embossed border
+   inside hero-v12-embossed-v2 / -mobile-v2 is the only frame there. */
 body.mag-on.cf-ready .mag__slide::before,
 body.mag-on.cf-ready .mag__slide::after {
   content: "" !important;
@@ -982,6 +989,11 @@ body.mag-on.cf-ready .mag__slide::after {
   pointer-events: none;
   box-sizing: border-box;
   border-radius: 1px;
+}
+body.mag-on.cf-ready .mag__slide--cover::before,
+body.mag-on.cf-ready .mag__slide--cover::after {
+  content: none !important;
+  display: none !important;
 }
 /* outer line of the blind-embossed frame */
 body.mag-on.cf-ready .mag__slide::before {
@@ -1026,10 +1038,11 @@ body.mag-on.cf-ready .mag__slide:not(.mag__slide--cover) {
   body.mag-on .mag__arrow--next { right: calc(var(--f-x) + var(--f-gap) + 8px); }
 }
 
-/* ---- 6C. P.1 cover — hero-v12 embossed artwork inside the frame ----
-   The image's baked full-frame border is cropped away (picture = inner field
-   1224x635 of the 1344x756 PC art / 646x1233 of the 756x1344 mobile art) so
-   only ONE crisp double-line frame (the CSS one above) shows on P.1. */
+/* ---- 6C. P.1 cover — original hero-v12 artwork, 100% uncropped, no mask ----
+   Stage = the area between the fixed top bar and the 60px espresso bar. The
+   picture box keeps the artwork's exact natural aspect (PC 1344x756 = 16:9,
+   mobile 756x1344 = 9:16) and the <img> is object-fit: contain, so nothing is
+   cropped or zoomed and no fade mask touches the edges. */
 body.mag-on #v10hero::before,
 body.mag-on #v10hero::after {
   display: none !important;
@@ -1040,95 +1053,99 @@ body.mag-on #v10hero.hero.hero--inv.v10hero {
   min-height: 0 !important;
   background: transparent !important;
   --booktop: auto;
+  --p1-top: 60px;
+  --p1-bottom: 60px;
+  --p1-avail: calc(100dvh - var(--p1-top) - var(--p1-bottom));
+  /* landscape art: 1344 x 756 (16:9) */
+  --p1-w: min(100vw, calc(var(--p1-avail) * 16 / 9));
+  --p1-h: calc(var(--p1-w) * 9 / 16);
+  --p1-y: calc(var(--p1-top) + (var(--p1-avail) - var(--p1-h)) / 2);
+  /* CTA bottom edge as a fraction of the displayed artwork height; the inner
+     embossed bottom line sits at 92.3% of the PC artwork */
+  --p1-cta: 0.90;
 }
 body.mag-on.cf-ready #v10hero .v10__art {
   position: absolute !important;
-  top: calc(var(--f-t) + var(--f-gap)) !important;
-  right: calc(var(--f-x) + var(--f-gap)) !important;
-  bottom: calc(var(--f-b) + var(--f-gap)) !important;
-  left: calc(var(--f-x) + var(--f-gap)) !important;
-  width: auto !important;
-  height: auto !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  left: 50% !important;
+  top: var(--p1-y) !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: var(--p1-w) !important;
+  height: var(--p1-h) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: translateX(-50%) !important;
   overflow: hidden;
-  container-type: size;
-  transform: none !important;
   -webkit-mask-image: none !important;
   mask-image: none !important;
   z-index: 1;
   pointer-events: none;
 }
 body.mag-on.cf-ready #v10hero .v10__art picture {
-  position: relative;
-  display: block;
-  overflow: hidden;
-  width: 100%;
-  height: auto !important;
-  /* PC / landscape art: inner field 1224 x 635 (aspect 1.9276) */
-  width: min(100cqw, calc(100cqh * 1224 / 635));
-  aspect-ratio: 1224 / 635;
-  -webkit-mask-image:
-    linear-gradient(to right, transparent 0, #000 3.5%, #000 96.5%, transparent 100%),
-    linear-gradient(to bottom, transparent 0, #000 4.5%, #000 95.5%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(to right, transparent 0, #000 3.5%, #000 96.5%, transparent 100%),
-    linear-gradient(to bottom, transparent 0, #000 4.5%, #000 95.5%, transparent 100%);
-  mask-composite: intersect;
-}
-body.mag-on.cf-ready #v10hero .v10__img {
-  position: absolute !important;
-  left: -5.1471% !important;
-  top: -10.0787% !important;
-  width: 109.8039% !important;
-  max-width: none !important;
-  height: auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
   aspect-ratio: auto !important;
+}
+body.mag-on #v10hero .v10__img {
+  position: static !important;
+  left: auto !important;
+  top: auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
   transform: none !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  aspect-ratio: auto !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
   opacity: 1 !important;
   visibility: visible !important;
 }
 
-/* ---- 6D. P.1 cover typography — inside the frame, clear of every object ---- */
-body.mag-on {
-  --hero-title: clamp(46px, min(6.9dvh, 5.2vw), 76px);
-  --hero-title-top: calc(var(--f-t) + var(--f-gap) + 24px);
-}
-body.mag-on #v10hero .v10__title {
-  top: var(--hero-title-top) !important;
-  font-size: var(--hero-title) !important;
-  line-height: 0.94 !important;
-  letter-spacing: -0.02em !important;
-  color: #1F1711 !important;
-  z-index: 4;
-}
-body.mag-on #v10hero .v10__title em {
-  color: #1F1711 !important;
-}
+/* ---- 6D. P.1 — "Beyond K-Beauty" + "30 minutes. Only for you." visually hidden
+   (kept in the DOM as the <h1> for SEO & screen readers; temporarily removed) ---- */
+body.mag-on #v10hero .v10__title,
 body.mag-on #v10hero .v10__note {
+  position: absolute !important;
   left: 0 !important;
-  right: 0 !important;
-  top: calc(var(--hero-title-top) + var(--hero-title) * 1.88 + 4px) !important;
-  width: auto !important;
+  right: auto !important;
+  top: auto !important;
+  width: 1px !important;
+  height: 1px !important;
   max-width: none !important;
   margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  font-size: 1px !important;
+  line-height: 1 !important;
   transform: none !important;
-  text-align: center !important;
-  white-space: normal !important;
-  font: italic 500 clamp(18px, calc(var(--hero-title) * 0.36), 28px)/1.25 var(--serif) !important;
-  letter-spacing: -0.01em !important;
-  color: #2B211A !important;
   text-shadow: none !important;
-  z-index: 4;
-  padding: 0 18px;
-  box-sizing: border-box;
+  opacity: 1 !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
 }
+
+/* ---- 6E. P.1 — only the clean espresso BOOK 1:1 pill, bottom centre, inside
+   the artwork's bottom embossed line (clear of Face Design · To You, the
+   envelope and the hourglass) ---- */
 body.mag-on #v10hero .v10__book {
+  position: absolute !important;
   top: auto !important;
-  bottom: calc(var(--f-b) + var(--f-gap) + 14px) !important;
   left: 50% !important;
+  bottom: calc(100% - var(--p1-y) - var(--p1-h) * var(--p1-cta)) !important;
   transform: translateX(-50%) !important;
   height: 48px !important;
   padding: 0 30px 0 34px !important;
@@ -1136,45 +1153,31 @@ body.mag-on #v10hero .v10__book {
   z-index: 4;
 }
 
-/* ---- 6E. Portrait / tablet / mobile (mobile art 756x1344, inner field 646x1233) ---- */
+/* ---- 6F. Portrait / tablet / mobile — mobile art 756x1344 (9:16) ---- */
 @media (max-width: 739px), (max-width: 1250px) and (max-aspect-ratio: 1.05/1) {
-  body.mag-on.cf-ready #v10hero .v10__art picture {
-    width: 100%;
-    width: min(100cqw, calc(100cqh * 646 / 1233));
-    aspect-ratio: 646 / 1233;
-  }
-  body.mag-on.cf-ready #v10hero .v10__img {
-    left: -8.8235% !important;
-    top: -4.7040% !important;
-    width: 117.0279% !important;
-  }
-  body.mag-on {
-    --hero-title: clamp(46px, 6.8vw, 76px);
-  }
-  body.mag-on #v10hero .v10__note {
-    font-size: clamp(18px, 2.4vw, 26px) !important;
+  body.mag-on #v10hero.hero.hero--inv.v10hero {
+    --p1-top: 64px;
+    --p1-w: min(100vw, calc(var(--p1-avail) * 9 / 16));
+    --p1-h: calc(var(--p1-w) * 16 / 9);
+    /* inner embossed bottom line sits at 96.7% of the mobile artwork */
+    --p1-cta: 0.94;
   }
 }
 
-/* Phones (<600px) — frame clears the top bar and the ‹ ▶ 02/07 › dock pill */
+/* Phones (<600px) — clear the top bar and the ‹ ▶ 02/07 › dock pill; the
+   P.2 ~ P.7 CSS frame geometry stays exactly as v16 (13px / 66px / 7px) */
 @media (max-width: 599px) {
   body.mag-on {
     --f-x: 13px;
     --f-t: 66px;
     --f-b: calc(64px + 44px + 8px + env(safe-area-inset-bottom, 0px));
     --f-gap: 7px;
-    --hero-title: clamp(46px, 18.6vw, 74px);
-    --hero-title-top: calc(var(--f-t) + var(--f-gap) + 14px);
   }
-  body.mag-on.cf-ready .mag__slide:not(.mag__slide--cover) {
-    padding-top: calc(var(--f-t) + var(--f-gap) + 12px);
-  }
-  body.mag-on #v10hero .v10__note {
-    top: calc(var(--hero-title-top) + var(--hero-title) * 1.88 + 2px) !important;
-    font-size: clamp(18px, 5.4vw, 24px) !important;
+  body.mag-on #v10hero.hero.hero--inv.v10hero {
+    --p1-top: 58px;
+    --p1-bottom: calc(64px + 44px + 12px + env(safe-area-inset-bottom, 0px));
   }
   body.mag-on #v10hero .v10__book {
-    bottom: calc(var(--f-b) + var(--f-gap) + 10px) !important;
     height: 48px !important;
     padding: 0 22px 0 26px !important;
     font-size: 12.5px !important;
@@ -1185,20 +1188,11 @@ body.mag-on #v10hero .v10__book {
   }
 }
 
-/* Short landscape windows (small laptops / phones on their side) */
+/* Short landscape windows — P.2 ~ P.7 CSS frame geometry unchanged from v16 */
 @media (min-width: 740px) and (max-height: 620px) {
   body.mag-on {
     --f-t: 62px;
     --f-b: 70px;
     --f-gap: 10px;
-    --hero-title: clamp(34px, 6.2dvh, 52px);
-    --hero-title-top: calc(var(--f-t) + var(--f-gap) + 10px);
-  }
-  body.mag-on #v10hero .v10__note {
-    font-size: clamp(15px, 2.6dvh, 20px) !important;
-  }
-  body.mag-on #v10hero .v10__book {
-    height: 40px !important;
-    bottom: calc(var(--f-b) + var(--f-gap) + 6px) !important;
   }
 }
