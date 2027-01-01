@@ -127,4 +127,22 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://kdoctorvietnam.com/face-design/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kdoctorvietnam.com/face-design/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/face-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/face-design/"/>
+  </url>
+  <url>
+    <loc>https://kdoctorvietnam.com/vi/face-design/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kdoctorvietnam.com/face-design/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/face-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/face-design/"/>
+  </url>
 </urlset>
