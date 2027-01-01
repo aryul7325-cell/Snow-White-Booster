@@ -140,15 +140,6 @@ footer{
       "cta.book":"預約門診","cta.home":"返回首頁","cta.journal":"閱讀專欄",
       contact:"診所專線 · 週一至週六 10:00–18:00："
     },
-    "zh-cn":{
-      title:"找不到页面 · Dr. Shin | 胡志明市第一郡韩国医师",
-      "nav.home":"首页","nav.book":"预约","nav.journal":"专栏",
-      eyebrow:"Beyond K-Beauty · 胡志明市第一郡",
-      h1:"找不到您要前往的<em>页面。</em>",
-      desc:"链接可能已变更或输入有误。欢迎返回 Dr. Shin 诊所首页、预约 1:1 私人咨询，或浏览医师专栏。",
-      "cta.book":"预约门诊","cta.home":"返回首页","cta.journal":"阅读专栏",
-      contact:"诊所专线 · 周一至周六 10:00–18:00："
-    },
     ja:{
       title:"ページが見つかりません · Dr. Shin | ホーチミン1区 韓国人医師",
       "nav.home":"ホーム","nav.book":"予約","nav.journal":"コラム",
@@ -167,7 +158,7 @@ footer{
     else if(location.pathname.indexOf("/vi/")===0)l="vi";
   }catch(e){}
   if(T[l]){
-    document.documentElement.lang=l==="zh-tw"?"zh-Hant":l==="zh-cn"?"zh-Hans":l;
+    document.documentElement.lang=l==="zh-tw"?"zh-Hant":l;
     document.title=T[l].title;
     document.querySelectorAll("[data-t]").forEach(function(el){
       var k=el.getAttribute("data-t");

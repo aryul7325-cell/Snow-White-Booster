@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/journal/journal.css?v=9">
 <script>/* pick the language before first paint so the five panes never flash together */
-(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kdrv_journal_lang")||localStorage.getItem("kdrv_lang")||navigator.language||"en";q=String(q).toLowerCase();var l="en";if(q.indexOf("vi")===0)l="vi";else if(q.indexOf("ja")===0)l="ja";else if(q.indexOf("zh")===0)l=/hant|tw|hk|mo/.test(q)?"zh-hant":"zh-hans";document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l==="zh-hant"?"zh-Hant":l==="zh-hans"?"zh-Hans":l);document.documentElement.classList.remove("nojs");document.documentElement.classList.add("js");}catch(e){}})();
+(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kdrv_journal_lang")||localStorage.getItem("kdrv_lang")||navigator.language||"en";q=String(q).toLowerCase();var l="en";if(q.indexOf("vi")===0)l="vi";else if(q.indexOf("ja")===0)l="ja";else if(q.indexOf("zh")===0&&/hant|tw|hk|mo/.test(q))l="zh-hant";document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l==="zh-hant"?"zh-Hant":l);document.documentElement.classList.remove("nojs");document.documentElement.classList.add("js");}catch(e){}})();
 </script>
 <style>
 /* five-language strip (this page) + East-Asian typography */
@@ -39,16 +39,13 @@
 .jtabs--multi button span{display:none}
 @media (max-width:720px){.jtabs--multi{order:3;width:100%;justify-content:space-between}.jtabs--multi button{flex:1;justify-content:center;padding:8px 4px}}
 [lang="zh-Hant"]{font-family:'DM Sans','PingFang TC','Microsoft JhengHei','Noto Sans TC',system-ui,sans-serif}
-[lang="zh-Hans"]{font-family:'DM Sans','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}
 [lang="ja"]{font-family:'DM Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',system-ui,sans-serif}
 [lang="zh-Hant"] h1,[lang="zh-Hant"] h2,[lang="zh-Hant"] h3,[lang="zh-Hant"] .stand,[lang="zh-Hant"] .pull,
-[lang="zh-Hans"] h1,[lang="zh-Hans"] h2,[lang="zh-Hans"] h3,[lang="zh-Hans"] .stand,[lang="zh-Hans"] .pull,
 [lang="ja"] h1,[lang="ja"] h2,[lang="ja"] h3,[lang="ja"] .stand,[lang="ja"] .pull{letter-spacing:0;line-height:1.5}
 [lang="zh-Hant"] .article-body p,[lang="zh-Hant"] .article-body li,
-[lang="zh-Hans"] .article-body p,[lang="zh-Hans"] .article-body li,
 [lang="ja"] .article-body p,[lang="ja"] .article-body li{line-height:1.9}
 /* East-Asian headings a touch smaller so a title phrase fits the phone width */
-[lang="zh-Hant"] .article-head h1,[lang="zh-Hans"] .article-head h1{font-size:clamp(27px,5.9vw,42px)}
+[lang="zh-Hant"] .article-head h1{font-size:clamp(27px,5.9vw,42px)}
 .sig{border-top:1px solid var(--line);margin:36px 0 0;padding:20px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
 .sig b{display:block;font:500 18px/1.3 var(--serif);color:var(--ink);letter-spacing:.01em;margin-bottom:4px}
 .sig i{font-style:normal;display:block}
@@ -69,8 +66,8 @@
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Article","@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#article","headline":"What on Earth Is a “Natural” Face?","description":"Two people can look at the same face and disagree completely. A natural face is not one measurement or a formula — it is the balance of the whole face, and that is what I read before I ever pick up a syringe.","inLanguage":["en","vi","zh-Hant","zh-Hans","ja"],"datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://kdoctorvietnam.com/#physician"},"reviewedBy":{"@id":"https://kdoctorvietnam.com/#physician"},"publisher":{"@id":"https://kdoctorvietnam.com/#clinic"},"mainEntityOfPage":{"@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#webpage"},"image":"https://kdoctorvietnam.com/journal/assets/natural-face-dr-shin-portrait.jpg","articleSection":"Face philosophy","isPartOf":{"@id":"https://kdoctorvietnam.com/journal/#blog"},"about":[{"@type":"MedicalTherapy","name":"Facial assessment and dermal filler"},{"@type":"MedicalTherapy","name":"Face design"}],"audience":{"@type":"PatientAudience","geographicArea":{"@type":"Place","name":"Ho Chi Minh City, Vietnam"}}},
-{"@type":"MedicalWebPage","@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#webpage","url":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html","name":"What on Earth Is a “Natural” Face?","inLanguage":["en","vi","zh-Hant","zh-Hans","ja"],"isPartOf":{"@id":"https://kdoctorvietnam.com/journal/#blog"},"mainEntity":{"@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#article"}},
+{"@type":"Article","@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#article","headline":"What on Earth Is a “Natural” Face?","description":"Two people can look at the same face and disagree completely. A natural face is not one measurement or a formula — it is the balance of the whole face, and that is what I read before I ever pick up a syringe.","inLanguage":["en","vi","zh-Hant","ja"],"datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://kdoctorvietnam.com/#physician"},"reviewedBy":{"@id":"https://kdoctorvietnam.com/#physician"},"publisher":{"@id":"https://kdoctorvietnam.com/#clinic"},"mainEntityOfPage":{"@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#webpage"},"image":"https://kdoctorvietnam.com/journal/assets/natural-face-dr-shin-portrait.jpg","articleSection":"Face philosophy","isPartOf":{"@id":"https://kdoctorvietnam.com/journal/#blog"},"about":[{"@type":"MedicalTherapy","name":"Facial assessment and dermal filler"},{"@type":"MedicalTherapy","name":"Face design"}],"audience":{"@type":"PatientAudience","geographicArea":{"@type":"Place","name":"Ho Chi Minh City, Vietnam"}}},
+{"@type":"MedicalWebPage","@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#webpage","url":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html","name":"What on Earth Is a “Natural” Face?","inLanguage":["en","vi","zh-Hant","ja"],"isPartOf":{"@id":"https://kdoctorvietnam.com/journal/#blog"},"mainEntity":{"@id":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html#article"}},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dr. Shin","item":"https://kdoctorvietnam.com/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://kdoctorvietnam.com/journal/"},{"@type":"ListItem","position":3,"name":"What on Earth Is a “Natural” Face?","item":"https://kdoctorvietnam.com/journal/natural-face-vietnam.html"}]},
 {"@type":"Physician","@id":"https://kdoctorvietnam.com/#physician","name":"Dr. Shin Kyoung Mi","alternateName":["닥터신","신경미"],"url":"https://kdoctorvietnam.com/","jobTitle":"Aesthetic physician","medicalSpecialty":["Dermatology"],"worksFor":[{"@id":"https://kdoctorvietnam.com/#clinic"}],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Vietnam Ministry of Health practice certificate (CCHN)","identifier":"0020382/BYT-CCHN"}]},
 {"@type":"MedicalClinic","@id":"https://kdoctorvietnam.com/#clinic","name":"Liosa Beauty Medi","url":"https://kdoctorvietnam.com/","image":"https://kdoctorvietnam.com/og/snow-white-booster.jpg","address":{"@type":"PostalAddress","streetAddress":"9 Phùng Khắc Khoan, Đa Kao","addressLocality":"Quận 1, Ho Chi Minh City","addressCountry":"VN"},"telephone":"+84 96 579 6621"}
@@ -114,7 +111,6 @@
       <button type="button" onclick="location.href='/journal/natural-face-vietnam.html'" role="tab" data-lang-set="en" aria-selected="false" aria-label="English" title="English"><b>EN</b><span>English</span></button>
       <button type="button" onclick="location.href='/vi/journal/natural-face-vietnam.html'" role="tab" data-lang-set="vi" aria-selected="false" aria-label="Tiếng Việt" title="Tiếng Việt"><b>VI</b><span>Tiếng Việt</span></button>
       <button type="button" onclick="location.href='/zh-tw/journal/natural-face-vietnam.html'" role="tab" data-lang-set="zh-hant" aria-selected="true" aria-label="繁體中文" title="繁體中文"><b>繁</b><span>繁體中文</span></button>
-      <button type="button" onclick="location.href='/journal/natural-face-vietnam.html?lang=zh-hans'" role="tab" data-lang-set="zh-hans" aria-selected="false" aria-label="简体中文" title="简体中文"><b>简</b><span>简体中文</span></button>
       <button type="button" onclick="location.href='/ja/journal/natural-face-vietnam.html'" role="tab" data-lang-set="ja" aria-selected="false" aria-label="日本語" title="日本語"><b>JA</b><span>日本語</span></button>
     </div>
   </div>
@@ -215,9 +211,6 @@
   </div>
 </div>
 
-<!-- ============ 簡中 ============ -->
-<!-- zh-hans pane moved to standalone URL -->
-
 <!-- ============ JA ============ -->
 <!-- ja pane moved to standalone URL -->
 
@@ -227,7 +220,6 @@
   <span class="pane on" data-pane="en">For reference only; it does not replace an in-person examination by a licensed physician. Individual anatomy and skin condition affect results.</span>
   <span class="pane" data-pane="vi">Nội dung chỉ mang tính tham khảo, không thay thế việc thăm khám trực tiếp bởi bác sĩ có chứng chỉ hành nghề. Kết quả khác nhau tùy cấu trúc khuôn mặt và tình trạng da.</span>
   <span class="pane" data-pane="zh-hant">本文僅供參考，不能取代合格醫師的面對面診察。結果因個人解剖結構與皮膚狀況而異。</span>
-  <span class="pane" data-pane="zh-hans">本文仅供参考，不能取代合格医师的面对面诊察。结果因个人解剖结构与皮肤状况而异。</span>
   <span class="pane" data-pane="ja">本記事は参考情報であり、有資格の医師による対面診察に代わるものではありません。結果は個人の解剖学的構造と皮膚の状態によって異なります。</span>
   <div class="addr">Liosa Beauty Medi · 9 Phùng Khắc Khoan, Đa Kao, Quận 1, TP.HCM · <a href="https://kdoctorvietnam.com/">kdoctorvietnam.com</a></div>
   <div>© 2026 Dr. Shin · Korean Aesthetic Doctor in Vietnam</div>

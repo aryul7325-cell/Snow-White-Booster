@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="journal.css?v=9">
 <script>/* pick the language before first paint so the five panes never flash together */
-(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kdrv_journal_lang")||localStorage.getItem("kdrv_lang")||navigator.language||"en";q=String(q).toLowerCase();var l="en";if(q.indexOf("vi")===0)l="vi";else if(q.indexOf("ja")===0)l="ja";else if(q.indexOf("zh")===0)l=/hant|tw|hk|mo/.test(q)?"zh-hant":"zh-hans";document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l==="zh-hant"?"zh-Hant":l==="zh-hans"?"zh-Hans":l);document.documentElement.classList.remove("nojs");document.documentElement.classList.add("js");}catch(e){}})();
+(function(){try{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kdrv_journal_lang")||localStorage.getItem("kdrv_lang")||navigator.language||"en";q=String(q).toLowerCase();var l="en";if(q.indexOf("vi")===0)l="vi";else if(q.indexOf("ja")===0)l="ja";else if(q.indexOf("zh")===0&&/hant|tw|hk|mo/.test(q))l="zh-hant";document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l==="zh-hant"?"zh-Hant":l);document.documentElement.classList.remove("nojs");document.documentElement.classList.add("js");}catch(e){}})();
 </script>
 <style>
 /* five-language strip (this page) + East-Asian typography */
@@ -39,21 +39,18 @@
 .jtabs--multi button span{display:none}
 @media (max-width:720px){.jtabs--multi{order:3;width:100%;justify-content:space-between}.jtabs--multi button{flex:1;justify-content:center;padding:8px 4px}}
 [lang="zh-Hant"]{font-family:'DM Sans','PingFang TC','Microsoft JhengHei','Noto Sans TC',system-ui,sans-serif}
-[lang="zh-Hans"]{font-family:'DM Sans','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}
 [lang="ja"]{font-family:'DM Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',system-ui,sans-serif}
 [lang="zh-Hant"] h1,[lang="zh-Hant"] h2,[lang="zh-Hant"] h3,[lang="zh-Hant"] .stand,[lang="zh-Hant"] .pull,
-[lang="zh-Hans"] h1,[lang="zh-Hans"] h2,[lang="zh-Hans"] h3,[lang="zh-Hans"] .stand,[lang="zh-Hans"] .pull,
 [lang="ja"] h1,[lang="ja"] h2,[lang="ja"] h3,[lang="ja"] .stand,[lang="ja"] .pull{letter-spacing:0;line-height:1.5}
 [lang="zh-Hant"] .article-body p,[lang="zh-Hant"] .article-body li,[lang="zh-Hant"] .faq .a,
-[lang="zh-Hans"] .article-body p,[lang="zh-Hans"] .article-body li,[lang="zh-Hans"] .faq .a,
 [lang="ja"] .article-body p,[lang="ja"] .article-body li,[lang="ja"] .faq .a{line-height:1.9}
-[lang="zh-Hant"] .article-body h3,[lang="zh-Hans"] .article-body h3,[lang="ja"] .article-body h3{font-size:15.5px}
+[lang="zh-Hant"] .article-body h3,[lang="ja"] .article-body h3{font-size:15.5px}
 /* at-a-glance: label flows inline so a longer label never leaves a ragged column */
 .facts li{display:block;position:relative;padding-left:16px}
 .facts li::before{position:absolute;left:0;top:9px;margin:0}
 .facts li b{white-space:nowrap}
 /* East-Asian headings a touch smaller so a title phrase fits the phone width */
-[lang="zh-Hant"] .article-head h1,[lang="zh-Hans"] .article-head h1{font-size:clamp(27px,5.9vw,42px)}
+[lang="zh-Hant"] .article-head h1{font-size:clamp(27px,5.9vw,42px)}
 .sig{border-top:1px solid var(--line);margin:36px 0 0;padding:20px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
 .sig b{display:block;font:500 18px/1.3 var(--serif);color:var(--ink);letter-spacing:.01em;margin-bottom:4px}
 .sig i{font-style:normal;display:block}
@@ -68,10 +65,10 @@
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"MedicalWebPage","@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#webpage","url":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html","name":"Why 40s & 50s need lip design more than 20s & 30s","description":"In your twenties people add volume. In your forties and fifties, lip design is about restoring lost structure — the lip border, philtrum balance, oral commissures and perioral lines — so your face still looks like yours.","inLanguage":["en","vi","zh-Hant","zh-Hans","ja"],"isPartOf":{"@id":"https://kdoctorvietnam.com/journal/#blog"},"datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@id":"https://kdoctorvietnam.com/#physician"},"reviewedBy":{"@id":"https://kdoctorvietnam.com/#physician"},"publisher":{"@id":"https://kdoctorvietnam.com/#clinic"},"about":[{"@type":"MedicalTherapy","name":"Lip design with dermal filler"},{"@type":"MedicalTherapy","name":"Perioral structure restoration"}],"audience":{"@type":"PatientAudience","geographicArea":{"@type":"Place","name":"Ho Chi Minh City, Vietnam"}},"mainEntity":{"@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#article"}},
-{"@type":"Article","@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#article","headline":"Why 40s & 50s need lip design more than 20s & 30s","inLanguage":["en","vi","zh-Hant","zh-Hans","ja"],"datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@id":"https://kdoctorvietnam.com/#physician"},"publisher":{"@id":"https://kdoctorvietnam.com/#clinic"},"mainEntityOfPage":{"@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#webpage"},"image":"https://kdoctorvietnam.com/journal/assets/lip-design-40s-50s-poster.png","articleSection":"Lip design"},
+{"@type":"MedicalWebPage","@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#webpage","url":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html","name":"Why 40s & 50s need lip design more than 20s & 30s","description":"In your twenties people add volume. In your forties and fifties, lip design is about restoring lost structure — the lip border, philtrum balance, oral commissures and perioral lines — so your face still looks like yours.","inLanguage":["en","vi","zh-Hant","ja"],"isPartOf":{"@id":"https://kdoctorvietnam.com/journal/#blog"},"datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@id":"https://kdoctorvietnam.com/#physician"},"reviewedBy":{"@id":"https://kdoctorvietnam.com/#physician"},"publisher":{"@id":"https://kdoctorvietnam.com/#clinic"},"about":[{"@type":"MedicalTherapy","name":"Lip design with dermal filler"},{"@type":"MedicalTherapy","name":"Perioral structure restoration"}],"audience":{"@type":"PatientAudience","geographicArea":{"@type":"Place","name":"Ho Chi Minh City, Vietnam"}},"mainEntity":{"@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#article"}},
+{"@type":"Article","@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#article","headline":"Why 40s & 50s need lip design more than 20s & 30s","inLanguage":["en","vi","zh-Hant","ja"],"datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@id":"https://kdoctorvietnam.com/#physician"},"publisher":{"@id":"https://kdoctorvietnam.com/#clinic"},"mainEntityOfPage":{"@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#webpage"},"image":"https://kdoctorvietnam.com/journal/assets/lip-design-40s-50s-poster.png","articleSection":"Lip design"},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dr. Shin","item":"https://kdoctorvietnam.com/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://kdoctorvietnam.com/journal/"},{"@type":"ListItem","position":3,"name":"Why 40s & 50s need lip design","item":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html"}]},
-{"@type":"FAQPage","@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#faq","inLanguage":["en","vi","zh-Hant","zh-Hans","ja"],"mainEntity":[
+{"@type":"FAQPage","@id":"https://kdoctorvietnam.com/journal/lip-design-40s-50s-vietnam.html#faq","inLanguage":["en","vi","zh-Hant","ja"],"mainEntity":[
 {"@type":"Question","name":"Will lip filler make my lips look unnaturally full?","acceptedAnswer":{"@type":"Answer","text":"At 40 and 50 the focus is less on size than on the lip border, support at the oral commissures and vertical perioral lines. The aim is a rested, natural impression rather than a bigger lip."}},
 {"@type":"Question","name":"How is this different from what I had done in my twenties?","acceptedAnswer":{"@type":"Answer","text":"It is not simple volume replacement. It takes the structural change of ageing into account: a fading border, an upper lip that rolls inward, commissures that have dropped."}},
 {"@type":"Question","name":"What does the doctor check before treatment?","acceptedAnswer":{"@type":"Answer","text":"The upper-to-lower lip ratio, the thickness of the skin around the mouth, how the lip moves when you speak and smile, and whether there is existing filler. The areas and the amount are decided only after that."}}]},
@@ -117,7 +114,6 @@
       <button type="button" role="tab" data-lang-set="en" aria-selected="true" aria-label="English" title="English"><b>EN</b><span>English</span></button>
       <button type="button" role="tab" data-lang-set="vi" aria-selected="false" aria-label="Tiếng Việt" title="Tiếng Việt"><b>VI</b><span>Tiếng Việt</span></button>
       <button type="button" role="tab" data-lang-set="zh-hant" aria-selected="false" aria-label="繁體中文" title="繁體中文"><b>繁</b><span>繁體中文</span></button>
-      <button type="button" role="tab" data-lang-set="zh-hans" aria-selected="false" aria-label="简体中文" title="简体中文"><b>简</b><span>简体中文</span></button>
       <button type="button" role="tab" data-lang-set="ja" aria-selected="false" aria-label="日本語" title="日本語"><b>JA</b><span>日本語</span></button>
     </div>
   </div>
@@ -434,109 +430,6 @@
   </div>
 </div>
 
-<!-- ============ 簡中 ============ -->
-<div class="pane" data-pane="zh-hans" lang="zh-Hans"
-  data-title="为什么 40、50 岁比 20、30 岁更需要唇部设计？ · Dr. Shin Journal"
-  data-desc="二十几岁时，大家做的是加量。到了四、五十岁，唇部设计要处理的是把流失的结构放回去——唇缘、人中比例、嘴角与唇周细纹——让脸看起来还是自己的。">
-  <header class="article-head">
-    <p class="eyebrow">唇部设计 · 40、50 岁</p>
-    <h1>为什么 40、50 岁比 20、30 岁<br><em>更需要唇部设计？</em></h1>
-    <p class="stand">二十几岁时，大家做的是加量。到了四、五十岁，唇部设计要处理的是把流失的结构放回去——唇缘、人中比例、嘴角与唇周细纹——让脸看起来还是自己的。</p>
-    <div class="rule"></div>
-    <p class="byline"><b>Shin Kyoung Mi 医师</b><span class="dot"></span>医美临床 23 年<span class="dot"></span>2014 年起在越南执业<span class="dot"></span>2026 年 12 月 8 日<span class="dot"></span>6 分钟阅读</p>
-  </header>
-
-  <figure class="poster">
-    <img src="assets/lip-design-40s-50s-poster.png" alt="Shin Kyoung Mi 医师 — 一对一唇部设计咨询（越南语海报）" width="900" height="1125" decoding="async">
-    <figcaption>一对一唇部设计咨询 · Liosa Beauty Medi，第一郡</figcaption>
-  </figure>
-
-  <div class="article-body">
-
-    <div class="facts">
-      <h2>要点一览</h2>
-      <ul>
-        <li><b>改变的是什么</b> — 唇缘变模糊 · 上唇变薄并往内卷 · 嘴角往下垂 · 唇周直向细纹固定下来</li>
-        <li><b>缺的不是大小</b> — 而是原本撑住嘴唇的结构：唇缘、比例、嘴角的支撑</li>
-        <li><b>做法</b> — 1:1 Private Lip Design：在你的脸上读上唇与下唇的比例、唇缘的弧度、嘴角的方向</li>
-        <li><b>产品</b> — 当面确认封口、效期与 QR 码后才开盒；用量在诊察之后才决定</li>
-      </ul>
-    </div>
-
-    <p class="lead">四十岁的嘴唇不会因为变小才显老。它显得疲惫，是因为原本撑住它的结构悄悄移位了。</p>
-
-    <h2>01. 为什么 40、50 岁的嘴唇看起来不一样</h2>
-    <p>不是嘴唇变得不好看了。而是随着年龄增长，支撑嘴唇的结构慢慢减少。</p>
-    <ul>
-      <li><b>唇缘变模糊。</b> 嘴唇与皮肤的交界——唇缘——变柔，嘴唇失去轮廓，看起来就变薄。</li>
-      <li><b>上唇变薄并往内卷。</b> 上唇下方的支撑减少，上唇会微微往内翻。我称之为唇线内卷。</li>
-      <li><b>嘴角往下垂。</b> 嘴角失去支撑，休息时的位置比从前低，脸看起来就疲倦或冷淡，即使你并不是。</li>
-      <li><b>直向细纹固定下来。</b> 以前只在说话、笑的时候出现的唇周细纹，开始在放松时也留着。</li>
-    </ul>
-    <p>这四件事都不是“填充物不够”的问题，而是原本撑住嘴唇的结构的问题。</p>
-
-    <h2>02. 二十几岁谈容量，四、五十岁谈结构</h2>
-    <p>二十几岁的目标通常是更饱满的容量，嘴唇本身就是目标。四、五十岁若加上同样的容量，可能反而让人中看起来变长，或嘴巴显得沉重、不像自己。</p>
-    <p>需要做的是把流失的结构与比例放回原位，而不是补到满。</p>
-    <p>所以我做 1:1 Private Lip Design：先看上唇与下唇的比例、唇缘的弧度、你自己嘴角的方向，然后才决定放什么、放在哪里。不套用现成的模板。</p>
-
-    <blockquote class="pull"><b>嘴唇还是你的——<br>只是不再那么疲惫。</b><cite>Shin Kyoung Mi 医师</cite></blockquote>
-
-    <p>这也意味着有时要说“不”。如果唇缘仍清楚、只有一侧嘴角下垂，一点小修正就够。如果唇周细纹主要来自肤质，填充物不是第一个答案。</p>
-
-    <h2>03. 一对一、当面诊察、当面开盒</h2>
-    <p>在第一郡的 Liosa Beauty Medi，咨询由我本人进行，不是咨询师。我在医美领域有 23 年经验，2014 年起在越南执业；是眼前这张脸决定方案，而不是反过来。</p>
-    <p>每一件产品都在你面前一起确认：封口、效期、QR 码，然后才开盒。正品、正确剂量、当面开盒。用量以诊察所见为准，不因为某个模板而多打。</p>
-
-    <div class="note"><b>这个方法不做的事</b> — 唇部设计不是为了让嘴唇变大而变大，也不能取代面对面的诊察。解剖结构、过去是否打过填充物、皮肤状况决定能做到什么，结果因个人体质而异。</div>
-
-    <h2>常见问题</h2>
-    <div class="faq">
-      <details><summary>打唇部填充会让嘴唇变得不自然地饱满吗？</summary><div class="a"><p>四、五十岁的重点不在大小，而在唇缘、嘴角的支撑与直向细纹。目标是自然、看起来休息够了，而不是更大的嘴唇。</p></div></details>
-      <details><summary>和我二十几岁时做的有什么不同？</summary><div class="a"><p>不是单纯补充容量。这种做法会把老化造成的结构变化算进去：唇缘模糊、上唇内卷、嘴角下垂。</p></div></details>
-      <details><summary>治疗前会确认什么？</summary><div class="a"><p>上唇与下唇的比例、唇周皮肤的厚度、说话与微笑时嘴唇的动作，以及是否已有填充物。之后才决定部位与用量。</p></div></details>
-    </div>
-
-    <h2>还是你的脸。</h2>
-    <p>四十岁之后做唇部设计，不是要换一张嘴。而是把你原本的嘴，放回它开始显得疲惫之前的样子。</p>
-
-    <p class="vary">结果因个人体质而异。</p>
-
-    <div class="sig">
-      <b>Shin Kyoung Mi 医师</b>
-      <i>医美临床 23 年</i>
-      <i>2014 年起在越南执业（CCHN 0020382/BYT-CCHN）</i>
-      <i>越南胡志明市第一郡 9 Phùng Khắc Khoan，Liosa Beauty Medi</i>
-      <i><a href="https://www.kdoctorvietnam.com">www.kdoctorvietnam.com</a></i>
-    </div>
-
-    <div class="cta">
-      <p class="eyebrow">1:1 咨询</p>
-      <h2>你的唇，你的比例</h2>
-      <p>位于第一郡的 Liosa Beauty Medi，方案从你的唇缘、嘴角与比例开始，而不是从一个固定的 cc 数字开始。提供英语与韩语咨询。</p>
-      <div class="btns">
-        <a class="btn btn--gold" href="https://kdoctorvietnam.com/saigon/" data-langlink="https://kdoctorvietnam.com/saigon/">预约咨询</a>
-        <a class="btn" href="https://kdoctorvietnam.com/" data-langlink="https://kdoctorvietnam.com/">了解诊所</a>
-      </div>
-      <div class="mss">
-        <a href="https://m.me/61593982644731" aria-label="Messenger" target="_blank" rel="noopener noreferrer"><img src="assets/messenger.svg?v=3" alt="Messenger"></a>
-        <a href="https://zalo.me/0983158188" aria-label="Zalo" target="_blank" rel="noopener noreferrer"><img src="assets/zalo.png?v=3" alt="Zalo"></a>
-        <a href="https://wa.me/84965796621" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><img src="assets/whatsapp.png?v=3" alt="WhatsApp"></a>
-        <a href="https://line.me/ti/p/PS-B7qxFwS" aria-label="LINE" target="_blank" rel="noopener noreferrer"><img src="assets/line.png?v=3" alt="LINE"></a>
-      </div>
-    </div>
-
-    <div class="related">
-      <h2>延伸阅读</h2>
-      <ul>
-        <li><a href="radiesse-face-design-vietnam.html">同样的 Radiesse，为何每个人的结果不同？</a></li>
-        <li><a href="under-eye-tear-trough-filler-vietnam.html">眼周：皮肤很薄的地方，手要很细</a></li>
-        <li><a href="filler-revision-hyaluronidase-vietnam.html">修复填充：溶解、等待、重画</a></li>
-      </ul>
-    </div>
-  </div>
-</div>
-
 <!-- ============ JA ============ -->
 <div class="pane" data-pane="ja" lang="ja"
   data-title="40〜50代が20〜30代より唇のデザインを必要とする理由 · Dr. Shin Journal"
@@ -646,7 +539,6 @@
   <span class="pane on" data-pane="en">For reference only; it does not replace an in-person examination by a licensed physician. Individual anatomy and skin condition affect results.</span>
   <span class="pane" data-pane="vi">Nội dung chỉ mang tính tham khảo, không thay thế việc thăm khám trực tiếp bởi bác sĩ có chứng chỉ hành nghề. Kết quả khác nhau tùy cấu trúc khuôn mặt và tình trạng da.</span>
   <span class="pane" data-pane="zh-hant">本文僅供參考，不能取代合格醫師的面對面診察。結果因個人解剖結構與皮膚狀況而異。</span>
-  <span class="pane" data-pane="zh-hans">本文仅供参考，不能取代合格医师的面对面诊察。结果因个人解剖结构与皮肤状况而异。</span>
   <span class="pane" data-pane="ja">本記事は参考情報であり、有資格の医師による対面診察に代わるものではありません。結果は個人の解剖学的構造と皮膚の状態によって異なります。</span>
   <div class="addr">Liosa Beauty Medi · 9 Phùng Khắc Khoan, Đa Kao, Quận 1, TP.HCM · <a href="https://kdoctorvietnam.com/">kdoctorvietnam.com</a></div>
   <div>© 2026 Dr. Shin · Korean Aesthetic Doctor in Vietnam</div>

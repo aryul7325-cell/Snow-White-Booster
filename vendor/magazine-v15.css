@@ -24,10 +24,6 @@ html[data-lang="zh-tw"] {
   --sans: 'DM Sans', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif !important;
   --serif: 'Cormorant Garamond', 'Noto Serif TC', 'Songti TC', 'PingFang TC', Georgia, serif !important;
 }
-html[data-lang="zh-cn"] {
-  --sans: 'DM Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif !important;
-  --serif: 'Cormorant Garamond', 'Noto Serif SC', 'Songti SC', 'PingFang SC', Georgia, serif !important;
-}
 html[data-lang="ja"] {
   --sans: 'DM Sans', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', system-ui, sans-serif !important;
   --serif: 'Cormorant Garamond', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', Georgia, serif !important;

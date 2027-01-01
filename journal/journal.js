@@ -11,7 +11,7 @@
 
   var LANGS = panes.map(function (p) { return p.getAttribute('data-pane'); });
 
-  var HTML_LANG = { 'en': 'en', 'vi': 'vi', 'ko': 'ko', 'ja': 'ja', 'zh-hant': 'zh-Hant', 'zh-hans': 'zh-Hans' };
+  var HTML_LANG = { 'en': 'en', 'vi': 'vi', 'ko': 'ko', 'ja': 'ja', 'zh-hant': 'zh-Hant' };
 
   function norm(v) {
     if (!v) return null;
@@ -20,7 +20,7 @@
     if (v.indexOf('en') === 0) return 'en';
     if (v.indexOf('ko') === 0) return 'ko';
     if (v.indexOf('ja') === 0) return 'ja';
-    if (v.indexOf('zh') === 0) return /hant|tw|hk|mo/.test(v) ? 'zh-hant' : 'zh-hans';
+    if (v.indexOf('zh') === 0 && /hant|tw|hk|mo/.test(v)) return 'zh-hant';
     return null;
   }
   function fromQuery() {

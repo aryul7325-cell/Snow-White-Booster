@@ -10,7 +10,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kdoctorvietnam.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://kdoctorvietnam.com/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kdoctorvietnam.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/"/>
   </url>
   <url>
@@ -22,7 +22,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kdoctorvietnam.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://kdoctorvietnam.com/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kdoctorvietnam.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/"/>
   </url>
   <url>
@@ -34,7 +34,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kdoctorvietnam.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://kdoctorvietnam.com/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kdoctorvietnam.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/"/>
   </url>
   <url>
@@ -46,19 +46,19 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kdoctorvietnam.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://kdoctorvietnam.com/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kdoctorvietnam.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/"/>
   </url>
   <url>
-    <loc>https://kdoctorvietnam.com/zh-cn/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <loc>https://kdoctorvietnam.com/ko/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kdoctorvietnam.com/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kdoctorvietnam.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://kdoctorvietnam.com/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kdoctorvietnam.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/"/>
   </url>
   <url>
@@ -116,6 +116,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kdoctorvietnam.com/caha/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/caha/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/caha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/caha/"/>
   </url>
   <url>
@@ -125,6 +126,17 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kdoctorvietnam.com/caha/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/caha/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/caha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/caha/"/>
+  </url>
+  <url>
+    <loc>https://kdoctorvietnam.com/ko/caha/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kdoctorvietnam.com/caha/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kdoctorvietnam.com/vi/caha/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kdoctorvietnam.com/ko/caha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kdoctorvietnam.com/caha/"/>
   </url>
   <url>
