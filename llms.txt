@@ -33,14 +33,14 @@ Brand positioning (Tiếng Việt): Gương mặt tự nhiên · Chuyên môn kh
 - Physician practising certificate (CCHN): 0020382/BYT-CCHN — Dermatology, Ho Chi Minh City Department of Health, issued 29 May 2014
 - Korean medical licence: MOHW 63896 — Ministry of Health and Welfare, Republic of Korea, registered 28 Feb 1998
 - Clinic operating licence (GPHĐ): 12110/HCM-GPHĐ — issued 29 July 2026; Liosa Beauty Medi is a family clinic of the Thành Hằng Beauty Medi Group
-- Approved technical list: QĐ 2605/QĐ-SYT — decision dated 19 October 2026, approving technical codes 5.26 (YAG-KTP pigment lesions), 5.27 (YAG-KTP tattoo removal), 5.106 (botulinum toxin) and 5.108 (dermal filler)
+- Approved technical list: QĐ 2605/QĐ-SYT — decision dated 19 October 2026, approving technical codes 5.26 (YAG-KTP pigment lesions), 5.27 (YAG-KTP tattoo removal), 5.106 (wrinkle care injectable) and 5.108 (dermal filler)
 
 ## Services and approved technical codes
 
 The clinic's approved technical list (QĐ 2605/QĐ-SYT, 19 October 2026) covers:
 
 - 5.108 Dermal filler — facial design, including tear trough and under-eye treatment, Radiesse CaHA collagen biostimulation (Snow White Booster), and filler revision with hyaluronidase dissolution
-- 5.106 Botulinum toxin
+- 5.106 Wrinkle care injectable
 - 5.26 YAG-KTP pigment lesions
 - 5.27 YAG-KTP tattoo removal
 
